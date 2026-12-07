@@ -70,7 +70,8 @@ Andre minder, der styrer slutninger og ekstra tekst:
 - `"Du ved, at luftrenseren dør"` (kapitel 1 via Bodil, eller kapitel 4 via Jens Kvist)
 - `"Du aflagde ed til Ridderskabet"` (kapitel 4)
 - `"Du solgte ud til De Sorte Kapsler"` (kapitel 2 eller 3. Lukker Færgelauget)
-- `"Du befriede Grums fanger"` (kapitel 2. Fangerne kan dukke op igen senere)
+- `"Du befriede Grums fanger"` (kapitel 2. Fangerne viser vej ind i Kastellet i kapitel 4)
+- `"Risø-kæmperne kender dit navn"` (kapitel 4. Kæmperne kan dukke op ved Kronborg i kapitel 5)
 - `"Pølse fulgte med"`, `"Hr. Jespersen fulgte med"`, `"Sigrid fulgte med"`, `"Frej fulgte med"` (til ekstra tekst)
 
 ## Slutningerne
@@ -113,8 +114,13 @@ Lærred 1000 × 1000. Jylland til venstre, Kattegat i midten, Sjælland nederst 
 | `anholt` | Anholt | 560, 420 | 3 |
 | `odde` | Sjællands Odde | 640, 640 | 3 |
 | `risoe` | Risø | 700, 740 | 4 |
+| `roskilde` | Roskilde | – | 4 |
+| `motorvejen` | Motorvejen | – | 4 |
 | `gladsaxe` | Gladsaxe-masten | 800, 760 | 4 |
 | `kastellet` | Kastellet | 840, 800 | 4 |
+| `strandvejen` | Strandvejen | – | 4 |
+
+(Kortet i `story.js` er endt på 800 × 700; koordinaterne dér er de gældende.)
 | `helsingoer` | Helsingør | 850, 620 | 5 |
 | `kronborg` | Kronborg | 875, 600 | 5 |
 

@@ -32,6 +32,10 @@ window.STORY = {
       titel: "Kapitel 3 · Over vandet", start: 201,
       udstyr: { inventar: ["ArmPilot 3000", "Hvælvingsdragt", "Rustent jagtgevær", "Krags forseglede brev", "Andelens kapselpung"], guld: 10, loeft: { evne: 2, udholdenhed: 4, held: 1 }, minder: ["Du lovede Krag at bringe Holger hjem"] },
     },
+    {
+      titel: "Kapitel 4 · Sjælland", start: 301,
+      udstyr: { inventar: ["ArmPilot 3000", "Hvælvingsdragt", "Rustent jagtgevær", "Krags forseglede brev", "Andelens kapselpung", "Færgebilletten"], guld: 12, loeft: { evne: 3, udholdenhed: 6, held: 1 }, minder: ["Du lovede Krag at bringe Holger hjem"] },
+    },
   ],
 
   genstande: {
@@ -46,12 +50,15 @@ window.STORY = {
     "Natteravnens frekvens": { ikon: "📻", tekst: "Et stykke papir fra Fyrpasser Aage med nogle tal: Natteravnens hemmelige frekvens. »Sig, at Aage sendte dig.«" },
     "Tomater": { ikon: "🍅", tekst: "En pose tomater fra drivhusene på Dronning Ingrid. Røde, søde og helt uden stråling. Næsten.", brug: { udholdenhed: 3, held: 1 } },
     "Røget sild": { ikon: "🐟", tekst: "Røget sild og tyttebærsyltetøj fra Anholt. »Godt for brystet og for humøret.«", brug: { udholdenhed: 5 } },
+    "Dåse med atomkaffe": { ikon: "☕", tekst: "En uåbnet dåse Atomkaffe fra 2069, »Den Hurtigste Kop i Norden«. Muldvarpen Mads smiler på etiketten. Den bobler, når du ryster den.", brug: { udholdenhed: 4, evne: 1 } },
+    "Radioens kaldesignal": { ikon: "📡", tekst: "Et stykke pap med Natteravnens kaldesignal i hans rystende håndskrift. »Når du kalder, kalder jeg på dem alle.«" },
     "Jodtabletter": { ikon: "💊", tekst: "Gamle Gudruns lille glas med hvide piller. »Mod strålingen,« sagde hun. »Den kommer alligevel. Men langsommere.«", brug: { udholdenhed: 5 } },
   },
 
   foelgesvende: {
     "Pølse": { ikon: "🐕", tekst: "En stor, plettet ødemarkshund med ét øre. Han spiser alt, også ting, der ikke er mad, og han er ikke bange for noget, undtagen tordenvejr.", chance: 0.4, skade: 1, handling: "Pølse bider fjenden i benet" },
     "Hr. Jespersen": { ikon: "🤖", tekst: "Dybhvælvs servicerobot fra Aalborg-afdelingen. Tre arme, to lamper som øjne og en bowlerhat, der er svejset fast. Ekstremt høflig, også når han slår.", chance: 0.3, skade: 2, handling: "Hr. Jespersen slår med alle tre arme. »Undskyld!«" },
+    "Frej": { ikon: "🛡️", tekst: "Frej, lærling hos Ridderne af Det Hvide Kors. Lang og tynd i en bulet rustning, der er alt for stor til ham. Han har nøgler til alt i Kastellet og tvivler på det meste.", chance: 0.35, skade: 2, handling: "Frej svinger sit alt for store sværd" },
     "Sigrid": { ikon: "🎣", tekst: "Sigrid Mudderfod, smugler fra Limfjorden. Barberet hoved, fiskekroge tatoveret på armene og en harpun, hun aldrig går uden.", chance: 0.35, skade: 2, handling: "Sigrid skyder med sin harpun" },
   },
 
@@ -74,6 +81,15 @@ window.STORY = {
     { id: "laug", titel: "Laugets ven", tekst: "Forsvarede Dronning Ingrid og fik Færgebilletten.", afsnit: 215 },
     { id: "aage", titel: "Fyrpasserens hemmelighed", tekst: "Fik Natteravnens hemmelige frekvens af Fyrpasser Aage.", afsnit: 217 },
     { id: "faergen", titel: "Over Kattegat", tekst: "Nåede Sjællands Odde.", afsnit: 224 },
+    { id: "kaemper", titel: "Store Karls fred", tekst: "Sluttede fred med Risø-kæmperne uden kamp.", afsnit: 304 },
+    { id: "rodt", titel: "Jeg havde glemt rødt", tekst: "Gav Store Karl en tomat.", afsnit: 309 },
+    { id: "kongerne", titel: "Blandt kongerne", tekst: "Sov i Roskilde Domkirke.", afsnit: 307 },
+    { id: "koeen", titel: "Den sidste kø", tekst: "Gennemsøgte bilerne på motorvejen.", afsnit: 312 },
+    { id: "kvist", titel: "Natteravnens stemme", tekst: "Fandt Jens Kvist i Gladsaxe-masten.", nogenAfsnit: [314, 315] },
+    { id: "taleren", titel: "Kan I høre mig, Danmark?", tekst: "Talte i radioen til hele landet.", afsnit: 317 },
+    { id: "ed", titel: "Under korset", tekst: "Aflagde ed til Ridderskabet.", afsnit: 322 },
+    { id: "lyttede", titel: "Rigsforstanderens stemme", tekst: "Hørte Krag tale med Stormesteren.", afsnit: 324 },
+    { id: "frej", titel: "Lærlingen", tekst: "Fik Frej med fra Kastellet.", nogenAfsnit: [322, 325, 326] },
     { id: "boelgen", titel: "Den smukkeste bølge", tekst: "Gik ud på dækket i stormen.", afsnit: 225 },
   ],
 
@@ -89,7 +105,13 @@ window.STORY = {
       { id: "hals", navn: "Hals", ikon: "⛵", x: 345, y: 175, afsnit: [120, 121, 201, 203, 204] },
       { id: "kattegat", navn: "Dronning Ingrid", ikon: "⛴️", x: 410, y: 240, afsnit: [202, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 219, 225] },
       { id: "anholt", navn: "Anholt", ikon: "🗼", x: 450, y: 300, afsnit: [216, 217, 218] },
-      { id: "odde", navn: "Sjællands Odde", ikon: "🛡️", x: 520, y: 445, afsnit: [220, 221, 222, 223, 224] },
+      { id: "odde", navn: "Sjællands Odde", ikon: "🛡️", x: 520, y: 445, afsnit: [220, 221, 222, 223, 224, 301] },
+      { id: "risoe", navn: "Risø", ikon: "☢️", x: 575, y: 472, afsnit: [302, 303, 304, 305, 308, 309] },
+      { id: "roskilde", navn: "Roskilde", ikon: "⛪", x: 580, y: 605, afsnit: [306, 307] },
+      { id: "motorvejen", navn: "Motorvejen", ikon: "🚗", x: 515, y: 535, afsnit: [310, 312, 313] },
+      { id: "gladsaxe", navn: "Gladsaxe-masten", ikon: "📻", x: 640, y: 545, afsnit: [311, 314, 315, 316, 317, 318] },
+      { id: "kastellet", navn: "Kastellet", ikon: "✠", x: 688, y: 598, afsnit: [319, 320, 321, 322, 323, 324, 325, 326, 327] },
+      { id: "strandvejen", navn: "Strandvejen", ikon: "🌊", x: 700, y: 480, afsnit: [328] },
     ],
     terraen: [
       { type: "hav", punkter: [[300, 0], [800, 0], [800, 700], [735, 700], [712, 600], [716, 470], [712, 420], [690, 405], [640, 418], [570, 432], [505, 420], [440, 380], [385, 300], [350, 215], [335, 165], [315, 110]] },
@@ -98,9 +120,10 @@ window.STORY = {
       { type: "skov", x: 190, y: 330, r: 55 },
       { type: "hede", x: 100, y: 290, r: 55 },
       { type: "hede", x: 290, y: 240, r: 40 },
-      { type: "aske", x: 650, y: 560, r: 50 },
+      { type: "aske", x: 670, y: 585, r: 45 },
+      { type: "flod", punkter: [[592, 432], [584, 460], [578, 490], [584, 520]] },
     ],
-    veje: [["regan", "rold"], ["rold", "rebild"], ["rold", "himmerland"], ["rebild", "himmerland"], ["himmerland", "aalborg"], ["aalborg", "havnen"], ["havnen", "hals"], ["hals", "kattegat"], ["kattegat", "anholt"], ["anholt", "odde"]],
+    veje: [["regan", "rold"], ["rold", "rebild"], ["rold", "himmerland"], ["rebild", "himmerland"], ["himmerland", "aalborg"], ["aalborg", "havnen"], ["havnen", "hals"], ["hals", "kattegat"], ["kattegat", "anholt"], ["anholt", "odde"], ["odde", "risoe"], ["risoe", "roskilde"], ["odde", "motorvejen"], ["motorvejen", "gladsaxe"], ["roskilde", "gladsaxe"], ["risoe", "gladsaxe"], ["gladsaxe", "kastellet"], ["kastellet", "strandvejen"]],
   },
 
   intro:
@@ -1101,12 +1124,416 @@ window.STORY = {
     },
 
     // ==========================================================
-    //  KAPITEL 4 · SJÆLLAND (skrives i næste opgave)
+    //  KAPITEL 4 · SJÆLLAND
     // ==========================================================
     301: {
       kapitel: "Kapitel 4 · Sjælland",
+      stemning: "oedemark",
+      tekst:
+        "Sjælland er gråt og fladt og stille. Du går hele formiddagen langs gamle markveje, hvor hegnspælene står som rådne tænder, og hvor ingen har pløjet i to hundrede år. Ingen fugle synger her. Kun vinden.\n\n" +
+        "Ved middagstid deler vejen sig. Mod sydøst glimter vandet i Roskilde Fjord, og i mudderet langs bredden er der spor af noget meget stort. Mod øst løber den gamle motorvej, lige som en lineal, mod Gladsaxe-masten og København. Den er fuld af biler.",
+      ekstra: [
+        { husker: "Du solgte ud til De Sorte Kapsler", tekst: "Bisse går ti skridt bag dig og fløjter. Han siger ikke meget. Det behøver han heller ikke. Du ved godt, hvem han skal aflevere dig til." },
+        { husker: "Pølse fulgte med", tekst: "Pølse har næsen i jorden og et øre, der står lige op. Han kan ikke lide den her ø. Han siger det ikke, men du kan se det." },
+        { husker: "Hr. Jespersen fulgte med", tekst: "»Jeg må gøre opmærksom på, at Dybhvælv A/S ikke længere har filialer på Sjælland,« siger Hr. Jespersen. »Jeg har prøvet at ringe til dem alle sammen. Ingen tager den.«" },
+      ],
+      valg: [
+        { tekst: "Følg fjorden og de store spor", til: 302 },
+        { tekst: "Gå ad motorvejen mod masten", til: 310 },
+      ],
+    },
+
+    302: {
+      stemning: "vand",
+      tekst:
+        "Fjorden ligger blank og stille med siv så høje som et menneske. Sporene i mudderet er lange som din arm og dybe som en spand. Nogen har gået her i nat. Flere end én.\n\n" +
+        "Ude på en lav halvø ser du nogle gamle betonbygninger og en stor, revnet kuppel. Der stiger røg op. Sporene går lige derhen.",
+      valg: [
+        { tekst: "Følg sporene ud til kuplen", til: 303 },
+        { tekst: "Gå en stor bue uden om og ind mod Roskilde", til: 306 },
+      ],
+    },
+
+    303: {
+      stemning: "fare",
+      billede: "assets/art/egne/risoe.jpg",
+      billedtekst: "Store Karl på Risø",
+      tekst:
+        "Du når kun halvvejs ud på halvøen, før jorden ryster. Tre kæmper træder ud fra bag en mur. De er grågrønne i huden og dobbelt så høje som et menneske, og de bærer køller lavet af gamle lygtepæle.\n\n" +
+        "Bag dem kommer den største af dem alle. Han har en laset hvid laboratoriekittel slynget over skuldrene som en kappe, og et par knuste briller hænger i en snor om halsen. »Det her var engang Forsøgsstation Risø,« siger han med en stemme som et tordenskrald, der er blevet træt. »Atomforskning. For Danmarks fremtid.« Han slår ud med armen mod sig selv og de andre. »Velkommen til fremtiden. Jeg hedder Karl. Hvad vil du her?«",
+      ekstra: [
+        { husker: "Du solgte ud til De Sorte Kapsler", tekst: "Bisse er væk. Du så ham løbe, så snart jorden begyndte at ryste." },
+      ],
+      valg: [
+        { tekst: "Fortæl ham sandheden om Holger og Regan Vest", test: "karisma", til: 304, ellers: 305 },
+        { tekst: "Tilbyd dem dine tomater", kraever: "Tomater", til: 309 },
+        { tekst: "Tilbyd at reparere noget med Bodils værktøj", kraever: "Bodils værktøjstaske", til: 308 },
+        { tekst: "Træk geværet", til: 305 },
+      ],
+    },
+
+    304: {
       stemning: "ruin",
-      tekst: "Kapitel 4 er ikke skrevet endnu. Kom snart tilbage!",
+      tekst:
+        "Karl sætter sig på en væltet betonklods, så den knager. Han lytter, til du er færdig. Så griner han, en lang, tung latter uden glæde i.\n\n" +
+        "»En gammel kæmpe, der har sovet for længe i en kælder. Og alle vil eje ham.« Han peger mod øst. »Ridderne kommer her hvert forår. De tager de stærkeste af os med i lænker og sætter dem til at trække deres vogne. Dem, der ikke kan mere, kommer ikke hjem.« Han ser på dig. »Hvis din gamle konge får de dåser i stål til at holde op med det, så vil Risø huske dit navn. Og hvis ikke, så har vi aldrig mødt hinanden.«\n\n" +
+        "Han rejser sig. »Mine folk følger dig til Roskilde. Ingen rører dig, så længe de går ved din side.«",
+      effekter: { husk: "Risø-kæmperne kender dit navn" },
+      ekstra: [
+        { husker: "Pølse fulgte med", tekst: "Pølse har lagt sig til rette op ad Karls ben, og Karl lader ham ligge. »Han er den første, der ikke er løbet skrigende væk i fyrre år,« siger han." },
+      ],
+      valg: [
+        { tekst: "Gå med kæmperne mod Roskilde", til: 306 },
+        { tekst: "Bed dem vise dig en vej mod masten i Gladsaxe", til: 311 },
+      ],
+    },
+
+    305: {
+      stemning: "fare",
+      tekst:
+        "Karl sukker, som om han havde håbet på noget andet. »Altid det samme,« siger han og træder til side. Den nærmeste kæmpe løfter sin lygtepæl.",
+      kamp: { navn: "Risø-kæmpe", evne: 9, udholdenhed: 12 },
+      flygt: { tekst: "Løb ud i sivene", til: 306 },
+      valg: [
+        { tekst: "Løb, før de andre kommer", til: 306 },
+      ],
+    },
+
+    306: {
+      stemning: "ruin",
+      billede: "assets/art/egne/domkirken.jpg",
+      billedtekst: "Roskilde Domkirke",
+      tekst:
+        "Roskilde er en by af brændte mure, men domkirken står endnu. Taget er væk, og de to spidse tårne er sorte af sod, men den røde mur holder.\n\n" +
+        "Foran porten står en række galger. Der hænger seks mennesker i dem, voksne mænd og kvinder i laser, og om halsen på hver af dem hænger et skilt: TYV. EFTER STORMESTERENS DOM. Ravnene har været der længe.\n\n" +
+        "Indenfor ligger kongernes kister åbne. Nogen har brudt låget af hver eneste en og taget alt, der var af guld. Christian den Fjerde ligger med hænderne foldet over ingenting.",
+      ekstra: [
+        { husker: "Risø-kæmperne kender dit navn", tekst: "Kæmperne vil ikke gå længere end til byporten. »Ridderne kommer tit her,« siger den ene og ser på galgerne. »Held og lykke, lille blå.«" },
+        { husker: "Hr. Jespersen fulgte med", tekst: "Hr. Jespersen tager hatten af. Det kan han ikke, den er svejset fast, men han prøver." },
+      ],
+      valg: [
+        { tekst: "Sov i domkirken i nat", til: 307 },
+        { tekst: "Gå videre mod masten med det samme", til: 311 },
+      ],
+    },
+
+    307: {
+      stemning: "ruin",
+      tekst:
+        "Du lægger dig i et hjørne af koret og sover blandt de døde konger. Du drømmer om Muldvarpen Mads, der graver og graver og aldrig kommer op.\n\n" +
+        "Da du vågner, ligger der et tæppe over dig. En gammel Forbrændt mand sidder på trappen til alteret og ser på dig. »Jeg passer på dem,« siger han og nikker mod kisterne. »Der er ingen andre, der gør.«\n\n" +
+        "Han hjælper dig op. »Kongerne sov her i mange hundrede år, og ingen af dem vågnede. Det var nok bedst sådan.« Han ser på dig med sine mælkehvide øjne. »Pas på dem, der gør.«",
+      effekter: { udholdenhed: 3 },
+      valg: [
+        { tekst: "Gå mod masten i Gladsaxe", til: 311 },
+      ],
+    },
+
+    308: {
+      stemning: "ruin",
+      tekst:
+        "Karl fører dig ind under kuplen til en gammel vandpumpe, der hoster og spytter. »Den har ikke virket ordentligt i tyve år,« siger han. »Vi drikker vandet fra fjorden. Det er derfor, vi ser sådan ud.« Han smiler ikke.\n\n" +
+        "Du skiller pumpen ad med Bodils skruenøgler, renser ventilerne og vikler sølvtape om den revnede slange. Efter en time løber der klart vand ud af hanen. Kæmperne står i en rundkreds og ser på i total tavshed. Så drikker Karl, længe.",
+      valg: [
+        { tekst: "Fortæl dem, hvorfor du er kommet", til: 304 },
+      ],
+    },
+
+    309: {
+      stemning: "ruin",
+      tekst:
+        "Du holder posen frem. Karl tager en enkelt tomat mellem to fingre, som var den et æg. Han lugter til den. Så spiser han den og lukker øjnene.\n\n" +
+        "»Rød,« siger han stille. »Jeg havde glemt, at noget kunne være rødt.« Han deler resten ud blandt kæmperne, én til hver, og ingen siger noget i lang tid.",
+      effekter: { tag: "Tomater" },
+      valg: [
+        { tekst: "Fortæl dem, hvorfor du er kommet", til: 304 },
+      ],
+    },
+
+    310: {
+      stemning: "oedemark",
+      billede: "assets/art/egne/motorvejen.jpg",
+      billedtekst: "Den sidste kø",
+      tekst:
+        "Motorvejen er én lang kø. Atombiler i alle farver står kofanger mod kofanger, så langt du kan se, med dørene åbne og bagagerummene fulde af kufferter. Det var her, de holdt, da Den Lange Eftermiddag kom: 5. juni 2069 kl. 14.12. Alle ville ud af byen på én gang.\n\n" +
+        "I nogle af førerhusene sidder chaufførerne stadig, tørre og lette som papir, med hænderne på rattet. På et skilt over vejen kan man stadig læse: KØBENHAVN 34. Under det har nogen malet med rødt: NEJ.\n\n" +
+        "ArmPiloten tikker roligt. Det meste af strålingen er væk. Det meste.",
+      valg: [
+        { tekst: "Gennemsøg bilerne for kapsler og forsyninger", test: "held", til: 312, ellers: 313 },
+        { tekst: "Gå hurtigt forbi uden at røre noget", til: 311 },
+      ],
+    },
+
+    311: {
+      stemning: "ruin",
+      billede: "assets/art/egne/masten.jpg",
+      billedtekst: "Gladsaxe-masten",
+      tekst:
+        "Gladsaxe er en skov af gamle højhuse, sorte og tomme som udbrændte stearinlys. Midt i dem står masten: tynd og rød og hvid og over to hundrede meter høj, holdt oppe af stålwirer, der synger i vinden. Helt øverst blinker en lille lampe.\n\n" +
+        "Ved foden af masten bor der folk i containere og skurvogne. Det er Forbrændte, alle sammen, med hud som krøllet pergament. Da de ser din blå dragt, bliver der stille. To vagter med spyd træder frem. »Bunkerfolk,« siger den ene og spytter. »I gravede jer ned og lod os brænde. Hvad vil du?«",
+      ekstra: [
+        { husker: "Risø-kæmperne kender dit navn", tekst: "To af Karls kæmper står i udkanten af lejren. De har fulgt dig hele vejen uden at sige noget. Vagterne ser nervøst på dem." },
+      ],
+      valg: [
+        { tekst: "Sig, at Aage på Anholt sendte dig", kraever: "Natteravnens frekvens", til: 314 },
+        { tekst: "Sig, at Store Karl sendte dig", husker: "Risø-kæmperne kender dit navn", til: 314 },
+        { tekst: "Bed om at få lov at tale med Natteravnen", test: "karisma", til: 314, ellers: 316 },
+        { tekst: "Skub dem til side", til: 316 },
+      ],
+    },
+
+    312: {
+      stemning: "oedemark",
+      tekst:
+        "Du går fra bil til bil og prøver ikke at se på chaufførerne. I et handskerum finder du en hel pung med kronekapsler. I et bagagerum står en uåbnet dåse med Atomkaffe, »Den Hurtigste Kop i Norden«, med Muldvarpen Mads på etiketten.",
+      effekter: { guld: 6, giv: "Dåse med atomkaffe" },
+      valg: [
+        { tekst: "Gå videre mod masten", til: 311 },
+      ],
+    },
+
+    313: {
+      stemning: "fare",
+      tekst:
+        "Du åbner bagagerummet på en stor, grøn atombil, og ArmPiloten begynder at hyle. Motoren i den her har lækket i to hundrede år. Du smækker klappen i, men du kan mærke det i munden, en smag af metal.\n\n" +
+        "Resten af dagen er du svimmel, og om aftenen kaster du op ved vejkanten.",
+      effekter: { udholdenhed: -3 },
+      valg: [
+        { tekst: "Slæb dig videre mod masten", til: 311 },
+      ],
+    },
+
+    314: {
+      stemning: "radio",
+      billede: "assets/art/egne/natteravnen.jpg",
+      billedtekst: "Natteravnen",
+      tekst:
+        "Vagterne fører dig ind i masten og op ad en stige, der bliver ved og bliver ved. Helt oppe, i et lille rum af stål, der svajer i vinden, sidder en meget gammel mand ved et radiobord fuldt af glødende rør. Hans hud er som pergament, og han har en strikket cardigan og kæmpe hovedtelefoner på.\n\n" +
+        "»Jens Kvist,« siger han med en hæs stemme. »Natteravnen. Radio Fri Danmark. Jeg har sendt hver eneste nat siden 5. juni 2069. Det var mig, der fortalte om Holger. Fiskerne i Helsingør så ham.« Han ser på din dragt. »Regan Vest. Jeg kender jeres stemme. Jeres Rigsforstander har kaldt på mig hver måned i tyve år. Han beder om reservedele til en luftrenser. Den er ved at dø, borger. Han har vidst det længe.«\n\n" +
+        "Han drejer på en knap. »Og for en uge siden kaldte han på Ridderne. Han lovede dem bunkerens gamle reaktor, hvis de fanger Holger og sender ham nordpå.«",
+      effekter: { husk: "Du ved, at luftrenseren dør" },
+      ekstra: [
+        { husker: "Du ved, at luftrenseren dør", tekst: "Du vidste det allerede fra Bodil. Men det er noget andet at høre det fra en fremmed, der har vidst det i tyve år." },
+      ],
+      valg: [
+        { tekst: "Tal i radioen til hele landet", til: 317 },
+        { tekst: "Sig nej. Det er for farligt", til: 318 },
+      ],
+    },
+
+    315: {
+      stemning: "radio",
+      tekst:
+        "Natteravnen kommer selv ned ad stigen, langsomt, trin for trin. Han ser længe på de to vagter, der ligger i støvet. »Ib og Sonja,« siger han. »De har passet på mig i tredive år.«\n\n" +
+        "Så ser han på dig. »Jeg fortæller dig alligevel, hvad jeg ved. Sandheden er ikke min at holde tilbage.« Han fortæller om din Rigsforstander, der har kaldt over radioen hver måned i tyve år for at få reservedele. »Jeres luftrenser er ved at dø. Og nu har han lovet Ridderne bunkerens reaktor, hvis de fanger Holger for ham.«\n\n" +
+        "Han vender sig og begynder at gå op ad stigen igen. »Men min radio får du ikke. Gå nu.«",
+      effekter: { husk: "Du ved, at luftrenseren dør" },
+      valg: [
+        { tekst: "Gå mod København", til: 319 },
+      ],
+    },
+
+    316: {
+      stemning: "fare",
+      tekst:
+        "»Det tænkte jeg nok,« siger vagten og sænker spyddet.",
+      kamp: [
+        { navn: "Forbrændt vagt", evne: 7, udholdenhed: 6 },
+        { navn: "Forbrændt vagt med kølle", evne: 7, udholdenhed: 7 },
+      ],
+      flygt: { tekst: "Løb ud mellem højhusene og videre mod København", til: 319 },
+      valg: [
+        { tekst: "Vent på, at nogen kommer ned fra masten", til: 315 },
+      ],
+    },
+
+    317: {
+      stemning: "radio",
+      tekst:
+        "Natteravnen giver dig mikrofonen. Den er tung og varm. »Sig bare, hvad du har set,« siger han. »Folk har ikke brug for flere, der lyver for dem.«\n\n" +
+        "Så du fortæller det. Om Regan Vest og de 212 borgere og den hostende luftrenser. Om himlen, som du så for første gang. Om den gamle kæmpe under Kronborg, som alle vil eje, og som ingen har spurgt om noget. Du siger, at du skal derhen. Og at du gerne vil have selskab.\n\n" +
+        "Da du slipper knappen, er der stille længe. Så begynder lamperne på radiobordet at blinke, én efter én. Stemmer kalder fra Møn og Falster, fra Fyn og Lolland. Nogen synger. Nogen græder. Natteravnen tager hovedtelefonerne af og ser på dig. »Det her har jeg ventet på i to hundrede år.«\n\n" +
+        "Han skriver et kaldesignal på et stykke pap og giver dig det. »Når du er ved Kronborg, så kald på mig. Så kalder jeg på dem alle.«",
+      effekter: { husk: "Radioen står med dig", giv: "Radioens kaldesignal" },
+      ekstra: [
+        { husker: "Rebildfolket står med dig", tekst: "En af stemmerne kommer helt fra Rebild. »Vi har hørt dig, du fra bunkeren!« Det er den gamle med stjernebanneret. Du kan høre, at han smiler." },
+        { husker: "Andelen i Aalborg står med dig", tekst: "Ulla Strand kalder fra Aalborg, rolig og tør som altid. »Andelen sender to vogne med frø. Vi deler lige.«" },
+        { husker: "Færgelauget står med dig", tekst: "Til sidst kommer Bisgaards stemme, knitrende fra færgens radio midt på Kattegat. »Dronning Ingrid sejler, når du kalder.«" },
+      ],
+      valg: [
+        { tekst: "Gå mod København", til: 319 },
+      ],
+    },
+
+    318: {
+      stemning: "radio",
+      tekst:
+        "Natteravnen nikker langsomt, som om han havde regnet med det. »Det er der mange, der siger,« siger han. »Og så sidder de i deres huller, mens verden går forbi.« Han tager hovedtelefonerne på igen og vender ryggen til dig.\n\n" +
+        "Da du går ned ad stigen, hører du ham sende. Han spiller en gammel plade med Gasolin'. Det er det eneste, han har tilbage at give.",
+      valg: [
+        { tekst: "Gå mod København", til: 319 },
+      ],
+    },
+
+    319: {
+      stemning: "ruin",
+      billede: "assets/art/egne/askebyen.jpg",
+      billedtekst: "Det, der var København",
+      tekst:
+        "Der, hvor København lå, er der en sort slette. Askebyen kalder folk den. Mod nord står Marmorkirkens kuppel som en knækket æggeskal, og ude ved vandet ligger en stjerne af grønne volde: Kastellet. Det er det eneste, der står helt.\n\n" +
+        "Fra voldene vajer de hvide kors på rød bund, og du kan høre rustningernes brummen helt herude. En lang række folk i lænker slæber vand op ad rampen til porten.",
+      varianter: [
+        { husker: "Du solgte ud til De Sorte Kapsler", tekst: "Der, hvor København lå, er der en sort slette. Midt på den, ved et bål af gamle bildæk, sidder Kaptajn Grum og venter. Bisse står ved hans side og vinker til dig.\n\n»Der er hun jo,« siger Grum. »Eller han. Jeg har aldrig kunnet kende forskel på jer bunkerrotter.« Han rejser sig. »Du fører os til kæmpen. I nat.«" },
+      ],
+      ekstra: [
+        { husker: "Du befriede Grums fanger", tekst: "Mellem ruinerne står en mager mand og vinker. Du kender ham. Han var en af fangerne i Grums lastrum. »Vi bor her nu,« siger han. »Vi kender alle vejene ind til Kastellet. Også dem, Ridderne har glemt.«" },
+      ],
+      valg: [
+        { tekst: "Gå op til Kastellets port", glemt: "Du solgte ud til De Sorte Kapsler", til: 321 },
+        { tekst: "Snig dig ind over voldgraven, når det bliver mørkt", glemt: "Du solgte ud til De Sorte Kapsler", test: "held", til: 324, ellers: 323 },
+        { tekst: "Følg de befriede fanger gennem de glemte gange", husker: "Du befriede Grums fanger", glemt: "Du solgte ud til De Sorte Kapsler", til: 324 },
+        { tekst: "Stil dig op foran Grum", husker: "Du solgte ud til De Sorte Kapsler", til: 320 },
+      ],
+    },
+
+    320: {
+      stemning: "fare",
+      tekst:
+        "»Nej,« siger du.\n\n" +
+        "Grum ser på dig længe. Så griner han og trækker sit afsavede haglgevær. »Jeg kunne godt lide dig,« siger han. »Det er derfor, jeg gør det selv.«",
+      kamp: [
+        { navn: "Bisse", evne: 7, udholdenhed: 6 },
+        { navn: "Kaptajn Grum", evne: 9, udholdenhed: 12 },
+      ],
+      flygt: { tekst: "Løb mod Kastellets port og råb om hjælp", til: 323 },
+      valg: [
+        { tekst: "Riv Grums kapselkæde af ham og gå op til Kastellet", til: 321 },
+      ],
+    },
+
+    321: {
+      stemning: "borg",
+      billede: "assets/art/egne/kastellet.jpg",
+      billedtekst: "Stormester Hilde Brahe",
+      tekst:
+        "Ridderne fører dig gennem porten og over en gårdsplads fuld af gammelt krigsmateriel: tanks, raketter, en helikopter uden vinger. I kommandantboligen sidder Stormesteren. Hilde Brahe er høj, med en lang grå fletning og en hvid rustning, der skinner, som var den ny.\n\n" +
+        "»Rigsforstanderens bud,« siger hun. »Krag har fortalt os alt om dig. Han kaldte på os for en uge siden. Han tilbød os Regan Vests reaktor, hvis vi fanger kæmpen og sender ham nordpå til hans bunker.« Hun smiler, uden at øjnene gør det. »Men hvorfor skulle vi give den største ridder i Danmarks historie til en mand i et hul? Holger hører til her. Hos os.«\n\n" +
+        "Hun rejser sig. »I morgen rider vi mod Kronborg. Knæl og sværg ed til Ridderskabet, så rider du med. Ellers kommer du i Kasematten.« Bag hende står Frej, lærlingen fra Odde, i sin alt for store rustning. Han ser ned i gulvet.",
+      ekstra: [
+        { husker: "Radioen står med dig", tekst: "»Jeg hørte dig i radioen,« siger hun koldt. »Det var dumt. Folk skal ikke samles. De skal ledes.«" },
+        { husker: "Risø-kæmperne kender dit navn", tekst: "»Og du har talt med misfostrene på Risø.« Hun ryster på hovedet. »De trækker vores vogne. Det er det eneste, de er gode til.«" },
+        { kraever: "Krags forseglede brev", tekst: "Hun ser på brevet i din lomme. »Behold bare Krags brev. Jeg ved, hvad der står i det. Han beder kæmpen om at komme ned i bunkeren og sove trygt. Han vil have en statue, ikke en konge.«" },
+      ],
+      valg: [
+        { tekst: "Knæl og sværg eden", til: 322 },
+        { tekst: "Sig nej", til: 323 },
+      ],
+    },
+
+    322: {
+      stemning: "borg",
+      tekst:
+        "Du knæler på stengulvet. Stormesteren lægger sit sværd på din skulder. Det er tungt og koldt. »Sværger du at tjene Det Hvide Kors, at adlyde Stormesteren og at samle den gamle verdens kraft under korset?«\n\n" +
+        "»Jeg sværger,« siger du.\n\n" +
+        "Ridderne slår på deres brystplader, så det drøner i hallen. »Frej,« siger Stormesteren uden at se på ham. »Du er væbner for vores nye ridder nu.« Frej træder frem og bukker. Da hun er gået, hvisker han: »Du ved godt, hvad hun vil gøre med Regan Vest, når hun har kæmpen, ikke? Hun vil tage alt, hvad I har. Luften med.«",
+      effekter: { husk: ["Du aflagde ed til Ridderskabet", "Frej fulgte med"], foelge: "Frej" },
+      valg: [
+        { tekst: "Rid mod nord i morgen", til: 328 },
+      ],
+    },
+
+    323: {
+      stemning: "fare",
+      tekst:
+        "Kasematten er en lang, fugtig gang under volden med jerndøre på begge sider. De smider dig ind i en celle uden lys. Fra cellerne omkring dig hører du hosten og mumlen. En kvinde synger stille. En mand bliver ved med at sige, at han kun tog et brød.\n\n" +
+        "Vandet drypper fra loftet. I hjørnet af cellen er der et rustent gitter over en afløbsrende. Det er løst i den ene side.",
+      ekstra: [
+        { husker: "Pølse fulgte med", tekst: "Du hører Pølse gø et sted udenfor, igen og igen, til en ridder råber, og gøen holder op. Du ved ikke, om det betyder noget godt eller noget skidt." },
+      ],
+      valg: [
+        { tekst: "Vent på natten", til: 325 },
+        { tekst: "Bryd gitteret op og kravl ud", test: "held", til: 326, ellers: 327 },
+      ],
+    },
+
+    324: {
+      stemning: "radio",
+      tekst:
+        "Gennem en gammel kloak og en kælder fuld af våben kommer du op under kommandantboligen. Gennem en revne i gulvet ser du lys og hører en radio knitre.\n\n" +
+        "Stormester Hilde Brahe står ved radioen. Og stemmen, der svarer hende, kender du. Den har talt til dig over højttalerne hver morgen, så længe du har levet.\n\n" +
+        "»Reaktoren er jeres, når kæmpen er hos mig,« siger Rigsforstander Krag. »Borgeren, jeg sendte, fører jer derhen. Bagefter har vi ikke mere brug for vedkommende. Gør det hurtigt.«\n\n" +
+        "Stormesteren slukker uden at svare. Hun står længe og ser på radioen. Så siger hun til sig selv: »Den gamle nar. Kæmpen bliver her.«",
+      ekstra: [
+        { husker: "Du befriede Grums fanger", tekst: "Den magre mand fra Grums lastrum klemmer din arm i mørket. Han har hørt det samme som dig." },
+      ],
+      valg: [
+        { tekst: "Kryb tilbage og find Frej", til: 325 },
+      ],
+    },
+
+    325: {
+      stemning: "borg",
+      billede: "assets/art/egne/frej.jpg",
+      billedtekst: "Frej",
+      tekst:
+        "Midt om natten lyder der et klik, og en dør går op. Frej står der med en lygte og sin alt for store rustning. »Shh,« siger han. »Jeg har nøglen til alt i Kastellet. Det er det eneste, en lærling får lov at have.«\n\n" +
+        "Han fører dig gennem mørke gange og op på volden, hvor vinden kommer ind fra Øresund. »Jeg har været lærling i fem år,« siger han. »Jeg har set dem hænge folk for at stjæle mad. Jeg har set dem lægge kæmper i lænker. Jeg troede, det var for at gøre landet godt igen.« Han ser ud over vandet. »Men hun vil bare eje det.«\n\n" +
+        "»Der er andre som mig. Nogle er allerede gået til Kronborg. Jeg går med dig, hvis du vil have mig.«",
+      effekter: { husk: "Frej fulgte med", foelge: "Frej" },
+      valg: [
+        { tekst: "Kravl ned ad volden og gå mod nord", til: 328 },
+      ],
+    },
+
+    326: {
+      stemning: "fare",
+      tekst:
+        "Gitteret giver sig med et skrig af rust. Du kravler gennem afløbet på maven, gennem slim og rotter og mørke, til du falder ned i voldgraven med et plask.\n\n" +
+        "Da du kravler op på den anden side, står der nogen og venter. En ung ridder i en alt for stor rustning, med en lygte. »Jeg skulle lige til at komme og hente dig,« siger Frej. »Men det her er også fint.«",
+      effekter: { husk: "Frej fulgte med", foelge: "Frej", udholdenhed: -1 },
+      valg: [
+        { tekst: "Løb med ham mod nord", til: 328 },
+      ],
+    },
+
+    327: {
+      stemning: "død",
+      tekst:
+        "Gitteret skriger, da du river i det, og lyden kaster ekko ned ad hele gangen. Du er halvvejs gennem afløbet, da lygterne kommer.\n\n" +
+        "Ved daggry fører de dig op på volden. Stormesteren står der selv. »Det er ikke for min skyld,« siger hun. »Det er for de andres. De skal se, hvad der sker.«\n\n" +
+        "Det sidste, du ser, er Øresund i morgensolen, blankt og stille, og langt ude mod nord de grønne tårne på Kronborg.",
+      slut: "død",
+      slutnavn: "Morgen på volden",
+    },
+
+    328: {
+      stemning: "sejr",
+      billede: "assets/art/egne/strandvejen.jpg",
+      billedtekst: "Strandvejen mod nord",
+      tekst:
+        "Strandvejen løber nordpå langs Øresund. De gamle villaer står med knuste ruder og haver, der er groet til i hyben og brombær. Vandet er blåt, og på den anden side kan du se Sverige, grønt og stille. Ingen ved, hvad der er derovre nu.\n\n" +
+        "Frej går ved din side i sin klirrende rustning. Han har taget hjelmen af og ser op på himlen, som om han også så den for første gang.\n\n" +
+        "Og langt ude mod nord, hvor landet næsten rører Sverige, rejser der sig nogle grønne kobbertårne over vandet. Kronborg.",
+      varianter: [
+        { husker: "Du aflagde ed til Ridderskabet", tekst: "Ridderne rider nordpå ad Strandvejen i en lang række, og du rider med. Rustningerne brummer, og de hvide kors vajer i vinden. Folk, der ser jer komme, gemmer sig.\n\nFrej går ved siden af din hest som din væbner. Han har ikke sagt noget hele dagen.\n\nOg langt ude mod nord, hvor landet næsten rører Sverige, rejser der sig nogle grønne kobbertårne over vandet. Kronborg." },
+      ],
+      ekstra: [
+        { husker: "Du ved, at luftrenseren dør", tekst: "Du tænker på Regan Vest. På luftrenseren, der hoster, og på Krag, der har vidst det i tyve år. På de 212, der ikke ved noget." },
+        { husker: "Radioen står med dig", tekst: "Kaldesignalet ligger i din lomme. Når du kalder, kommer de. Det har Natteravnen lovet." },
+        { husker: "Pølse fulgte med", tekst: "Pølse løber foran jer og gør ad mågerne. Han har aldrig set en måge, der ikke var værd at gø ad." },
+      ],
+      slut: "sejr",
+      slutnavn: "Kronborg i sigte",
+      fortsaet: { til: 401, tekst: "Fortsæt til kapitel 5: Kronborg" },
+    },
+
+    // ==========================================================
+    //  KAPITEL 5 · KRONBORG (skrives i næste opgave)
+    // ==========================================================
+    401: {
+      kapitel: "Kapitel 5 · Kronborg",
+      stemning: "borg",
+      tekst: "Kapitel 5 er ikke skrevet endnu. Kom snart tilbage!",
       slut: "sejr",
       slutnavn: "Fortsættes",
     },

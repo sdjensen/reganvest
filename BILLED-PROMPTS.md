@@ -32,6 +32,9 @@ python lav_billeder.py workflow_api.json --only 4 --overwrite --seed 99
 - **Ole Bisgaard:** a white-bearded old skipper in a navy peacoat and peaked cap, with a pipe
 - **Frej:** a lanky young man of twenty in a too-large suit of dented steel power armour with a white cross on a red field painted on the chest, helmet under the arm
 - **Ridder af Det Hvide Kors:** a knight in huge, bulky, hissing steel power armour like a walking tank, with a white cross on a red field painted on the chest and a visored helmet
+- **Store Karl:** a towering grey-green skinned mutant giant, twice the height of a man, wearing a tattered white lab coat as a cape and broken spectacles on a string around his neck
+- **Jens Kvist, Natteravnen (Forbrændt):** an ancient completely bald man with no hair at all, parchment-like, scarred brown skin, wearing a knitted cardigan and huge headphones
+- **Hilde Brahe:** a tall woman of fifty with a long grey braid, in gleaming white steel power armour with a red cross on the chest and a long red cloak
 - **Gamle Gudrun (Forbrændt):** a very old completely bald woman with no hair at all, her scalp and face covered in brown, wrinkled, parchment-like scarred skin, wrapped in a patched blanket
 
 ---
@@ -175,4 +178,51 @@ A violent night storm at sea: black waves as high as houses with white crests, l
 ### 27. `odde.png` – afsnit 220
 ```
 Dawn at a small harbour on a flat sandy spit of land with dunes and grey sea. On the pier stand several knights in huge, bulky, hissing steel power armour like walking tanks, with a white cross on a red field painted on their chests and visored helmets, checking the passengers who come down the gangway of an old patched ferry. One young knight in too-large dented armour holds his helmet under his arm. A young bunker dweller in their twenties in a blue jumpsuit with yellow stripes walks down the gangway, seen from behind.
+```
+
+## Kapitel 4 – Sjælland
+
+### 28. `motorvejen.png` – afsnit 310
+```
+An endless traffic jam of rusted rounded 1950s-style atomic cars in faded pastel colours, bumper to bumper on a straight old motorway across a flat grey Danish landscape, doors hanging open, suitcases spilling from boots, everything covered in grey dust and dry weeds. A broken overhead gantry sign with no readable text. a tall grown-up adult bunker dweller of about twenty-five, as tall as the other adults, in a blue jumpsuit with yellow stripes walks alone between the cars, seen from behind. No bodies visible. Flat land, no hills.
+```
+
+### 29. `risoe.png` – afsnit 303
+```
+A low flat peninsula on a calm grey fjord with tall reeds, old concrete research buildings and a huge cracked concrete dome with smoke rising from it. Seen from the viewpoint of a traveller looking up: three grey-green skinned mutant giants holding clubs made from old lamp posts tower over the viewer, and in the middle stands the largest giant: a towering grey-green skinned mutant giant, twice the height of a man, wearing a tattered white lab coat as a cape and broken spectacles on a string around his neck, looking down at the viewer with tired, intelligent eyes. No humans in the picture, only the giants. Completely flat Danish land, no mountains, no hills.
+```
+
+### 30. `domkirken.png` – afsnit 306
+```
+The ruined interior of a great red-brick Danish cathedral with two tall black spires, its roof gone and grey sky above. Ornate royal stone and marble coffins stand broken open along the aisle, their lids thrown on the floor. Dust and pale light fall through the empty windows. a tall grown-up adult bunker dweller of about twenty-five, as tall as the other adults, in a blue jumpsuit with yellow stripes stands small in the nave, seen from behind. No bodies, no people other than the bunker dweller.
+```
+
+### 31. `masten.png` – afsnit 311
+```
+A very tall, thin red-and-white radio and television mast held up by steel guy wires rises over a ruined district of tall black burnt-out 1960s apartment blocks under a heavy grey sky, a small light blinking at the very top. At its foot a shanty camp of containers and caravans with smoke from cooking fires. Two very old completely bald guards with no hair at all and parchment-like scarred brown skin, holding spears, block the way of a tall grown-up adult bunker dweller of about twenty-five, as tall as the other adults, in a blue jumpsuit with yellow stripes, seen from behind. Every person in the picture is a grown-up adult. Flat land.
+```
+
+### 32. `natteravnen.png` – afsnit 314
+```
+A tiny swaying steel room high at the top of a radio mast, with a small window showing grey sky and a ruined flat city far below. An ancient completely bald man with no hair at all, parchment-like, scarred brown skin, wearing a knitted cardigan and huge headphones, sits at an enormous glowing valve radio console full of dials, switches and red lamps, a microphone in front of him. a tall grown-up adult bunker dweller of about twenty-five, as tall as the other adults, in a blue jumpsuit with yellow stripes stands beside him, seen from the side.
+```
+
+### 33. `askebyen.png` – afsnit 319
+```
+A vast black plain of ash and rubble where a great city once stood, under a low red evening sky. In the distance the cracked dome of a great marble church stands like a broken eggshell. By the grey water lies a star-shaped fortress with green grass ramparts and red-and-white cross banners on poles, a line of small figures carrying water up a ramp to its gate. a tall grown-up adult bunker dweller of about twenty-five, as tall as the other adults, in a blue jumpsuit with yellow stripes stands at the edge of the plain, seen from behind. Completely flat Danish land, no mountains, no hills anywhere on the horizon.
+```
+
+### 34. `kastellet.png` – afsnit 321
+```
+A grand old hall in a fortress commander's house with tall windows, a long oak table and old war maps on the walls. A tall woman of fifty with a long grey braid, in gleaming white steel power armour with a red cross on the chest and a long red cloak, stands at the head of the table and points at a kneeling cushion on the floor. Behind her a lanky young man of twenty in a too-large suit of dented steel power armour with a white cross on a red field painted on the chest, helmet under the arm, looks down at the floor. a tall grown-up adult bunker dweller of about twenty-five, as tall as the other adults, in a blue jumpsuit with yellow stripes stands before her, seen from behind.
+```
+
+### 35. `frej.png` – afsnit 325
+```
+Night on the green grass rampart of a star-shaped fortress by the sea, a dark sound and a few distant lights across the water on a completely flat low coast, no mountains, no hills, stars overhead. A lanky young man of twenty in a too-large suit of dented steel power armour with a white cross on a red field painted on the chest, helmet under the arm, holds up a small lantern and looks out over the water with a sad, kind face. a tall grown-up adult bunker dweller of about twenty-five, as tall as the other adults, in a blue jumpsuit with yellow stripes stands beside him, seen from behind.
+```
+
+### 36. `strandvejen.png` – afsnit 328
+```
+An old coastal road running north along a bright blue sound on a clear day, lined with ruined white seaside villas with broken windows and overgrown gardens of wild roses and brambles. Far away to the north, on a low point of land by the water, rise the green copper spires and towers of a Renaissance castle on a low flat point of land, not an island. The far coast across the sound is low and flat, no mountains. a tall grown-up adult bunker dweller of about twenty-five, as tall as the other adults, in a blue jumpsuit with yellow stripes and a tall lanky grown-up man of twenty, a head taller than the bunker dweller, in a too-large suit of dented steel power armour with a white cross on a red field, walk together up the road, seen from behind. Both are grown-up adults; no children in the picture. Flat coast, no hills.
 ```

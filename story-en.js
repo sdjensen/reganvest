@@ -16,6 +16,7 @@ window.STORY_EN = {
     "Chapter 1 · The Door Beneath Rold Forest",
     "Chapter 2 · Aalborg",
     "Chapter 3 · Across the Water",
+    "Chapter 4 · Zealand",
   ],
 
   genstande: {
@@ -30,12 +31,15 @@ window.STORY_EN = {
     "Natteravnens frekvens": { navn: "The Night Raven’s frequency", tekst: "A scrap of paper from lighthouse keeper Aage with some numbers: the Night Raven’s secret frequency. “Tell him Aage sent you.”" },
     "Tomater": { navn: "Tomatoes", tekst: "A bag of tomatoes from the greenhouses on Dronning Ingrid. Red, sweet and completely free of radiation. Almost." },
     "Røget sild": { navn: "Smoked herring", tekst: "Smoked herring and lingonberry jam from Anholt. “Good for the chest and for the spirits.”" },
+    "Dåse med atomkaffe": { navn: "Can of atomic coffee", tekst: "An unopened can of Atomic Coffee from 2069, “The Fastest Cup in the North”. Mads the Mole smiles on the label. It fizzes when you shake it." },
+    "Radioens kaldesignal": { navn: "The radio call sign", tekst: "A scrap of cardboard with the Night Raven’s call sign in his shaky handwriting. “When you call, I will call them all.”" },
     "Jodtabletter": { navn: "Iodine tablets", tekst: "Old Gudrun’s little jar of white pills. “Against the radiation,” she said. “It comes anyway. But slower.”" },
   },
 
   foelgesvende: {
     "Pølse": { navn: "Sausage", tekst: "A big spotted wasteland dog with one ear. He eats everything, including things that are not food, and he is afraid of nothing except thunderstorms.", handling: "Sausage bites the enemy in the leg" },
     "Hr. Jespersen": { navn: "Mr. Jespersen", tekst: "Dybhvælv’s service robot from the Aalborg branch. Three arms, two lamps for eyes and a bowler hat welded on. Extremely polite, even when he hits.", handling: "Mr. Jespersen strikes with all three arms. “Sorry!”" },
+    "Frej": { navn: "Frej", tekst: "Frej, apprentice of the Knights of the White Cross. Tall and thin in dented armour far too big for him. He has keys to everything in the Kastellet and doubts almost all of it.", handling: "Frej swings his far-too-big sword" },
     "Sigrid": { navn: "Sigrid", tekst: "Sigrid Mudfoot, smuggler from the Limfjord. Shaved head, fishhooks tattooed on her arms and a harpoon she never goes without.", handling: "Sigrid fires her harpoon" },
   },
 
@@ -58,6 +62,15 @@ window.STORY_EN = {
     laug: { titel: "Friend of the Guild", tekst: "Defended Dronning Ingrid and earned the ferry token." },
     aage: { titel: "The Lighthouse Keeper’s Secret", tekst: "Got the Night Raven’s secret frequency from lighthouse keeper Aage." },
     faergen: { titel: "Across the Kattegat", tekst: "Reached Sjællands Odde." },
+    kaemper: { titel: "Big Karl’s Peace", tekst: "Made peace with the Risø giants without a fight." },
+    rodt: { titel: "I Had Forgotten Red", tekst: "Gave Big Karl a tomato." },
+    kongerne: { titel: "Among the Kings", tekst: "Slept in Roskilde Cathedral." },
+    koeen: { titel: "The Last Queue", tekst: "Searched the cars on the motorway." },
+    kvist: { titel: "The Night Raven’s Voice", tekst: "Found Jens Kvist in the Gladsaxe mast." },
+    taleren: { titel: "Can You Hear Me, Denmark?", tekst: "Spoke on the radio to the whole country." },
+    ed: { titel: "Beneath the Cross", tekst: "Swore the oath to the Order." },
+    lyttede: { titel: "The Regent’s Voice", tekst: "Overheard Krag talking to the Grand Master." },
+    frej: { titel: "The Apprentice", tekst: "Took Frej along from the Kastellet." },
     boelgen: { titel: "The Most Beautiful Wave", tekst: "Went out on deck in the storm." },
   },
 
@@ -72,6 +85,12 @@ window.STORY_EN = {
     kattegat: "Dronning Ingrid",
     anholt: "Anholt",
     odde: "Sjællands Odde",
+    risoe: "Risø",
+    roskilde: "Roskilde",
+    motorvejen: "The motorway",
+    gladsaxe: "The Gladsaxe mast",
+    kastellet: "The Kastellet",
+    strandvejen: "The coast road",
   },
 
   afsnit: {
@@ -749,7 +768,283 @@ window.STORY_EN = {
 
     301: {
       kapitel: "Chapter 4 · Zealand",
-      tekst: "Chapter 4 has not been written yet. Come back soon!",
+      tekst:
+        "Zealand is grey and flat and quiet. You walk all morning along old farm tracks where the fence posts stand like rotten teeth and nobody has ploughed for two hundred years. No birds sing here. Only the wind.\n\n" +
+        "At noon the road forks. To the south-east the water of Roskilde Fjord glints, and in the mud along the shore there are tracks of something very large. To the east the old motorway runs, straight as a ruler, towards the Gladsaxe mast and Copenhagen. It is full of cars.",
+      ekstra: [
+        "Bisse walks ten paces behind you, whistling. He doesn’t say much. He doesn’t need to. You know exactly who he is going to hand you over to.",
+        "Sausage has his nose to the ground and his one ear standing straight up. He doesn’t like this island. He doesn’t say so, but you can tell.",
+        "“I must point out that Dybhvælv Ltd. no longer has branches on Zealand,” says Mr. Jespersen. “I have tried calling every one of them. Nobody picks up.”",
+      ],
+      valg: ["Follow the fjord and the huge tracks", "Take the motorway towards the mast"],
+    },
+
+    302: {
+      tekst:
+        "The fjord lies smooth and still, with reeds as tall as a man. The tracks in the mud are as long as your arm and as deep as a bucket. Someone walked here last night. More than one.\n\n" +
+        "Out on a low peninsula you see some old concrete buildings and a big, cracked dome. Smoke is rising from it. The tracks lead straight there.",
+      valg: ["Follow the tracks out to the dome", "Take a wide detour inland towards Roskilde"],
+    },
+
+    303: {
+      billedtekst: "Big Karl at Risø",
+      tekst:
+        "You are only halfway out on the peninsula when the ground shakes. Three giants step out from behind a wall. Their skin is grey-green and they are twice the height of a man, and they carry clubs made from old lamp posts.\n\n" +
+        "Behind them comes the biggest of them all. He has a tattered white lab coat slung over his shoulders like a cape, and a pair of broken spectacles hangs on a string around his neck. “This was once Risø Research Station,” he says, in a voice like a thunderclap that has grown tired. “Atomic research. For Denmark’s future.” He sweeps an arm at himself and the others. “Welcome to the future. My name is Karl. What do you want here?”",
+      ekstra: [
+        "Bisse is gone. You saw him run the moment the ground began to shake.",
+      ],
+      valg: ["Tell him the truth about Holger and Regan Vest", "Offer them your tomatoes", "Offer to repair something with Bodil’s tools", "Draw the rifle"],
+    },
+
+    304: {
+      tekst:
+        "Karl sits down on a toppled block of concrete, which creaks. He listens until you are finished. Then he laughs, a long, heavy laugh with no joy in it.\n\n" +
+        "“An old giant who slept too long in a cellar. And everyone wants to own him.” He points east. “The knights come here every spring. They take the strongest of us away in chains and set them to pull their wagons. The ones who can’t go on don’t come home.” He looks at you. “If your old king makes those steel tins stop doing that, then Risø will remember your name. And if not, we never met.”\n\n" +
+        "He stands up. “My people will walk you to Roskilde. No one will touch you as long as they walk at your side.”",
+      ekstra: [
+        "Sausage has settled down against Karl’s leg, and Karl lets him lie there. “He’s the first who hasn’t run away screaming in forty years,” he says.",
+      ],
+      valg: ["Walk with the giants towards Roskilde", "Ask them to show you a way to the mast at Gladsaxe"],
+    },
+
+    305: {
+      tekst:
+        "Karl sighs, as if he had hoped for something else. “Always the same,” he says, and steps aside. The nearest giant raises his lamp post.",
+      kamp: ["Risø giant"],
+      flygt: "Run out into the reeds",
+      valg: ["Run before the others come"],
+    },
+
+    306: {
+      billedtekst: "Roskilde Cathedral",
+      tekst:
+        "Roskilde is a town of burnt walls, but the cathedral still stands. The roof is gone and the two pointed spires are black with soot, but the red walls hold.\n\n" +
+        "In front of the door stands a row of gallows. Six people hang from them, grown men and women in rags, and around each of their necks hangs a sign: THIEF. BY THE GRAND MASTER’S JUDGEMENT. The ravens have been at them a long time.\n\n" +
+        "Inside, the coffins of the kings lie open. Someone has broken the lid off every single one and taken everything that was gold. Christian the Fourth lies with his hands folded over nothing.",
+      ekstra: [
+        "The giants won’t go further than the town gate. “The knights come here often,” says one, looking at the gallows. “Good luck, little blue.”",
+        "Mr. Jespersen takes off his hat. He can’t, it is welded on, but he tries.",
+      ],
+      valg: ["Sleep in the cathedral tonight", "Go on towards the mast at once"],
+    },
+
+    307: {
+      tekst:
+        "You lie down in a corner of the choir and sleep among the dead kings. You dream of Mads the Mole, digging and digging and never coming up.\n\n" +
+        "When you wake, there is a blanket over you. An old Burnt man is sitting on the altar steps, watching you. “I look after them,” he says, nodding at the coffins. “There’s nobody else who does.”\n\n" +
+        "He helps you up. “The kings slept here for many hundreds of years, and none of them woke. That was probably for the best.” He looks at you with his milk-white eyes. “Beware of the ones who do.”",
+      valg: ["Walk towards the mast at Gladsaxe"],
+    },
+
+    308: {
+      tekst:
+        "Karl leads you in under the dome to an old water pump that coughs and spits. “It hasn’t worked properly in twenty years,” he says. “We drink the water from the fjord. That’s why we look like this.” He does not smile.\n\n" +
+        "You take the pump apart with Bodil’s spanners, clean the valves and wind duct tape around the cracked hose. After an hour, clear water runs from the tap. The giants stand in a circle and watch in total silence. Then Karl drinks, for a long time.",
+      valg: ["Tell them why you have come"],
+    },
+
+    309: {
+      tekst:
+        "You hold out the bag. Karl takes a single tomato between two fingers as if it were an egg. He smells it. Then he eats it and closes his eyes.\n\n" +
+        "“Red,” he says quietly. “I had forgotten anything could be red.” He shares the rest among the giants, one each, and nobody says anything for a long time.",
+      valg: ["Tell them why you have come"],
+    },
+
+    310: {
+      billedtekst: "The Last Queue",
+      tekst:
+        "The motorway is one long queue. Atomic cars in every colour stand bumper to bumper as far as you can see, doors open and boots full of suitcases. This is where they were stuck when the Long Afternoon came: 5 June 2069, at 14.12. Everyone wanted out of the city at once.\n\n" +
+        "In some of the cabs the drivers are still sitting, dry and light as paper, with their hands on the wheel. On a sign above the road you can still read: COPENHAGEN 34. Beneath it someone has painted in red: NO.\n\n" +
+        "The ArmPilot ticks calmly. Most of the radiation is gone. Most of it.",
+      valg: ["Search the cars for caps and supplies", "Walk past quickly without touching anything"],
+    },
+
+    311: {
+      billedtekst: "The Gladsaxe Mast",
+      tekst:
+        "Gladsaxe is a forest of old tower blocks, black and empty like burnt-out candles. In the middle of them stands the mast: thin and red and white and more than two hundred metres tall, held up by steel cables that sing in the wind. At the very top a small lamp blinks.\n\n" +
+        "At the foot of the mast people live in containers and caravans. They are Burnt Ones, all of them, with skin like crumpled parchment. When they see your blue suit, it goes quiet. Two guards with spears step forward. “Bunker folk,” says one, and spits. “You dug yourselves in and let us burn. What do you want?”",
+      ekstra: [
+        "Two of Karl’s giants are standing at the edge of the camp. They have followed you all the way without a word. The guards glance at them nervously.",
+      ],
+      valg: ["Say that Aage on Anholt sent you", "Say that Big Karl sent you", "Ask to speak with the Night Raven", "Push them aside"],
+    },
+
+    312: {
+      tekst:
+        "You go from car to car and try not to look at the drivers. In a glovebox you find a whole purse of bottle caps. In a boot there is an unopened can of Atomic Coffee, “The Fastest Cup in the North”, with Mads the Mole on the label.",
+      valg: ["Go on towards the mast"],
+    },
+
+    313: {
+      tekst:
+        "You open the boot of a big green atomic car, and the ArmPilot starts to howl. The engine in this one has been leaking for two hundred years. You slam the lid, but you can feel it in your mouth, a taste of metal.\n\n" +
+        "For the rest of the day you are dizzy, and in the evening you throw up by the roadside.",
+      valg: ["Drag yourself on towards the mast"],
+    },
+
+    314: {
+      billedtekst: "The Night Raven",
+      tekst:
+        "The guards lead you into the mast and up a ladder that goes on and on and on. At the very top, in a small steel room that sways in the wind, a very old man sits at a radio desk full of glowing valves. His skin is like parchment, and he wears a knitted cardigan and enormous headphones.\n\n" +
+        "“Jens Kvist,” he says in a hoarse voice. “The Night Raven. Radio Free Denmark. I have broadcast every single night since 5 June 2069. It was me who told of Holger. The fishermen at Helsingør saw him.” He looks at your suit. “Regan Vest. I know your voice. Your Regent has called me every month for twenty years. He asks for spare parts for an air purifier. It is dying, citizen. He has known for a long time.”\n\n" +
+        "He turns a dial. “And a week ago he called the Knights. He promised them the bunker’s old reactor if they catch Holger and send him north.”",
+      ekstra: [
+        "You already knew it from Bodil. But it is something else to hear it from a stranger who has known for twenty years.",
+      ],
+      valg: ["Speak on the radio to the whole country", "Say no. It’s too dangerous"],
+    },
+
+    315: {
+      tekst:
+        "The Night Raven comes down the ladder himself, slowly, rung by rung. He looks for a long time at the two guards lying in the dust. “Ib and Sonja,” he says. “They looked after me for thirty years.”\n\n" +
+        "Then he looks at you. “I will tell you what I know all the same. The truth is not mine to hold back.” He tells you about your Regent, who has called over the radio every month for twenty years for spare parts. “Your air purifier is dying. And now he has promised the Knights the bunker’s reactor if they catch Holger for him.”\n\n" +
+        "He turns and starts back up the ladder. “But my radio you will not have. Go now.”",
+      valg: ["Walk towards Copenhagen"],
+    },
+
+    316: {
+      tekst:
+        "“I thought as much,” says the guard, and lowers his spear.",
+      kamp: ["Burnt guard", "Burnt guard with a club"],
+      flygt: "Run off between the tower blocks and on towards Copenhagen",
+      valg: ["Wait for someone to come down from the mast"],
+    },
+
+    317: {
+      tekst:
+        "The Night Raven hands you the microphone. It is heavy and warm. “Just say what you have seen,” he says. “People don’t need any more who lie to them.”\n\n" +
+        "So you tell it. About Regan Vest and the 212 citizens and the coughing air purifier. About the sky, which you saw for the first time. About the old giant under Kronborg whom everyone wants to own and nobody has asked anything. You say you are going there. And that you would like some company.\n\n" +
+        "When you let go of the button, there is silence for a long time. Then the lamps on the radio desk begin to blink, one after another. Voices call from Møn and Falster, from Funen and Lolland. Someone is singing. Someone is crying. The Night Raven takes off his headphones and looks at you. “I have waited two hundred years for this.”\n\n" +
+        "He writes a call sign on a scrap of cardboard and gives it to you. “When you are at Kronborg, call me. Then I will call them all.”",
+      ekstra: [
+        "One of the voices comes all the way from Rebild. “We hear you, you from the bunker!” It is the old man with the star-spangled banner. You can hear him smiling.",
+        "Ulla Strand calls from Aalborg, calm and dry as ever. “The Co-op is sending two wagons of seed. We share equally.”",
+        "Last comes Bisgaard’s voice, crackling from the ferry’s radio in the middle of the Kattegat. “Dronning Ingrid sails when you call.”",
+      ],
+      valg: ["Walk towards Copenhagen"],
+    },
+
+    318: {
+      tekst:
+        "The Night Raven nods slowly, as if he had expected it. “Many say that,” he says. “And then they sit in their holes while the world goes by.” He puts his headphones back on and turns his back to you.\n\n" +
+        "As you climb down the ladder, you hear him broadcasting. He is playing an old Gasolin’ record. It is the only thing he has left to give.",
+      valg: ["Walk towards Copenhagen"],
+    },
+
+    319: {
+      billedtekst: "What Was Copenhagen",
+      tekst:
+        "Where Copenhagen lay there is a black plain. The Ash City, people call it. To the north the dome of the Marble Church stands like a cracked eggshell, and out by the water lies a star of green ramparts: the Kastellet. It is the only thing still standing whole.\n\n" +
+        "White crosses on red fly from the ramparts, and you can hear the hum of the armour all the way out here. A long line of people in chains is hauling water up the ramp to the gate.",
+      varianter: [
+        "Where Copenhagen lay there is a black plain. In the middle of it, by a fire of old car tyres, Captain Grum sits waiting. Bisse stands at his side and waves to you.\n\n“There she is,” says Grum. “Or he. Never could tell you bunker rats apart.” He stands up. “You’re taking us to the giant. Tonight.”",
+      ],
+      ekstra: [
+        "Among the ruins a thin man stands waving. You know him. He was one of the prisoners in Grum’s hold. “We live here now,” he says. “We know every way into the Kastellet. Even the ones the Knights have forgotten.”",
+      ],
+      valg: ["Walk up to the Kastellet gate", "Sneak in across the moat when it gets dark", "Follow the freed prisoners through the forgotten passages", "Stand up in front of Grum"],
+    },
+
+    320: {
+      tekst:
+        "“No,” you say.\n\n" +
+        "Grum looks at you for a long time. Then he laughs and draws his sawn-off shotgun. “I liked you,” he says. “That’s why I’m doing it myself.”",
+      kamp: ["Bisse", "Captain Grum"],
+      flygt: "Run for the Kastellet gate and shout for help",
+      valg: ["Tear Grum’s chain of caps off him and walk up to the Kastellet"],
+    },
+
+    321: {
+      billedtekst: "Grand Master Hilde Brahe",
+      tekst:
+        "The knights lead you through the gate and across a courtyard full of old war materiel: tanks, rockets, a helicopter without rotors. In the commandant’s house sits the Grand Master. Hilde Brahe is tall, with a long grey braid and white armour that shines as if it were new.\n\n" +
+        "“The Regent’s messenger,” she says. “Krag has told us all about you. He called us a week ago. He offered us Regan Vest’s reactor if we catch the giant and send him north to his bunker.” She smiles, though her eyes do not. “But why would we give the greatest knight in Denmark’s history to a man in a hole? Holger belongs here. With us.”\n\n" +
+        "She stands up. “Tomorrow we ride for Kronborg. Kneel and swear the oath to the Order, and you ride with us. Otherwise you go to the Casemates.” Behind her stands Frej, the apprentice from Odde, in his far-too-big armour. He is looking at the floor.",
+      ekstra: [
+        "“I heard you on the radio,” she says coldly. “That was foolish. People are not to be gathered. They are to be led.”",
+        "“And you have spoken with the freaks at Risø.” She shakes her head. “They pull our wagons. It is the only thing they are good for.”",
+        "She glances at the letter in your pocket. “Keep Krag’s letter. I know what it says. He asks the giant to come down into the bunker and sleep safely. He wants a statue, not a king.”",
+      ],
+      valg: ["Kneel and swear the oath", "Say no"],
+    },
+
+    322: {
+      tekst:
+        "You kneel on the stone floor. The Grand Master lays her sword on your shoulder. It is heavy and cold. “Do you swear to serve the White Cross, to obey the Grand Master and to gather the power of the old world beneath the cross?”\n\n" +
+        "“I swear,” you say.\n\n" +
+        "The knights strike their breastplates so that the hall booms. “Frej,” says the Grand Master without looking at him. “You are squire to our new knight now.” Frej steps forward and bows. When she has gone, he whispers: “You do know what she’ll do with Regan Vest once she has the giant, don’t you? She’ll take everything you have. The air too.”",
+      valg: ["Ride north tomorrow"],
+    },
+
+    323: {
+      tekst:
+        "The Casemates are a long, damp passage under the rampart with iron doors on both sides. They throw you into a cell without light. From the cells around you, you hear coughing and muttering. A woman is singing softly. A man keeps saying he only took a loaf of bread.\n\n" +
+        "Water drips from the ceiling. In the corner of the cell there is a rusty grate over a drain. It is loose on one side.",
+      ekstra: [
+        "You hear Sausage barking somewhere outside, again and again, until a knight shouts and the barking stops. You don’t know whether that means something good or something bad.",
+      ],
+      valg: ["Wait for nightfall", "Prise the grate open and crawl out"],
+    },
+
+    324: {
+      tekst:
+        "Through an old sewer and a cellar full of weapons you come up beneath the commandant’s house. Through a crack in the floor you see light and hear a radio crackle.\n\n" +
+        "Grand Master Hilde Brahe is standing by the radio. And the voice that answers her, you know. It has spoken to you over the loudspeakers every morning for as long as you have lived.\n\n" +
+        "“The reactor is yours when the giant is with me,” says Regent Krag. “The citizen I sent will lead you to him. After that we will have no further use for them. Make it quick.”\n\n" +
+        "The Grand Master switches off without answering. She stands looking at the radio for a long time. Then she says to herself: “The old fool. The giant stays here.”",
+      ekstra: [
+        "The thin man from Grum’s hold squeezes your arm in the dark. He heard the same as you.",
+      ],
+      valg: ["Crawl back and find Frej"],
+    },
+
+    325: {
+      billedtekst: "Frej",
+      tekst:
+        "In the middle of the night there is a click, and a door opens. Frej stands there with a lantern and his far-too-big armour. “Shh,” he says. “I have the key to everything in the Kastellet. It’s the only thing an apprentice is allowed to have.”\n\n" +
+        "He leads you through dark passages and up onto the rampart, where the wind comes in off the Øresund. “I’ve been an apprentice for five years,” he says. “I’ve seen them hang people for stealing food. I’ve seen them put giants in chains. I thought it was to make the land good again.” He looks out over the water. “But she just wants to own it.”\n\n" +
+        "“There are others like me. Some have already gone to Kronborg. I’ll come with you, if you’ll have me.”",
+      valg: ["Climb down the rampart and head north"],
+    },
+
+    326: {
+      tekst:
+        "The grate gives with a shriek of rust. You crawl through the drain on your belly, through slime and rats and darkness, until you drop into the moat with a splash.\n\n" +
+        "When you crawl out on the other side, someone is standing there waiting. A young knight in far-too-big armour, with a lantern. “I was just about to come and get you,” says Frej. “But this works too.”",
+      valg: ["Run north with him"],
+    },
+
+    327: {
+      tekst:
+        "The grate shrieks as you tear at it, and the sound echoes down the whole passage. You are halfway through the drain when the lanterns come.\n\n" +
+        "At dawn they lead you up onto the rampart. The Grand Master is there herself. “It’s not for my sake,” she says. “It’s for the others. They must see what happens.”\n\n" +
+        "The last thing you see is the Øresund in the morning sun, smooth and still, and far away to the north the green towers of Kronborg.",
+      slutnavn: "Morning on the Rampart",
+    },
+
+    328: {
+      billedtekst: "The Coast Road North",
+      tekst:
+        "The Strandvejen coast road runs north along the Øresund. The old villas stand with broken windows and gardens overgrown with wild roses and brambles. The water is blue, and on the other side you can see Sweden, green and quiet. No one knows what is over there now.\n\n" +
+        "Frej walks at your side in his clanking armour. He has taken off his helmet and is looking up at the sky, as if he too were seeing it for the first time.\n\n" +
+        "And far away to the north, where the land almost touches Sweden, green copper towers rise above the water. Kronborg.",
+      varianter: [
+        "The knights ride north along the Strandvejen in a long column, and you ride with them. The armour hums, and the white crosses flutter in the wind. People who see you coming hide.\n\nFrej walks beside your horse as your squire. He has not said a word all day.\n\nAnd far away to the north, where the land almost touches Sweden, green copper towers rise above the water. Kronborg.",
+      ],
+      ekstra: [
+        "You think of Regan Vest. Of the air purifier coughing, and of Krag, who has known for twenty years. Of the 212 who know nothing.",
+        "The call sign is in your pocket. When you call, they will come. The Night Raven promised.",
+        "Sausage runs ahead of you, barking at the gulls. He has never seen a gull that wasn’t worth barking at.",
+      ],
+      slutnavn: "Kronborg in Sight",
+      fortsaet: "Continue to chapter 5: Kronborg",
+    },
+
+    401: {
+      kapitel: "Chapter 5 · Kronborg",
+      tekst: "Chapter 5 has not been written yet. Come back soon!",
       slutnavn: "To Be Continued",
     },
   },
