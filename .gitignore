@@ -1,0 +1,12 @@
+# Store originalbilleder fra ComfyUI – spillet bruger de komprimerede i assets/art/egne/
+tools/art/originaler/
+
+# Python-cache
+__pycache__/
+*.pyc
+
+# Lokale Claude-indstillinger
+.claude/
+
+# Superpowers workspace
+.superpowers/
