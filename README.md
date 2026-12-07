@@ -2,6 +2,8 @@
 
 Et tosproget (dansk/engelsk) eventyr fra ødemarken, hvor DU bestemmer. En hyllest til Fallout, set med danske øjne: Atomkrigen kom, og rigets ledelse overlevede i bunkeren Regan Vest under Rold Skov. Du er født dernede. Nu går et rygte gennem gangene om, at Holger Danske er vågnet i kælderen under Kronborg, og du bliver sendt op for at finde ham.
 
+**Spil det her:** https://sdjensen.github.io/reganvest/
+
 | Kapitel | Afsnit |
 |---|---|
 | 1 · Døren under Rold Skov / The Door Beneath Rold Forest | 1–22 |
