@@ -15,6 +15,7 @@ window.STORY_EN = {
   kapitler: [
     "Chapter 1 · The Door Beneath Rold Forest",
     "Chapter 2 · Aalborg",
+    "Chapter 3 · Across the Water",
   ],
 
   genstande: {
@@ -25,6 +26,10 @@ window.STORY_EN = {
     "Rustent jagtgevær": { navn: "Rusty hunting rifle", tekst: "A hunting rifle from the bunker’s armoury. It is older than your great-grandfather, but it works. Mostly." },
     "Algebrød": { navn: "Algae bread", tekst: "A greenish loaf from the bunker’s algae tanks. It tastes of pond and cardboard, but it fills you up." },
     "Andelens kapselpung": { navn: "The Co-op’s cap purse", tekst: "A heavy leather purse from the Co-op in Aalborg with a little ear of wheat branded into the leather. “We share equally,” said Ulla Strand." },
+    "Færgebilletten": { navn: "The ferry token", tekst: "A small, worn brass token with a ferry anchor. Only the Ferry Guild’s folk have one. “Dronning Ingrid will always sail for you,” said Ole Bisgaard." },
+    "Natteravnens frekvens": { navn: "The Night Raven’s frequency", tekst: "A scrap of paper from lighthouse keeper Aage with some numbers: the Night Raven’s secret frequency. “Tell him Aage sent you.”" },
+    "Tomater": { navn: "Tomatoes", tekst: "A bag of tomatoes from the greenhouses on Dronning Ingrid. Red, sweet and completely free of radiation. Almost." },
+    "Røget sild": { navn: "Smoked herring", tekst: "Smoked herring and lingonberry jam from Anholt. “Good for the chest and for the spirits.”" },
     "Jodtabletter": { navn: "Iodine tablets", tekst: "Old Gudrun’s little jar of white pills. “Against the radiation,” she said. “It comes anyway. But slower.”" },
   },
 
@@ -47,6 +52,13 @@ window.STORY_EN = {
     grum: { titel: "Fall of the Caps", tekst: "Defeated Captain Grum on his own ship." },
     solgt: { titel: "One of the Caps", tekst: "Accepted Captain Grum’s deal." },
     spyt: { titel: "Brave, But Not Clever", tekst: "Spat in Captain Grum’s face." },
+    brudt: { titel: "Torn Off", tekst: "Tore off Grum’s badge and turned on Bisse." },
+    minen: { titel: "Sharp Eyes", tekst: "Spotted the mine before it was too late." },
+    dieselen: { titel: "Purring Like a Cat", tekst: "Got the ferry’s old diesel running again." },
+    laug: { titel: "Friend of the Guild", tekst: "Defended Dronning Ingrid and earned the ferry token." },
+    aage: { titel: "The Lighthouse Keeper’s Secret", tekst: "Got the Night Raven’s secret frequency from lighthouse keeper Aage." },
+    faergen: { titel: "Across the Kattegat", tekst: "Reached Sjællands Odde." },
+    boelgen: { titel: "The Most Beautiful Wave", tekst: "Went out on deck in the storm." },
   },
 
   steder: {
@@ -57,6 +69,9 @@ window.STORY_EN = {
     aalborg: "Aalborg",
     havnen: "Grum’s ferry",
     hals: "Hals",
+    kattegat: "Dronning Ingrid",
+    anholt: "Anholt",
+    odde: "Sjællands Odde",
   },
 
   afsnit: {
@@ -500,7 +515,241 @@ window.STORY_EN = {
 
     201: {
       kapitel: "Chapter 3 · Across the Water",
-      tekst: "Chapter 3 has not been written yet. Come back soon!",
+      billedtekst: "Dronning Ingrid docks at Hals",
+      tekst:
+        "The ferry docks at Hals with a crash that makes the whole pier shake. Dronning Ingrid is as big as a town and patched with so many sheets of tin that she looks like a quilt. Chickens wander between the stalls on the car deck, and up on the sun deck stand greenhouses made from old windscreens.\n\n" +
+        "An old man with a white beard, a pipe and a cap comes down the gangway. “Ole Bisgaard, skipper,” he says. “Dronning Ingrid has crossed the Kattegat every week for two hundred years. We have never skipped a crossing. Not one.”\n\n" +
+        "He looks you up and down. “We don’t take caps. The Guild sails for those who contribute. If you can work, you can come.”",
+      varianter: [
+        "The ferry docks at Hals with a crash that makes the whole pier shake. Dronning Ingrid is as big as a town and patched with so many sheets of tin that she looks like a quilt.\n\nAn old man with a white beard and a pipe comes down the gangway. He notices Grum’s black badge on your suit, and Bisse and the big silent woman behind you, and he stops.\n\n“Ole Bisgaard, skipper,” he says coldly. “The Guild sails for those who contribute. Grum’s people don’t contribute. They take.” Bisse smiles and rests his hand on his knife.",
+      ],
+      valg: ["Say you would like to work for your passage", "Let Bisse talk to the skipper", "Tear off Grum’s badge and turn on Bisse"],
+    },
+
+    202: {
+      billedtekst: "Life aboard Dronning Ingrid",
+      tekst:
+        "Dronning Ingrid is not just a ferry. She is a whole village that sails. People live in the old lorries on the car deck, and there is a laundry, a smithy, a school in the old cafeteria and a man who plays the accordion for the seagulls.\n\n" +
+        "“Everyone works,” says Bisgaard. “The children learn to read, the old folk mend nets, and the rest of us keep her afloat.” He pats the rail as if the ferry were an old horse. “What can you do?”",
+      ekstra: [
+        "Bisgaard looks at Grum’s badge lying torn on the deck. “We sail with those who choose right in the end,” he says. “Even if they took their time about it.”",
+        "Mr. Jespersen has already started polishing the brass on the stairs. Nobody asked him to.",
+      ],
+      valg: ["Help out in the engine room", "Help out in the greenhouses on the sun deck", "Keep lookout on the bridge"],
+    },
+
+    203: {
+      tekst:
+        "Bisse walks right up to Bisgaard and puts the knife to his throat. It happens so fast nobody has time to say anything. “We’re coming along,” says Bisse pleasantly. “And we sail for free. Otherwise you won’t be sailing anywhere ever again.”\n\n" +
+        "Bisgaard does not tremble. He just looks at you over Bisse’s shoulder, for a long time. Then he nods to his people. “Let them aboard.”\n\n" +
+        "For the whole crossing the Guild folk give you a wide berth, as if you were a disease. The children are kept indoors. Nobody says a word to you. At Anholt the ferry docks to take on water and fish.",
+      valg: ["Go ashore on Anholt"],
+    },
+
+    204: {
+      tekst:
+        "You tear the black badge off your suit and throw it at Bisse’s feet. “I’m done with Grum,” you say.\n\n" +
+        "Bisse looks at the badge and then at you. “Grum will be sad,” he says, drawing his knife. Behind him the big woman clenches her fists.",
+      kamp: ["Bisse", "The silent woman"],
+      valg: ["Go aboard and offer to work for your passage"],
+    },
+
+    205: {
+      tekst:
+        "The engine room is hot and loud. The great diesel is older than Regan Vest, and it coughs exactly like the air purifier back home. A chief engineer with soot on his face looks at you. “Shelter folk, eh? Then you know something about old machines. She’s losing power, and I can’t work out why.”",
+      ekstra: [
+        "Mr. Jespersen hovers over to the engine and listens. “Fuel filter number three,” he says. “The same sound as the Dybhvælv generator, model 1961. An excellent model.”",
+      ],
+      valg: ["Take the filters apart with Bodil’s tools", "Let Mr. Jespersen show the way", "Try your luck"],
+    },
+
+    206: {
+      billedtekst: "The greenhouses on the sun deck",
+      tekst:
+        "Up on the sun deck stand greenhouses built from old car windows, and inside them tomatoes grow in tyres and potatoes in barrels. It is the greenest place you have ever seen in your life.\n\n" +
+        "The gardener is called Lis. She is young, with dirt under her nails and a pencil behind her ear. “Anything can grow if you give it time,” she says. “Even here.” While you weed, she tells you the latest news from Zealand: “The knights have taken the harbour at Sjællands Odde. They search everyone who comes ashore. They’re looking for someone.”\n\n" +
+        "When you are done, she fills a bag with tomatoes for you.",
+      ekstra: [
+        "When you tell her about the Co-op’s seeds, her eyes light up. “If you ever need someone who can make them grow, just say the word.”",
+      ],
+      valg: ["Go down on deck when it gets dark"],
+    },
+
+    207: {
+      tekst:
+        "From the bridge you can see across the whole Kattegat. The waves are grey and heavy, and a single gull follows the ferry. The mate hands you an old pair of binoculars. “Keep an eye on the water ahead. There are still mines from the war. They come up after a storm.”\n\n" +
+        "For hours you see nothing but waves. Then something glints. A round, rusty ball with spikes bobs in the water, right ahead of the bow.",
+      valg: ["Shout and point"],
+    },
+
+    208: {
+      tekst:
+        "“Mine to starboard!” The mate throws the wheel round, and the great ferry turns slowly, slowly. The mine slides past so close you can see the rust on its spikes.\n\n" +
+        "Bisgaard comes up to the bridge and looks at you. Then he takes his pipe out of his mouth. “Well spotted, shelter. Very well spotted.”",
+      valg: ["Stay on the bridge until it gets dark"],
+    },
+
+    209: {
+      tekst:
+        "It takes all afternoon. But when you screw the last filter into place, the diesel takes a deep breath and starts purring like a cat. The whole ferry shudders with joy.\n\n" +
+        "The chief engineer slaps you on the shoulder so hard you nearly fall over. “She hasn’t sounded like that in twenty years!” He gives you a bottle of something that smells like engine oil and tastes worse. “It’s tradition.”",
+      valg: ["Go up on deck when it gets dark"],
+    },
+
+    210: {
+      tekst:
+        "It goes wrong. Something bursts in a cloud of steam and oil, and you burn yourself on a pipe. It hurts, and everyone is looking at you.\n\n" +
+        "But the ferry sails on. Dronning Ingrid always does. “Happens to all of us,” says Bisgaard, handing you a rag. “The first time.”",
+      valg: ["Go up on deck when it gets dark"],
+    },
+
+    211: {
+      billedtekst: "The Caps attack the ferry",
+      tekst:
+        "The night is still, and the stars are out. It is the first time you have seen stars. You stand at the rail and cannot stop looking.\n\n" +
+        "Then ten lanterns light up at once out in the darkness. Boats. Many boats, with black bottle caps painted on their sails. In the bow of the first stands a giant with a shaved head. It is Captain Grum.\n\n" +
+        "“Shelter!” he bellows across the water. “You’ve got something that’s mine! And that ferry owes me two hundred years of tolls!” The alarm bell rings, and the Guild folk run to the rail with harpoons, hooks and pots of boiling tar.",
+      ekstra: [
+        "One of the fishermen from Grum’s hold is suddenly standing beside you with an oar. “I told you we’d pay you back,” he says.",
+      ],
+      valg: ["Defend the ferry at the rail", "Shoot a hole in Grum’s fuel barrels with Sigrid’s harpoon", "Hide in the hold"],
+    },
+
+    212: {
+      tekst:
+        "The boarding hooks bite into the rail, and the raiders climb up with knives between their teeth. All around you the Guild folk fight with everything they have.",
+      kamp: ["Raider with a boarding hook", "Raider with an axe"],
+      flygt: "Run down into the hold",
+      valg: ["Look for Grum"],
+    },
+
+    213: {
+      tekst:
+        "Sigrid throws you the harpoon. “The big barrel aft. That’s his fuel!” You take aim as the boats come closer, and pull the trigger.\n\n" +
+        "The harpoon hits. At first nothing happens. Then Grum’s boat goes up in a huge orange light, and raiders leap into the water on all sides. The other boats turn and flee into the dark.",
+      ekstra: [
+        "Sigrid laughs out loud. “That was a shot skippers will be talking about for a hundred years!”",
+      ],
+      valg: ["Look for Grum in the water"],
+    },
+
+    214: {
+      tekst:
+        "You crawl down between the lorries and listen to the fight above you. Shouts, shots and something falling into the water. It goes on for a long time.\n\n" +
+        "When you come up again, Grum’s boats are gone. The Guild folk lie on the deck being bandaged. Two of the Guild’s fishermen are dead. Bisgaard stands at the rail looking out over the water. He does not turn around when you come. For the rest of the trip nobody speaks to you.",
+      valg: ["Go ashore on Anholt"],
+    },
+
+    215: {
+      tekst:
+        "Grum’s boats flee into the night. Far out you see him swimming towards one of them, roaring curses nobody can hear.\n\n" +
+        "Bisgaard comes over to you with soot in his beard. He takes something from his pocket and puts it in your hand: a small, worn brass token with a ferry anchor on it. “Only Guild folk have one of these,” he says. “It means Dronning Ingrid will always sail for you. Wherever you need to go.”\n\n" +
+        "Behind him stands the whole Guild. One by one they nod to you.",
+      valg: ["Go ashore on Anholt when the ferry docks"],
+    },
+
+    216: {
+      billedtekst: "Anholt",
+      tekst:
+        "Anholt is a little island of sand and heather in the middle of the Kattegat. There are no ruins here, only small driftwood houses and a big white lighthouse that still shines every night. The islanders come down to the pier with baskets of fish and eels to trade.\n\n" +
+        "The ferry stays for a day to take on water. Up in the lighthouse a light is blinking, even though it is the middle of the day. One long, two short. As if someone were sending signals.",
+      ekstra: [
+        "Bisse sits on the pier polishing his knife. He is keeping an eye on you, but he is lazy, and he doesn’t like stairs.",
+      ],
+      valg: ["Climb up the lighthouse", "Trade for supplies with the islanders", "Stay aboard and rest"],
+    },
+
+    217: {
+      billedtekst: "Lighthouse keeper Aage",
+      tekst:
+        "At the top of the lighthouse sits an old man with a huge telescope and a radio built from at least five other radios. “Aage,” he says. “Lighthouse keeper. And radio amateur. I talk to the Night Raven every night. He’s the only friend I have who isn’t a seagull.”\n\n" +
+        "He writes some numbers on a piece of paper and hands it to you. “The Night Raven’s secret frequency. The one he doesn’t broadcast on. If you get to the Gladsaxe mast, tell him Aage sent you.”\n\n" +
+        "Then he turns serious. “And one more thing. A week ago I heard a voice calling the knights in Copenhagen. It came from the north, from somewhere underground. It promised them something if they found the giant first. It said it spoke for the government of Denmark.”",
+      ekstra: [
+        "You think of Krag behind his desk. Why would he send you, if he has also called the knights?",
+        "When you come down from the lighthouse, Bisse has fallen asleep on the pier. You could walk away now. But Grum knows where you are going.",
+      ],
+      valg: ["Go back to the ferry"],
+    },
+
+    218: {
+      tekst:
+        "The islanders are friendly and happy to trade. For three caps you get a whole bag of smoked herring and a jar of lingonberry jam. “It’s good for the chest,” says an old woman. “And for the spirits.”",
+      valg: ["Go back to the ferry"],
+    },
+
+    219: {
+      billedtekst: "Storm on the Kattegat",
+      tekst:
+        "On the last night before Zealand the storm comes. The waves are as high as houses, and Dronning Ingrid heels so far that the chickens fly about the car deck. Bisgaard stands at the wheel with his pipe between his teeth, singing.\n\n" +
+        "Everyone has gone inside. It is impossible to stand on deck. Through the little windows you see the black water rise and fall.",
+      ekstra: [
+        "Sausage lies under a bench, shaking. He hates thunder more than anything. You lie down beside him.",
+        "Sigrid sits playing cards with the chief engineer as if nothing were happening. “This isn’t a storm,” she says. “It’s a breeze in a bad mood.”",
+      ],
+      valg: ["Stay inside and hold on", "Go out on deck and look at the waves"],
+    },
+
+    220: {
+      billedtekst: "The knights at Sjællands Odde",
+      tekst:
+        "At dawn the storm is gone, and Zealand lies before you, low and green-grey. The ferry docks at Sjællands Odde, and on the pier they stand: the Knights of the White Cross.\n\n" +
+        "They wear armour of steel so big they look like small walking houses. The armour hisses and hums with every step, and on every chest is a white cross on a red field. One of them shouts through a loudspeaker in his helmet: “Everyone coming ashore will be searched. By order of the Grand Master!”",
+      ekstra: [
+        "Bisgaard puts a hand on your shoulder. “If they cause trouble, run back aboard. We’ll sail when you say so.”",
+      ],
+      valg: ["Walk ashore calmly and answer their questions", "Show them Krag’s sealed letter", "Jump overboard in the fog and swim ashore"],
+    },
+
+    221: {
+      tekst:
+        "The knight looks at you for a long time. Then he waves you on. The next knight in line is very young. His armour is far too big for him, and he carries his helmet under his arm. He has a kind, nervous face.\n\n" +
+        "As you pass, he whispers without looking at you: “My name is Frej. You’re looking for the giant, aren’t you? So is the Grand Master. But not to save anyone.” He glances over his shoulder. “If you get to the Kastellet, ask for me.”",
+      ekstra: [
+        "The first knight had looked at the seal on Krag’s letter, and then he had nodded. “The Regent,” he had said. “The Grand Master has been expecting you.” It did not sound like a good thing.",
+      ],
+      valg: ["Walk up over the dunes"],
+    },
+
+    222: {
+      tekst:
+        "“That one,” says the knight, pointing. “Blue suit. With us.” Two iron gauntlets grab you by the arms before you can say a word.",
+      kamp: ["Knight of the White Cross"],
+      flygt: "Tear yourself free and jump into the harbour",
+      valg: ["Run up over the dunes"],
+    },
+
+    223: {
+      tekst:
+        "The water is ice-cold. You swim under the pier while the armour hisses above you, and crawl ashore in the reeds a good way off. You lie still for a long time while the knights search. Then they leave.",
+      valg: ["Walk up over the dunes"],
+    },
+
+    224: {
+      tekst:
+        "From the top of the dune you can see out across Zealand. Far to the east, beyond forests and ruins and a black stain where there was once a city, a slender mast points at the sky. The Gladsaxe mast. The Night Raven.\n\n" +
+        "And somewhere beyond it: Copenhagen. And Kronborg.\n\n" +
+        "Behind you Dronning Ingrid whistles three times and puts out to sea again. She has never skipped a crossing. Not one.",
+      ekstra: [
+        "Sigrid stands beside you with the harpoon over her shoulder. “From here you’re on your own,” she says. “I have to get home to the fjord before Grum steals it.” She punches your arm, hard. “Tell the giant he owes me a ride.” Then she runs down towards the ferry and jumps aboard at the last moment.",
+        "You have the brass token with the anchor in your pocket. It is warm from your hand.",
+        "Bisse comes up the dune behind you, out of breath. “Thought you’d got away?” He smiles. “Grum’s already on his way. He’ll be waiting for us in Copenhagen.”",
+      ],
+      slutnavn: "Land Ahoy",
+      fortsaet: "Continue to chapter 4: Zealand",
+    },
+
+    225: {
+      tekst:
+        "You open the door, and the wind tears it out of your hand. The waves are the most beautiful thing you have ever seen: black mountains with white crests that rise and fall.\n\n" +
+        "You see the last wave coming. It is bigger than the ferry. It takes you with it, gently, like a hand closing.\n\n" +
+        "In the morning Bisgaard counts everyone aboard. He counts twice.",
+      slutnavn: "The Most Beautiful Wave",
+    },
+
+    301: {
+      kapitel: "Chapter 4 · Zealand",
+      tekst: "Chapter 4 has not been written yet. Come back soon!",
       slutnavn: "To Be Continued",
     },
   },

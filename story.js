@@ -28,6 +28,10 @@ window.STORY = {
       titel: "Kapitel 2 · Aalborg", start: 101,
       udstyr: { inventar: ["ArmPilot 3000", "Hvælvingsdragt", "Rustent jagtgevær", "Krags forseglede brev"], guld: 5, loeft: { evne: 1, udholdenhed: 2 }, minder: ["Du lovede Krag at bringe Holger hjem"] },
     },
+    {
+      titel: "Kapitel 3 · Over vandet", start: 201,
+      udstyr: { inventar: ["ArmPilot 3000", "Hvælvingsdragt", "Rustent jagtgevær", "Krags forseglede brev", "Andelens kapselpung"], guld: 10, loeft: { evne: 2, udholdenhed: 4, held: 1 }, minder: ["Du lovede Krag at bringe Holger hjem"] },
+    },
   ],
 
   genstande: {
@@ -38,6 +42,10 @@ window.STORY = {
     "Rustent jagtgevær": { ikon: "🔫", tekst: "Et jagtgevær fra bunkerens våbenkammer. Det er ældre end din oldefar, men det virker. For det meste." },
     "Algebrød": { ikon: "🍞", tekst: "Et grønligt brød fra bunkerens algetanke. Det smager af sø og pap, men det mætter.", brug: { udholdenhed: 3 } },
     "Andelens kapselpung": { ikon: "👝", tekst: "En tung læderpung fra Andelen i Aalborg med et lille kornaks brændt ind i læderet. »Vi deler lige,« sagde Ulla Strand." },
+    "Færgebilletten": { ikon: "⚓", tekst: "En lille, slidt messingbrik med et færgeanker. Den har kun Færgelaugets folk. »Dronning Ingrid vil altid sejle for dig,« sagde Ole Bisgaard." },
+    "Natteravnens frekvens": { ikon: "📻", tekst: "Et stykke papir fra Fyrpasser Aage med nogle tal: Natteravnens hemmelige frekvens. »Sig, at Aage sendte dig.«" },
+    "Tomater": { ikon: "🍅", tekst: "En pose tomater fra drivhusene på Dronning Ingrid. Røde, søde og helt uden stråling. Næsten.", brug: { udholdenhed: 3, held: 1 } },
+    "Røget sild": { ikon: "🐟", tekst: "Røget sild og tyttebærsyltetøj fra Anholt. »Godt for brystet og for humøret.«", brug: { udholdenhed: 5 } },
     "Jodtabletter": { ikon: "💊", tekst: "Gamle Gudruns lille glas med hvide piller. »Mod strålingen,« sagde hun. »Den kommer alligevel. Men langsommere.«", brug: { udholdenhed: 5 } },
   },
 
@@ -60,6 +68,13 @@ window.STORY = {
     { id: "grum", titel: "Kapslernes fald", tekst: "Besejrede Kaptajn Grum på hans eget skib.", afsnit: 123 },
     { id: "solgt", titel: "Kapslernes mand", tekst: "Tog imod Kaptajn Grums handel.", afsnit: 110 },
     { id: "spyt", titel: "Modig, men ikke klog", tekst: "Spyttede Kaptajn Grum i ansigtet.", afsnit: 122 },
+    { id: "brudt", titel: "Revet af", tekst: "Rev Grums mærke af og vendte dig mod Bisse.", afsnit: 204 },
+    { id: "minen", titel: "Skarpe øjne", tekst: "Fik øje på minen, før det var for sent.", afsnit: 208 },
+    { id: "dieselen", titel: "Hun brummer som en kat", tekst: "Fik færgens gamle diesel til at køre igen.", afsnit: 209 },
+    { id: "laug", titel: "Laugets ven", tekst: "Forsvarede Dronning Ingrid og fik Færgebilletten.", afsnit: 215 },
+    { id: "aage", titel: "Fyrpasserens hemmelighed", tekst: "Fik Natteravnens hemmelige frekvens af Fyrpasser Aage.", afsnit: 217 },
+    { id: "faergen", titel: "Over Kattegat", tekst: "Nåede Sjællands Odde.", afsnit: 224 },
+    { id: "boelgen", titel: "Den smukkeste bølge", tekst: "Gik ud på dækket i stormen.", afsnit: 225 },
   ],
 
   kort: {
@@ -71,7 +86,10 @@ window.STORY = {
       { id: "himmerland", navn: "Himmerland", ikon: "⛽", x: 300, y: 225, afsnit: [11, 17, 18, 21, 22, 19] },
       { id: "aalborg", navn: "Aalborg", ikon: "🏭", x: 230, y: 140, afsnit: [101, 102, 103, 105, 106, 119] },
       { id: "havnen", navn: "Grums færge", ikon: "⚓", x: 290, y: 125, afsnit: [104, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 122, 123] },
-      { id: "hals", navn: "Hals", ikon: "⛵", x: 345, y: 175, afsnit: [120, 121] },
+      { id: "hals", navn: "Hals", ikon: "⛵", x: 345, y: 175, afsnit: [120, 121, 201, 203, 204] },
+      { id: "kattegat", navn: "Dronning Ingrid", ikon: "⛴️", x: 410, y: 240, afsnit: [202, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 219, 225] },
+      { id: "anholt", navn: "Anholt", ikon: "🗼", x: 450, y: 300, afsnit: [216, 217, 218] },
+      { id: "odde", navn: "Sjællands Odde", ikon: "🛡️", x: 520, y: 445, afsnit: [220, 221, 222, 223, 224] },
     ],
     terraen: [
       { type: "hav", punkter: [[300, 0], [800, 0], [800, 700], [735, 700], [712, 600], [716, 470], [712, 420], [690, 405], [640, 418], [570, 432], [505, 420], [440, 380], [385, 300], [350, 215], [335, 165], [315, 110]] },
@@ -82,7 +100,7 @@ window.STORY = {
       { type: "hede", x: 290, y: 240, r: 40 },
       { type: "aske", x: 650, y: 560, r: 50 },
     ],
-    veje: [["regan", "rold"], ["rold", "rebild"], ["rold", "himmerland"], ["rebild", "himmerland"], ["himmerland", "aalborg"], ["aalborg", "havnen"], ["havnen", "hals"]],
+    veje: [["regan", "rold"], ["rold", "rebild"], ["rold", "himmerland"], ["rebild", "himmerland"], ["himmerland", "aalborg"], ["aalborg", "havnen"], ["havnen", "hals"], ["hals", "kattegat"], ["kattegat", "anholt"], ["anholt", "odde"]],
   },
 
   intro:
@@ -738,12 +756,357 @@ window.STORY = {
     },
 
     // ==========================================================
-    //  KAPITEL 3 · OVER VANDET (skrives i næste opgave)
+    //  KAPITEL 3 · OVER VANDET
     // ==========================================================
     201: {
       kapitel: "Kapitel 3 · Over vandet",
       stemning: "vand",
-      tekst: "Kapitel 3 er ikke skrevet endnu. Kom snart tilbage!",
+      billede: "assets/art/egne/dronning-ingrid.jpg",
+      billedtekst: "Dronning Ingrid lægger til i Hals",
+      tekst:
+        "Færgen lægger til i Hals med et brag, der får hele molen til at ryste. Dronning Ingrid er stor som en by og lappet med så mange plader af blik, at den ligner et tæppe. På bildækket går høns rundt mellem boderne, og oppe på soldækket står drivhuse af gamle forruder.\n\n" +
+        "En gammel mand med hvidt skæg, pibe og kasket kommer ned ad landgangen. »Ole Bisgaard, skipper,« siger han. »Dronning Ingrid har sejlet over Kattegat hver uge i to hundrede år. Vi har aldrig sprunget en tur over. Ikke én.«\n\n" +
+        "Han ser dig op og ned. »Vi tager ikke kapsler. Lauget sejler for dem, der bidrager. Kan du arbejde, kan du komme med.«",
+      varianter: [
+        { husker: "Du solgte ud til De Sorte Kapsler", tekst: "Færgen lægger til i Hals med et brag, der får hele molen til at ryste. Dronning Ingrid er stor som en by og lappet med så mange plader af blik, at den ligner et tæppe.\n\nEn gammel mand med hvidt skæg og pibe kommer ned ad landgangen. Han får øje på Grums sorte mærke på din dragt og på Bisse og den store, tavse kvinde bag dig, og så stopper han.\n\n»Ole Bisgaard, skipper,« siger han koldt. »Lauget sejler for dem, der bidrager. Grums folk bidrager ikke. De tager.« Bisse smiler og lægger hånden på sin kniv." },
+      ],
+      valg: [
+        { tekst: "Sig, at du gerne vil arbejde for overfarten", glemt: "Du solgte ud til De Sorte Kapsler", til: 202 },
+        { tekst: "Lad Bisse tale med skipperen", husker: "Du solgte ud til De Sorte Kapsler", til: 203 },
+        { tekst: "Riv Grums mærke af og vend dig mod Bisse", husker: "Du solgte ud til De Sorte Kapsler", til: 204 },
+      ],
+    },
+
+    202: {
+      stemning: "vand",
+      billede: "assets/art/egne/faergedaekket.jpg",
+      billedtekst: "Livet på Dronning Ingrid",
+      tekst:
+        "Dronning Ingrid er ikke bare en færge. Det er en hel landsby, der sejler. Folk bor i de gamle lastbiler på bildækket, og der er et vaskeri, en smedje, en skole i den gamle cafeteria og en mand, der spiller harmonika for mågerne.\n\n" +
+        "»Alle arbejder,« siger Bisgaard. »Børnene lærer at læse, de gamle lapper net, og resten holder hende flydende.« Han klapper rælingen, som om færgen var en gammel hest. »Hvad kan du?«",
+      ekstra: [
+        { husker: "Du solgte ud til De Sorte Kapsler", tekst: "Bisgaard ser på Grums mærke, der ligger revet itu på dækket. »Vi sejler med dem, der vælger rigtigt til sidst,« siger han. »Også selvom de var lang tid om det.«" },
+        { husker: "Hr. Jespersen fulgte med", tekst: "Hr. Jespersen er allerede gået i gang med at polere messingen på trappen. Ingen har bedt ham om det." },
+      ],
+      valg: [
+        { tekst: "Hjælp til i maskinrummet", til: 205 },
+        { tekst: "Hjælp til i drivhusene på soldækket", til: 206 },
+        { tekst: "Stå udkig på broen", til: 207 },
+      ],
+    },
+
+    203: {
+      stemning: "fare",
+      tekst:
+        "Bisse går helt hen til Bisgaard og sætter kniven mod hans hals. Det går så hurtigt, at ingen når at sige noget. »Vi sejler med,« siger Bisse venligt. »Og vi sejler gratis. Ellers sejler I ingen steder mere.«\n\n" +
+        "Bisgaard ryster ikke. Han ser bare på dig over Bisses skulder, længe. Så nikker han til sine folk. »Lad dem komme om bord.«\n\n" +
+        "Hele overfarten går laugets folk uden om dig, som om du var en sygdom. Børnene bliver holdt indenfor. Ingen siger et ord til dig. Ved Anholt lægger færgen til for at tage vand og fisk om bord.",
+      valg: [
+        { tekst: "Gå i land på Anholt", til: 216 },
+      ],
+    },
+
+    204: {
+      stemning: "fare",
+      tekst:
+        "Du river det sorte mærke af dragten og smider det for Bisses fødder. »Jeg er færdig med Grum,« siger du.\n\n" +
+        "Bisse ser på mærket og så på dig. »Grum bliver ked af det,« siger han og trækker kniven. Bag ham knytter den store kvinde sine næver.",
+      kamp: [
+        { navn: "Bisse", evne: 8, udholdenhed: 7 },
+        { navn: "Den tavse kvinde", evne: 8, udholdenhed: 8 },
+      ],
+      valg: [
+        { tekst: "Gå om bord og tilbyd at arbejde for overfarten", til: 202 },
+      ],
+    },
+
+    205: {
+      stemning: "bunker",
+      tekst:
+        "Maskinrummet er varmt og larmende. Den store diesel er ældre end Regan Vest, og den hoster præcis ligesom luftrenseren derhjemme. En maskinmester med sod i ansigtet ser på dig. »Hvælving, hva? Så ved du noget om gamle maskiner. Hun mister kraft, og jeg kan ikke finde ud af hvorfor.«",
+      ekstra: [
+        { husker: "Hr. Jespersen fulgte med", tekst: "Hr. Jespersen svæver hen til motoren og lytter. »Brændstoffilter nummer tre,« siger han. »Den samme lyd som Dybhvælv-generatoren, model 1961. Fortrinlig model.«" },
+      ],
+      valg: [
+        { tekst: "Skil filtrene ad med Bodils værktøj", kraever: "Bodils værktøjstaske", til: 209 },
+        { tekst: "Lad Hr. Jespersen vise vej", husker: "Hr. Jespersen fulgte med", til: 209 },
+        { tekst: "Prøv dig frem", test: "held", til: 209, ellers: 210 },
+      ],
+    },
+
+    206: {
+      stemning: "vand",
+      billede: "assets/art/egne/drivhuset.jpg",
+      billedtekst: "Drivhusene på soldækket",
+      tekst:
+        "Oppe på soldækket står drivhuse bygget af gamle bilruder, og inde i dem gror tomater i bildæk og kartofler i tønder. Det er det grønneste sted, du har set i hele dit liv.\n\n" +
+        "Gartneren hedder Lis. Hun er ung og har jord under neglene og en blyant bag øret. »Alt kan gro, hvis man giver det tid,« siger hun. »Selv her.« Mens I luger, fortæller hun det nyeste fra Sjælland: »Ridderne har taget havnen på Sjællands Odde. De undersøger alle, der går i land. De leder efter nogen.«\n\n" +
+        "Da I er færdige, fylder hun en pose med tomater til dig.",
+      effekter: { giv: "Tomater" },
+      ekstra: [
+        { husker: "Andelen i Aalborg står med dig", tekst: "Da du fortæller om Andelens frø, lyser hendes øjne op. »Hvis I engang får brug for en, der kan få dem til at gro, så sig til.«" },
+      ],
+      valg: [
+        { tekst: "Gå ned på dækket, da det bliver mørkt", til: 211 },
+      ],
+    },
+
+    207: {
+      stemning: "vand",
+      tekst:
+        "Fra broen kan du se ud over hele Kattegat. Bølgerne er grå og tunge, og en enkelt måge følger færgen. Styrmanden giver dig en gammel kikkert. »Hold øje med vandet forude. Der ligger stadig miner fra krigen. De kommer op, når det har stormet.«\n\n" +
+        "I timevis ser du bare bølger. Så glimter noget. En rund, rusten kugle med pigge vugger i vandet, lige foran stævnen.",
+      valg: [
+        { tekst: "Råb op og peg", test: "held", til: 208, ellers: 210 },
+      ],
+    },
+
+    208: {
+      stemning: "sejr",
+      tekst:
+        "»Mine om styrbord!« Styrmanden kaster rattet rundt, og den store færge drejer langsomt, langsomt. Minen glider forbi så tæt, at du kan se rusten på piggene.\n\n" +
+        "Bisgaard kommer op på broen og ser på dig. Så tager han sin pibe ud af munden. »Godt set, hvælving. Rigtig godt set.«",
+      valg: [
+        { tekst: "Bliv på broen, til det bliver mørkt", til: 211 },
+      ],
+    },
+
+    209: {
+      stemning: "sejr",
+      tekst:
+        "Det tager hele eftermiddagen. Men da du skruer det sidste filter på plads, tager dieselen en dyb indånding og begynder at brumme som en kat. Hele færgen ryster af glæde.\n\n" +
+        "Maskinmesteren slår dig på skulderen, så du næsten falder. »Hun har ikke lydt sådan i tyve år!« Han giver dig en flaske af noget, der lugter som motorolie og smager værre. »Det er tradition.«",
+      effekter: { evne: 1 },
+      valg: [
+        { tekst: "Gå op på dækket, da det bliver mørkt", til: 211 },
+      ],
+    },
+
+    210: {
+      stemning: "fare",
+      tekst:
+        "Det går galt. Noget eksploderer i en sky af damp og olie, og du brænder dig på et rør. Det gør ondt, og alle ser på dig.\n\n" +
+        "Men færgen sejler videre. Det gør Dronning Ingrid altid. »Det sker for os alle,« siger Bisgaard og giver dig en klud. »Første gang.«",
+      effekter: { udholdenhed: -2 },
+      valg: [
+        { tekst: "Gå op på dækket, da det bliver mørkt", til: 211 },
+      ],
+    },
+
+    211: {
+      stemning: "fare",
+      billede: "assets/art/egne/angrebet.jpg",
+      billedtekst: "Kapslerne angriber færgen",
+      tekst:
+        "Natten er stille, og stjernerne er ude. Det er første gang, du ser stjerner. Du står ved rælingen og kan ikke holde op med at kigge.\n\n" +
+        "Så tænder ti lanterner sig på én gang ude i mørket. Både. Mange både, med sorte kapsler malet på sejlene. Forrest står en kæmpe med barberet hoved i stævnen. Det er Kaptajn Grum.\n\n" +
+        "»Hvælving!« brøler han over vandet. »Du har noget, der er mit! Og den færge skylder mig to hundrede års told!« Alarmklokken ringer, og laugets folk løber til rælingen med harpuner, kroge og potter med kogende tjære.",
+      ekstra: [
+        { husker: "Du befriede Grums fanger", tekst: "En af fiskerne fra Grums lastrum står pludselig ved siden af dig med en åre. »Jeg sagde jo, at vi ville betale dig tilbage,« siger han." },
+      ],
+      valg: [
+        { tekst: "Forsvar færgen ved rælingen", til: 212 },
+        { tekst: "Skyd hul på Grums brændstoftønder med Sigrids harpun", husker: "Sigrid fulgte med", til: 213 },
+        { tekst: "Gem dig i lastrummet", til: 214 },
+      ],
+    },
+
+    212: {
+      stemning: "fare",
+      tekst:
+        "Entrehagerne bider sig fast i rælingen, og plyndrerne kravler op med knive mellem tænderne. Rundt om dig kæmper laugets folk med alt, hvad de har.",
+      kamp: [
+        { navn: "Plyndrer med entrehage", evne: 8, udholdenhed: 8 },
+        { navn: "Plyndrer med økse", evne: 8, udholdenhed: 7 },
+      ],
+      flygt: { tekst: "Løb ned i lastrummet", til: 214 },
+      valg: [
+        { tekst: "Se efter Grum", til: 215 },
+      ],
+    },
+
+    213: {
+      stemning: "fare",
+      tekst:
+        "Sigrid kaster dig harpunen. »Den store tønde agter. Det er hans brændstof!« Du sigter, mens bådene kommer nærmere, og trykker af.\n\n" +
+        "Harpunen rammer. Først sker der ingenting. Så går Grums båd op i et kæmpe, orange lys, og plyndrerne springer i vandet fra alle sider. De andre både vender om og flygter ud i mørket.",
+      ekstra: [
+        { husker: "Sigrid fulgte med", tekst: "Sigrid griner højt. »Det var et skud, som skippere vil snakke om i hundrede år!«" },
+      ],
+      valg: [
+        { tekst: "Se efter Grum i vandet", til: 215 },
+      ],
+    },
+
+    214: {
+      stemning: "død",
+      tekst:
+        "Du kryber ned mellem lastbilerne og hører kampen over dig. Råb, skud og noget, der falder i vandet. Det varer længe.\n\n" +
+        "Da du kommer op igen, er Grums både væk. Laugets folk ligger og bliver forbundet på dækket. To af laugets fiskere er døde. Bisgaard står ved rælingen og ser ud over vandet. Han vender sig ikke om, da du kommer. Resten af turen er der ingen, der taler til dig.",
+      valg: [
+        { tekst: "Gå i land på Anholt", til: 216 },
+      ],
+    },
+
+    215: {
+      stemning: "sejr",
+      tekst:
+        "Grums både flygter ud i natten. Langt ude ser du ham selv svømme mod en af dem, mens han brøler forbandelser, som ingen kan høre.\n\n" +
+        "Bisgaard kommer hen til dig med sod i skægget. Han tager noget op af lommen og lægger det i din hånd: en lille, slidt messingbrik med et færgeanker på. »Den har kun laugets folk,« siger han. »Den betyder, at Dronning Ingrid altid vil sejle for dig. Uanset hvorhen.«\n\n" +
+        "Bag ham står hele lauget. Én efter én nikker de til dig.",
+      effekter: { husk: "Færgelauget står med dig", giv: "Færgebilletten" },
+      valg: [
+        { tekst: "Gå i land på Anholt, da færgen lægger til", til: 216 },
+      ],
+    },
+
+    216: {
+      stemning: "vand",
+      billede: "assets/art/egne/anholt.jpg",
+      billedtekst: "Anholt",
+      tekst:
+        "Anholt er en lille ø af sand og lyng midt i Kattegat. Der er ingen ruiner her, kun små huse af drivtømmer og et stort, hvidt fyrtårn, der stadig lyser hver nat. Øboerne kommer ned på molen med kurve af fisk og ål for at bytte.\n\n" +
+        "Færgen ligger til i en dag for at tage vand om bord. Oppe i fyrtårnet blinker et lys, selvom det er midt på dagen. Én gang lang, to gange kort. Som om nogen sender signaler.",
+      ekstra: [
+        { husker: "Du solgte ud til De Sorte Kapsler", tekst: "Bisse sidder på molen og pudser sin kniv. Han holder øje med dig, men han er doven, og han kan ikke lide trapper." },
+      ],
+      valg: [
+        { tekst: "Gå op i fyrtårnet", til: 217 },
+        { tekst: "Byt dig til forsyninger hos øboerne", kraeverGuld: 3, til: 218 },
+        { tekst: "Bliv om bord og hvil dig", til: 219 },
+      ],
+    },
+
+    217: {
+      stemning: "radio",
+      billede: "assets/art/egne/fyrtaarnet.jpg",
+      billedtekst: "Fyrpasser Aage",
+      tekst:
+        "Øverst i fyrtårnet sidder en gammel mand med en kæmpe kikkert og en radio, der er bygget af mindst fem andre radioer. »Aage,« siger han. »Fyrpasser. Og radioamatør. Jeg taler med Natteravnen hver nat. Han er min eneste ven, der ikke er en måge.«\n\n" +
+        "Han skriver nogle tal på et stykke papir og giver dig det. »Natteravnens hemmelige frekvens. Den, han ikke sender på. Hvis du når til Gladsaxe-masten, så sig, at Aage sendte dig.«\n\n" +
+        "Så bliver han alvorlig. »Og én ting til. For en uge siden hørte jeg en stemme kalde på Ridderne i København. Den kom nordfra, fra et sted under jorden. Den lovede dem noget, hvis de fandt kæmpen først. Den sagde, at den talte for Danmarks regering.«",
+      effekter: { giv: "Natteravnens frekvens" },
+      ekstra: [
+        { husker: "Du lovede Krag at bringe Holger hjem", tekst: "Du tænker på Krag bag sit skrivebord. Hvorfor skulle han sende dig, hvis han også har kaldt på Ridderne?" },
+        { husker: "Du solgte ud til De Sorte Kapsler", tekst: "Da du kommer ned fra fyret, er Bisse faldet i søvn på molen. Du kunne gå din vej nu. Men Grum ved, hvor du skal hen." },
+      ],
+      valg: [
+        { tekst: "Gå tilbage til færgen", til: 219 },
+      ],
+    },
+
+    218: {
+      stemning: "vand",
+      tekst:
+        "Øboerne er venlige og vil gerne bytte. For tre kapsler får du en hel pose røget sild og et glas tyttebærsyltetøj. »Det er godt for brystet,« siger en gammel kone. »Og for humøret.«",
+      effekter: { guld: -3, giv: "Røget sild" },
+      valg: [
+        { tekst: "Gå tilbage til færgen", til: 219 },
+      ],
+    },
+
+    219: {
+      stemning: "fare",
+      billede: "assets/art/egne/stormen.jpg",
+      billedtekst: "Storm på Kattegat",
+      tekst:
+        "Den sidste nat før Sjælland kommer stormen. Bølgerne er høje som huse, og Dronning Ingrid krænger så meget, at hønsene flyver rundt på bildækket. Bisgaard står ved rattet med piben mellem tænderne og synger.\n\n" +
+        "Alle er gået indenfor. Det er ikke til at stå på dækket. Gennem de små vinduer ser du det sorte vand rejse sig og falde.",
+      ekstra: [
+        { husker: "Pølse fulgte med", tekst: "Pølse ligger under en bænk og ryster. Han hader torden mere end noget andet. Du lægger dig ved siden af ham." },
+        { husker: "Sigrid fulgte med", tekst: "Sigrid sidder og spiller kort med maskinmesteren, som om intet var hændt. »Det her er ikke en storm,« siger hun. »Det er en brise med dårligt humør.«" },
+      ],
+      valg: [
+        { tekst: "Bliv indenfor og hold fast", til: 220 },
+        { tekst: "Gå ud på dækket og se på bølgerne", til: 225 },
+      ],
+    },
+
+    220: {
+      stemning: "borg",
+      billede: "assets/art/egne/odde.jpg",
+      billedtekst: "Ridderne på Sjællands Odde",
+      tekst:
+        "Ved daggry er stormen væk, og Sjælland ligger foran dig, lavt og grønt-gråt. Færgen lægger til ved Sjællands Odde, og på molen står de: Ridderne af Det Hvide Kors.\n\n" +
+        "De bærer rustninger af stål, så store, at de ligner små huse, der går. Rustningerne hvæser og brummer ved hvert skridt, og på brystet har de alle et hvidt kors på rød bund. En af dem råber gennem en højttaler i hjelmen: »Alle, der går i land, skal undersøges. Efter ordre fra Stormesteren!«",
+      ekstra: [
+        { husker: "Færgelauget står med dig", tekst: "Bisgaard lægger en hånd på din skulder. »Hvis de laver ballade, så løb tilbage om bord. Vi sejler, når du siger til.«" },
+      ],
+      valg: [
+        { tekst: "Gå roligt i land og svar på deres spørgsmål", test: "karisma", til: 221, ellers: 222 },
+        { tekst: "Vis dem Krags forseglede brev", kraever: "Krags forseglede brev", til: 221 },
+        { tekst: "Spring over bord i tågen og svøm i land", til: 223 },
+      ],
+    },
+
+    221: {
+      stemning: "borg",
+      tekst:
+        "Ridderen ser længe på dig. Så vinker han dig videre. Den næste ridder i rækken er meget ung. Hans rustning er alt for stor til ham, og hjelmen sidder under armen. Han har et venligt, nervøst ansigt.\n\n" +
+        "Da du går forbi, hvisker han uden at se på dig: »Jeg hedder Frej. Du leder efter kæmpen, ikke? Det gør Stormesteren også. Men ikke for at redde nogen.« Han ser sig over skulderen. »Hvis du kommer til Kastellet, så spørg efter mig.«",
+      ekstra: [
+        { kraever: "Krags forseglede brev", tekst: "Den første ridder havde set på seglet på Krags brev, og så havde han nikket. »Rigsforstanderen,« havde han sagt. »Stormesteren har ventet på dig.« Det lød ikke som en god ting." },
+      ],
+      valg: [
+        { tekst: "Gå op over klitterne", til: 224 },
+      ],
+    },
+
+    222: {
+      stemning: "fare",
+      tekst:
+        "»Den der,« siger ridderen og peger. »Blå dragt. Med os.« To jernhandsker griber dig i armene, før du kan nå at sige noget.",
+      kamp: { navn: "Ridder af Det Hvide Kors", evne: 10, udholdenhed: 10 },
+      flygt: { tekst: "Riv dig løs og spring i havnen", til: 223 },
+      valg: [
+        { tekst: "Løb op over klitterne", til: 224 },
+      ],
+    },
+
+    223: {
+      stemning: "vand",
+      tekst:
+        "Vandet er iskoldt. Du svømmer under molen, mens rustningerne hvæser over dig, og kravler i land et godt stykke væk i sivene. Du ligger stille længe, mens ridderne leder. Så går de.",
+      effekter: { udholdenhed: -2 },
+      valg: [
+        { tekst: "Gå op over klitterne", til: 224 },
+      ],
+    },
+
+    224: {
+      stemning: "sejr",
+      tekst:
+        "Fra toppen af klitten kan du se ud over Sjælland. Langt mod øst, bag skove og ruiner og en sort plet, hvor der engang var en by, står en spinkel mast og peger mod himlen. Gladsaxe-masten. Natteravnen.\n\n" +
+        "Og et sted bag den: København. Og Kronborg.\n\n" +
+        "Bag dig fløjter Dronning Ingrid tre gange og stævner ud igen. Hun har aldrig sprunget en tur over. Ikke én.",
+      ekstra: [
+        { husker: "Sigrid fulgte med", tekst: "Sigrid står ved siden af dig med harpunen over skulderen. »Herfra må du klare dig selv,« siger hun. »Jeg skal hjem til fjorden, før Grum stjæler den.« Hun slår dig på armen, hårdt. »Sig til kæmpen, at han skylder mig en tur.« Så løber hun ned mod færgen og springer om bord i sidste øjeblik." },
+        { husker: "Færgelauget står med dig", tekst: "Du har messingbrikken med ankeret i lommen. Den er varm af din hånd." },
+        { husker: "Du solgte ud til De Sorte Kapsler", tekst: "Bisse kommer op ad klitten bag dig, forpustet. »Troede du, du slap?« Han smiler. »Grum er allerede på vej. Han venter på os i København.«" },
+      ],
+      effekter: { forlad: "Sigrid" },
+      slut: "sejr",
+      slutnavn: "Land i sigte",
+      fortsaet: { til: 301, tekst: "Fortsæt til kapitel 4: Sjælland" },
+    },
+
+    225: {
+      stemning: "død",
+      tekst:
+        "Du åbner døren, og vinden river den ud af hånden på dig. Bølgerne er det smukkeste, du nogensinde har set: sorte bjerge med hvide toppe, der rejser sig og falder.\n\n" +
+        "Du ser den sidste bølge komme. Den er større end færgen. Den tager dig med, roligt, som en hånd, der lukker sig.\n\n" +
+        "Om morgenen tæller Bisgaard alle om bord. Han tæller to gange.",
+      slut: "død",
+      slutnavn: "Den smukkeste bølge",
+    },
+
+    // ==========================================================
+    //  KAPITEL 4 · SJÆLLAND (skrives i næste opgave)
+    // ==========================================================
+    301: {
+      kapitel: "Kapitel 4 · Sjælland",
+      stemning: "ruin",
+      tekst: "Kapitel 4 er ikke skrevet endnu. Kom snart tilbage!",
       slut: "sejr",
       slutnavn: "Fortsættes",
     },

@@ -29,6 +29,9 @@ python lav_billeder.py workflow_api.json --only 4 --overwrite --seed 99
 - **Sigrid Mudderfod:** a wiry woman of thirty with a shaved head and tattoos of fishhooks on her arms, wearing patched oilskins and carrying a harpoon gun
 - **Kaptajn Grum:** a hulking raider with a shaved head, a necklace of bottle caps, spiked shoulder pads made from car parts and a sawn-off shotgun
 - **Ulla Strand:** a stout woman of sixty in a canvas apron with many pockets, reading glasses on a chain, a ledger under her arm
+- **Ole Bisgaard:** a white-bearded old skipper in a navy peacoat and peaked cap, with a pipe
+- **Frej:** a lanky young man of twenty in a too-large suit of dented steel power armour with a white cross on a red field painted on the chest, helmet under the arm
+- **Ridder af Det Hvide Kors:** a knight in huge, bulky, hissing steel power armour like a walking tank, with a white cross on a red field painted on the chest and a visored helmet
 - **Gamle Gudrun (Forbrændt):** a very old completely bald woman with no hair at all, her scalp and face covered in brown, wrinkled, parchment-like scarred skin, wrapped in a patched blanket
 
 ---
@@ -130,4 +133,46 @@ Night on a wide, still fjord whose water glows a soft eerie green from below. A 
 ### 19. `hals.png` – afsnit 121
 ```
 Dawn at the mouth of a fjord where it opens onto a vast grey sea under a low heavy sky. A small boat leaves the last ruined harbour houses and an old lighthouse behind on a completely flat, low Danish coast with no hills, cliffs or mountains anywhere. Far out on the grey water a big old car ferry patched with sheets of tin plate sails with its lights blinking. A young bunker dweller in their twenties in a blue jumpsuit with yellow stripes stands in the bow seen from behind, looking out over the endless water.
+```
+
+## Kapitel 3 – Over vandet
+
+### 20. `dronning-ingrid.png` – afsnit 201
+```
+A huge old car ferry, patched all over with mismatched sheets of tin plate like a quilt, docks at a small ruined harbour on a flat Danish coast. Chickens wander on the open car deck between market stalls, and greenhouses made of old car windscreens stand on the upper sun deck. A white-bearded old skipper in a navy peacoat and peaked cap, with a pipe, walks down the gangway. A young bunker dweller in their twenties in a blue jumpsuit with yellow stripes waits on the quay, seen from behind. Grey sea and low grey sky.
+```
+
+### 21. `faergedaekket.png` – afsnit 202
+```
+The busy car deck of an old ferry turned into a floating village: people live in old lorries with laundry lines between them, a blacksmith works at an anvil, a man plays the accordion for seagulls, chickens peck between crates. Warm lantern light and grey daylight through open bow doors. A young bunker dweller in their twenties in a blue jumpsuit with yellow stripes walks among the friendly ragged grown-up people. Behind the open bow doors only the open grey sea and a flat low coastline, no city, no towers, no buildings. No signs or lettering anywhere.
+```
+
+### 22. `drivhuset.png` – afsnit 206
+```
+A makeshift greenhouse built from old car windscreens on the upper deck of a ferry at sea, glowing green inside. Tomatoes grow in stacked car tyres and potatoes in barrels. A young woman gardener with dirt under her nails and a pencil behind her ear kneels by the plants, smiling, beside a young bunker dweller in their twenties in a blue jumpsuit with yellow stripes. Grey sea visible through the glass.
+```
+
+### 23. `angrebet.png` – afsnit 211
+```
+Night at sea under a sky full of stars. Many small raider boats with lanterns and black bottle caps painted on their sails close in on a huge old patched car ferry. In the bow of the leading boat stands a hulking raider with a shaved head, a necklace of bottle caps and spiked shoulder pads made from car parts, roaring; he is alone in his boat except for grim grown-up raiders. Every person in the picture is a grown-up adult. On the ferry's rail the crew stand ready with harpoons, boat hooks and pots of boiling tar, and a young bunker dweller in their twenties in a blue jumpsuit with yellow stripes stands among them.
+```
+
+### 24. `anholt.png` – afsnit 216
+```
+A small flat island of sand dunes and heather in the middle of a grey sea, with little houses built from driftwood and a tall white lighthouse. Islanders in knitted sweaters carry baskets of fish and eels down to a wooden pier where a huge old patched car ferry is moored. A light blinks in the lighthouse even though it is daytime. Every person in the picture is a grown-up adult, seen at a distance. Completely flat island, no hills.
+```
+
+### 25. `fyrtaarnet.png` – afsnit 217
+```
+The cramped top room of an old lighthouse with round windows looking out over a grey sea. An old man with a white stubble beard and a knitted cap sits at a huge homemade radio built from many old radios, with headphones, dials and glowing valves, and a big brass telescope on a tripod beside him. He holds out a scrap of paper to a young bunker dweller in their twenties in a blue jumpsuit with yellow stripes.
+```
+
+### 26. `stormen.png` – afsnit 219
+```
+A violent night storm at sea: black waves as high as houses with white crests, lightning in the sky. A huge old patched car ferry heels over steeply, its lights blazing, spray crashing over its bow. Seen from a distance, tiny and brave in the storm.
+```
+
+### 27. `odde.png` – afsnit 220
+```
+Dawn at a small harbour on a flat sandy spit of land with dunes and grey sea. On the pier stand several knights in huge, bulky, hissing steel power armour like walking tanks, with a white cross on a red field painted on their chests and visored helmets, checking the passengers who come down the gangway of an old patched ferry. One young knight in too-large dented armour holds his helmet under his arm. A young bunker dweller in their twenties in a blue jumpsuit with yellow stripes walks down the gangway, seen from behind.
 ```
