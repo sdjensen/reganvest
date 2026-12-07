@@ -70,6 +70,7 @@ Andre minder, der styrer slutninger og ekstra tekst:
 - `"Du ved, at luftrenseren dør"` (kapitel 1 via Bodil, eller kapitel 4 via Jens Kvist)
 - `"Du aflagde ed til Ridderskabet"` (kapitel 4)
 - `"Du solgte ud til De Sorte Kapsler"` (kapitel 2 eller 3. Lukker Færgelauget)
+- `"Du befriede Grums fanger"` (kapitel 2. Fangerne kan dukke op igen senere)
 - `"Pølse fulgte med"`, `"Hr. Jespersen fulgte med"`, `"Sigrid fulgte med"`, `"Frej fulgte med"` (til ekstra tekst)
 
 ## Slutningerne

@@ -25,6 +25,10 @@ python lav_billeder.py workflow_api.json --only 4 --overwrite --seed 99
 - **Valdemar Krag:** a gaunt man of sixty with slicked-back silver hair and a thin moustache, wearing a dark blue suit with a sash in red and white and a row of medals
 - **Bodil Ravn:** a sturdy woman of fifty with short grey hair under a welder's cap, oil-stained blue jumpsuit, round spectacles
 - **Pølse:** a big scruffy spotted wasteland dog with only one ear and a rope collar
+- **Hr. Jespersen:** a rounded chrome service robot hovering on a single small jet, with three jointed arms, two round lamp eyes and a black bowler hat welded to its dome
+- **Sigrid Mudderfod:** a wiry woman of thirty with a shaved head and tattoos of fishhooks on her arms, wearing patched oilskins and carrying a harpoon gun
+- **Kaptajn Grum:** a hulking raider with a shaved head, a necklace of bottle caps, spiked shoulder pads made from car parts and a sawn-off shotgun
+- **Ulla Strand:** a stout woman of sixty in a canvas apron with many pockets, reading glasses on a chain, a ledger under her arm
 - **Gamle Gudrun (Forbrændt):** a very old completely bald woman with no hair at all, her scalp and face covered in brown, wrinkled, parchment-like scarred skin, wrapped in a patched blanket
 
 ---
@@ -84,4 +88,46 @@ Inside an abandoned 1950s roadside station, cracked windows, old fuel pumps pain
 ### 11. `aalborg-fra-bakken.png` – afsnit 19
 ```
 Dawn seen from a hilltop: a half-ruined Scandinavian harbour city of red brick buildings, rusty cranes and old church spires stretches along a wide fjord whose water glows faintly green. Smoke rises from hundreds of chimneys and makeshift shacks. A young bunker dweller in their twenties in a blue jumpsuit with yellow stripes and a large number 13 on the back stands alone on the hilltop seen from behind, looking down at the city.
+```
+
+## Kapitel 2 – Aalborg
+
+### 12. `aalborg-marked.png` – afsnit 101
+```
+A crowded post-apocalyptic market street between soot-blackened old Danish brick gables with crooked half-timbered upper floors. Ramshackle stalls of corrugated tin sell rusty screws, dried rats on strings, old books and jugs of boiled water, lit by oil lamps and strings of salvaged bulbs. Ragged traders and buyers in patched clothes and goggles haggle. Torn posters on the walls show only the painted face of a bald brute with a bottle cap necklace, no words. A young bunker dweller in their twenties in a blue jumpsuit with yellow stripes and a large number 13 on the back walks through the crowd, people staring.
+```
+
+### 13. `jespersen.png` – afsnit 102
+```
+A dusty abandoned 1950s showroom full of cobwebs, with scale models of underground shelters on the shelves and a faded cardboard standee of a smiling cartoon mole mascot with brown fur, a long pointed pink snout and a yellow hard hat, half of its face chewed away. Behind the counter a rounded chrome service robot hovering on a single small jet, with three jointed arms, two round glowing lamp eyes and a black bowler hat welded to its dome, bows politely to a young bunker dweller in their twenties in a blue jumpsuit with yellow stripes. A stopped wall clock. No signs or lettering anywhere.
+```
+
+### 14. `spritfabrikken.png` – afsnit 103
+```
+Inside an old red-brick distillery by a fjord, huge gleaming copper stills and kettles steam as they boil water, with pipes and glass jugs of clear water everywhere. People in patched work clothes carry buckets and fill bottles. In front stands a stout woman of sixty in a canvas apron with many pockets, reading glasses on a chain and a ledger under her arm, looking serious. Empty wooden seed crates stand in a corner. Warm light through dusty windows that look out on a flat, low Danish fjord shore with no hills or mountains.
+```
+
+### 15. `sigrid.png` – afsnit 104
+```
+A rusty harbour at dusk, a forest of corroded cranes and half-sunken ships, the water glowing faintly green between wooden piles. In the background lies a huge old car ferry turned into a fortress, with cannons made from sewer pipes and a giant black bottle cap painted on its funnel. In the foreground a wiry woman of thirty with a shaved head and tattoos of fishhooks on her arms, wearing patched oilskins, sits on the edge of a small flat-bottomed boat cleaning a fish, a harpoon gun beside her, looking up sideways.
+```
+
+### 16. `grum.png` – afsnit 109
+```
+The captain's cabin of a rusty old ferry turned into a pirate lair, full of stolen loot, crates of bottle caps and hanging lanterns. On a throne built from car seats sits a hulking raider with a shaved head, a necklace of bottle caps, spiked shoulder pads made from car parts and a sawn-off shotgun across his knees, grinning and holding out a huge hand. Grinning raiders in leather waistcoats studded with bottle caps stand around. A grown-up adult bunker dweller in their twenties, as tall as the raiders, in a blue jumpsuit with yellow stripes stands before him, seen from behind.
+```
+
+### 17. `lastrummet.png` – afsnit 115
+```
+The dark, oily cargo hold of an old ferry lit by a single swinging lantern. Between barrels and old tyres stand stacked wooden seed crates marked with a small painted ear of wheat. Behind an iron grate in the corner sit four grown-up adult prisoners with chains on their ankles: two weathered fishermen, an old man and a young woman with a scar over one eye, looking up. A key hangs on a hook by a steep iron stair.
+```
+
+### 18. `limfjorden.png` – afsnit 120
+```
+Night on a wide, still fjord whose water glows a soft eerie green from below. A small flat-bottomed boat glides across it carrying a young bunker dweller in their twenties in a blue jumpsuit with yellow stripes. The banks are flat and low-lying Danish farmland with no hills or mountains, where half-sunken houses show only their roofs above the water, and a huge dark shape glides beneath the surface beside the boat. A thin sliver of moon behind clouds.
+```
+
+### 19. `hals.png` – afsnit 121
+```
+Dawn at the mouth of a fjord where it opens onto a vast grey sea under a low heavy sky. A small boat leaves the last ruined harbour houses and an old lighthouse behind on a completely flat, low Danish coast with no hills, cliffs or mountains anywhere. Far out on the grey water a big old car ferry patched with sheets of tin plate sails with its lights blinking. A young bunker dweller in their twenties in a blue jumpsuit with yellow stripes stands in the bow seen from behind, looking out over the endless water.
 ```

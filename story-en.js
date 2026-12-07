@@ -14,6 +14,7 @@ window.STORY_EN = {
     "Roll your abilities with the dice, and find out what waits upstairs.",
   kapitler: [
     "Chapter 1 · The Door Beneath Rold Forest",
+    "Chapter 2 · Aalborg",
   ],
 
   genstande: {
@@ -23,11 +24,14 @@ window.STORY_EN = {
     "Krags forseglede brev": { navn: "Krag’s sealed letter", tekst: "A thick letter with red wax and the Regent’s seal. On the outside it says: “To His Majesty Holger the Dane. Personal.” You are not allowed to open it." },
     "Rustent jagtgevær": { navn: "Rusty hunting rifle", tekst: "A hunting rifle from the bunker’s armoury. It is older than your great-grandfather, but it works. Mostly." },
     "Algebrød": { navn: "Algae bread", tekst: "A greenish loaf from the bunker’s algae tanks. It tastes of pond and cardboard, but it fills you up." },
+    "Andelens kapselpung": { navn: "The Co-op’s cap purse", tekst: "A heavy leather purse from the Co-op in Aalborg with a little ear of wheat branded into the leather. “We share equally,” said Ulla Strand." },
     "Jodtabletter": { navn: "Iodine tablets", tekst: "Old Gudrun’s little jar of white pills. “Against the radiation,” she said. “It comes anyway. But slower.”" },
   },
 
   foelgesvende: {
     "Pølse": { navn: "Sausage", tekst: "A big spotted wasteland dog with one ear. He eats everything, including things that are not food, and he is afraid of nothing except thunderstorms.", handling: "Sausage bites the enemy in the leg" },
+    "Hr. Jespersen": { navn: "Mr. Jespersen", tekst: "Dybhvælv’s service robot from the Aalborg branch. Three arms, two lamps for eyes and a bowler hat welded on. Extremely polite, even when he hits.", handling: "Mr. Jespersen strikes with all three arms. “Sorry!”" },
+    "Sigrid": { navn: "Sigrid", tekst: "Sigrid Mudfoot, smuggler from the Limfjord. Shaved head, fishhooks tattooed on her arms and a harpoon she never goes without.", handling: "Sigrid fires her harpoon" },
   },
 
   praestationer: {
@@ -37,6 +41,12 @@ window.STORY_EN = {
     rebild: { titel: "The Star-Spangled Banner", tekst: "Helped the Rebild folk." },
     gudrun: { titel: "Soup with a Burnt One", tekst: "Ate soup with Old Gudrun." },
     lakrids: { titel: "It Tasted of Liquorice", tekst: "Ate a glowing mushroom in Rold Forest." },
+    jespersen: { titel: "At Your Service", tekst: "Took Mr. Jespersen along from the Dybhvælv shop." },
+    sigrid: { titel: "Mudfoot", tekst: "Got Sigrid Mudfoot into the boat." },
+    andelen: { titel: "Equal Shares", tekst: "Brought the seeds back to the Co-op in Aalborg." },
+    grum: { titel: "Fall of the Caps", tekst: "Defeated Captain Grum on his own ship." },
+    solgt: { titel: "One of the Caps", tekst: "Accepted Captain Grum’s deal." },
+    spyt: { titel: "Brave, But Not Clever", tekst: "Spat in Captain Grum’s face." },
   },
 
   steder: {
@@ -44,6 +54,9 @@ window.STORY_EN = {
     rold: "Rold Forest",
     rebild: "Rebild Hills",
     himmerland: "Himmerland",
+    aalborg: "Aalborg",
+    havnen: "Grum’s ferry",
+    hals: "Hals",
   },
 
   afsnit: {
@@ -258,7 +271,236 @@ window.STORY_EN = {
 
     101: {
       kapitel: "Chapter 2 · Aalborg",
-      tekst: "Chapter 2 has not been written yet. Come back soon!",
+      billedtekst: "The market in Jomfru Ane Gade",
+      tekst:
+        "Jomfru Ane Gade was once the noisiest street in Denmark. It still is. Between the soot-black gables stand stalls of corrugated tin, selling everything: rusty screws, dried rats, old books, boiled fjord water and something called “meat”.\n\n" +
+        "People stare at your blue suit. A trader with three fingers on one hand shouts: “Shelter kid! I’ll give you five caps for the suit. Six if you’re still in it!” Everyone laughs.\n\n" +
+        "Everywhere there are posters of a man with a shaved head and a necklace of bottle caps. Beneath him a big black bottle cap has been painted. He looks as if he owns the city. Maybe he does.\n\n" +
+        "A woman at a water stall gives you free advice: the Co-op in the old distillery hands out clean water. The harbour belongs to the Black Caps. And at the end of the street there is an old Dybhvælv shop that nobody dares enter, because “something in there still talks”.",
+      ekstra: [
+        "A man in a patched jacket spots you and raises his hand. “You’re the one from Rebild, aren’t you? Mother Inger told us about you. Look after yourself here.”",
+        "Sausage steals a dried rat from a stall before anyone notices. You pretend you didn’t see a thing.",
+      ],
+      valg: ["Go to the Co-op in the distillery", "Go down to the harbour", "Go into the old Dybhvælv shop"],
+    },
+
+    102: {
+      billedtekst: "Mr. Jespersen in the Dybhvælv shop",
+      tekst:
+        "The shop is dark and dusty. Models of shelters stand on the shelves, and a cardboard Mads the Mole welcomes you with his shovel. Something has chewed half his face away.\n\n" +
+        "Then two round lamps light up behind the counter. A robot of shiny chrome hovers forward on a single little jet. It has three arms, and on top sits a bowler hat that has been welded on.\n\n" +
+        "“Welcome to Dybhvælv Ltd., Aalborg branch! Jespersen is the name, at your service.” It looks at your suit, and its lamps blink. “A customer from Shelter 13! At last! I have been waiting for two hundred and nineteen years. How satisfied are you with your shelter?”\n\n" +
+        "It pauses. “My hip creaks, I’m afraid. And the director asked me to stay here until he comes back from lunch.”",
+      valg: ["Fix his creaking hip with Bodil’s tools", "Convince him the director is not coming back", "Say goodbye and go back to the market"],
+    },
+
+    103: {
+      billedtekst: "The Co-op in the distillery",
+      tekst:
+        "The old distillery stands by the fjord, steam pouring out of every window. Inside are the great copper stills where they once made aquavit. Now they boil fjord water clean.\n\n" +
+        "“We used to make schnapps. Now we make water. It’s not quite as much fun, but you live longer on it.” The woman saying this wears an apron with many pockets and glasses on a chain. “Ulla Strand. I chair the Co-op. Here we share everything equally: water, work and seeds.”\n\n" +
+        "Her face turns serious. “Or we did. A week ago Captain Grum took our seed crates. Everything we have gathered in forty years: grain, potatoes, peas. He has them on his ship in the harbour and wants half our water to give them back. Without seeds there is no future. Only water.”",
+      ekstra: [
+        "You think of Bodil and the two hundred citizens in Regan Vest. If they are ever to come up and live up here, something has to grow.",
+      ],
+      valg: ["Promise to get the seeds back", "Ask how to travel on east"],
+    },
+
+    104: {
+      billedtekst: "Sigrid Mudfoot on the Eelpout",
+      tekst:
+        "The harbour is a forest of rusty cranes and sunken ships. The fjord water glows faintly green between the piles. In the middle of it all lies Captain Grum’s ship: an old car ferry with cannons made from sewer pipes and a giant black bottle cap painted on the funnel.\n\n" +
+        "By a small flat boat called the Eelpout sits a woman gutting fish. She has a shaved head, fishhooks tattooed on her arms and a harpoon beside her. “Sigrid Mudfoot,” she says without looking up. “And no, I don’t sail for Grum.”\n\n" +
+        "When you tell her you are heading east, she nods towards the ferry. “Grum took a part of my engine. Every boat that wants out of the fjord has to pay him. But I know every hole in his ship.” She smiles crookedly. “If you want to go in and steal, I’ll come. If you just want a ride, that’s ten caps.”",
+      ekstra: [
+        "Sigrid looks at Mr. Jespersen. “Can that thing swim?” “I’m afraid not, madam,” says Jespersen. “But I sink with great dignity.”",
+      ],
+      valg: ["Steal from Grum together with Sigrid", "Pay her ten caps to sail you to Hals", "Go aboard the ferry and talk to Grum yourself"],
+    },
+
+    105: {
+      tekst:
+        "Mr. Jespersen’s lamps light up. “Oh, how very kind of you.” He hovers a full lap around you, so his hat nearly falls off. “I have decided the director will have to find someone else. From today I am your personal service robot. Free of charge. That is a first in the company’s history.”\n\n" +
+        "He brushes dust off your shoulder with one arm, finds an old Dybhvælv brochure with another and opens the door with the third. “Where are we going?”",
+      ekstra: [
+        "Sausage sniffs the robot and lifts his leg. Mr. Jespersen pretends not to notice. “What a charming dog.”",
+      ],
+      valg: ["Go to the Co-op in the distillery", "Go down to the harbour"],
+    },
+
+    106: {
+      tekst:
+        "“That is very kindly said,” says Mr. Jespersen. “But a Dybhvælv robot does not leave its post. The director will surely be back shortly.” He points one arm at the clock on the wall. It stopped at 14:12, two hundred and nineteen years ago.\n\n" +
+        "“If you would like to buy a shelter, you are always welcome back,” he says. His lamps follow you all the way out.",
+      valg: ["Go to the Co-op in the distillery", "Go down to the harbour"],
+    },
+
+    107: {
+      tekst:
+        "At midnight you sneak down to the harbour. Grum’s ferry lies dark, with just a few lanterns swaying on deck. The guards sit playing dice for caps. You climb up an anchor chain slick with algae.",
+      ekstra: [
+        "Mr. Jespersen hovers silently beside you, holding his hat with one hand.",
+        "Sausage waits on the quay. He does not look happy about it.",
+      ],
+      valg: ["Sneak past the guards"],
+    },
+
+    108: {
+      tekst:
+        "Sigrid shoves the harpoon into her belt. “Then we do it tonight.”\n\n" +
+        "At midnight she paddles the Eelpout silently in under the ferry’s belly. There is an old car ramp that won’t close all the way. “Grum never got it fixed,” she whispers. “He’s better at stealing than at screwing things together.” You crawl into the darkness between rusty tyres and barrels.",
+      valg: ["Follow Sigrid down into the hold"],
+    },
+
+    109: {
+      billedtekst: "Captain Grum on his throne",
+      tekst:
+        "The guards let you go up. They grin as if they know something you don’t. At the top of the ferry, in the old cabin, Captain Grum sits on a throne of car seats. He is enormous, with a shaved head, shoulder pads made from car parts and a necklace of bottle caps that rattles when he breathes.\n\n" +
+        "“The shelter kid,” he says. “The whole town is talking about you. You’re going to Kronborg to fetch the giant.” He leans forward. “I want him too. Do you know what someone like that is worth? The knights in Copenhagen pay in gold. The man in the bunker probably pays even more.”\n\n" +
+        "He holds out a hand as big as a shovel. “So here’s the deal: you show my boys the way, and I sail you to Hals. And when we’ve got him, you get twenty caps. That’s more than you’ve seen in your whole life.”",
+      ekstra: [
+        "For a moment you think twenty caps could buy a lot. But not new air for Regan Vest.",
+      ],
+      valg: ["Accept the deal", "Say no and try to get away", "Bluff: say the Knights of the White Cross are waiting for you", "Spit in his face"],
+    },
+
+    110: {
+      tekst:
+        "You take his hand. It is warm and damp. “Sensible,” says Grum. “I knew you were one of the ones who survive.”\n\n" +
+        "He gives you a leather waistcoat with caps sewn on and a black badge to put on your suit. Two of his people, a thin man called Bisse and a big silent woman, are to go with you all the way. “For your own safety,” says Grum, and laughs.\n\n" +
+        "The next morning you sail out of Aalborg on one of Grum’s boats. On the quay Ulla Strand from the Co-op stands watching you go. She says nothing.",
+      valg: ["Sail out along the Limfjord"],
+    },
+
+    111: {
+      tekst:
+        "“There’s one!” A guard spots you, and a moment later he stands in front of you with a club made from a steering column. He is bigger than you, and he smiles with far too few teeth.",
+      kamp: ["Grum’s bodyguard"],
+      flygt: "Jump over the rail into the fjord",
+      valg: ["Run down into the hold", "Jump into the fjord before more of them come"],
+    },
+
+    112: {
+      tekst:
+        "“The Knights of the White Cross are waiting for me in Hals,” you say calmly. “The Grand Master herself. She knows where I am.”\n\n" +
+        "It is a lie, but Grum doesn’t know that. He looks at you for a long time. Then he laughs loudly and slaps his thighs. “The knights! Then you’d better run, little shelter. I don’t want to fight them. Not yet.”\n\n" +
+        "The guards take you down again. On the way you glimpse the hold through a hatch: seed crates with the Co-op’s mark, stacked between barrels. And behind a grate sit people with chains around their ankles.",
+      valg: ["Tell Sigrid what you saw", "Go to the Co-op and tell them"],
+    },
+
+    113: {
+      tekst:
+        "The fjord water is cold and tastes of oil and metal. It glows green around you, and the ArmPilot beeps furiously. “Radiation: elevated! Citizen, leave the water!”\n\n" +
+        "You swim until you can’t any more, and crawl up onto a rusty quay far from the ferry. You lie there coughing for a long time.",
+      ekstra: [
+        "Sigrid hauls you the last few metres with the harpoon line. “You swim like a stone,” she says. “But at least you float.”",
+      ],
+      valg: ["Go back to the harbour"],
+    },
+
+    114: {
+      tekst:
+        "Sigrid counts the caps twice and puts them in her pocket. “Then we sail. Grum’s guards sleep at night. Mostly.”\n\n" +
+        "The Eelpout glides away from the quay in the dark. Behind you lies Aalborg with its fires and its noise. You never made it to the Co-op, and Grum’s ship is still full of everything he has stolen.",
+      valg: ["Sail out along the Limfjord"],
+    },
+
+    115: {
+      billedtekst: "The hold",
+      tekst:
+        "The hold stinks of oil and fish. Between the barrels stand the Co-op’s seed crates, marked with a little ear of wheat. And behind a grate in the corner sit four people with chains on their ankles: two fishermen, an old man and a young woman with a scar over one eye. They look at you without a word.\n\n" +
+        "“Grum is selling us in Hals,” whispers one of the fishermen. “To anyone who can use a pair of hands.”\n\n" +
+        "The key to the grate hangs on a hook by the stairs. Upstairs you can hear the guards.",
+      ekstra: [
+        "Mr. Jespersen looks at the chains, and his lamps go very small. “That is not good customer service,” he says quietly.",
+        "Sigrid finds her engine part in a crate and tucks it under her arm. “Now we just need to get out.”",
+      ],
+      valg: ["Free the prisoners", "Take the seeds and slip away quietly"],
+    },
+
+    116: {
+      tekst:
+        "The key creaks in the lock, and a guard comes running down the stairs. Behind you the prisoners shake off their chains and grab whatever they can find: an oar, a chain, an empty bottle.",
+      kamp: ["Guard with a club"],
+      valg: ["Go up and find Grum", "Take the seeds and flee with the prisoners"],
+    },
+
+    117: {
+      tekst:
+        "Grum stands at the top of the stairs with a sawn-off shotgun in his hand and the cap necklace rattling around his neck. “You’re stealing from me,” he says. “On my own boat.” He tosses the shotgun aside. “I want to do this with my hands.”",
+      kamp: ["Captain Grum"],
+      flygt: "Jump into the fjord",
+      valg: ["Go after him"],
+    },
+
+    118: {
+      tekst:
+        "You drag the seed crates up the car ramp and out onto the quay in the dark. Behind you the alarm starts wailing on the ferry, but by the time Grum’s people reach the deck, you are already gone between the warehouses.",
+      ekstra: [
+        "The prisoners run off into the night, each their own way. The young woman with the scar turns and nods to you before she disappears.",
+      ],
+      valg: ["Bring the seeds back to the Co-op"],
+    },
+
+    119: {
+      tekst:
+        "Ulla Strand opens the first seed crate and stands there with her hands full of grain. She says nothing for a long time. Then she rings an old ship’s bell, and the whole Co-op comes running.\n\n" +
+        "There is a party in the distillery with boiled water and fried eel. Ulla presses a heavy leather purse into your hand. “That’s the Co-op’s share. We share equally, and you have done your work.” She looks you in the eye. “And when Holger calls, the Co-op will come. We have seed enough for a whole country.”",
+      ekstra: [
+        "Sigrid fits the engine part into the Eelpout that same night. “Then the way to Hals is clear,” she says. “And I’ll sail for free. Just this once.”",
+      ],
+      valg: ["Sail out along the Limfjord towards Hals"],
+    },
+
+    120: {
+      billedtekst: "The Limfjord at night",
+      tekst:
+        "The Limfjord is wide and still and glows green beneath the boat. On the banks lie sunken houses with only their roofs above the water, and once you see something big glide past beneath the surface. It doesn’t touch the boat. This time.\n\n" +
+        "The ArmPilot crackles, and the Night Raven is back: “… and the rumours say the Knights of the White Cross have marched north from Copenhagen. They want the giant too. Denmark, you know what that means: when the knights want something, they get it. And now a little song about love …”",
+      varianter: [
+        "Grum’s boat chugs out along the Limfjord, the fjord water glowing green beneath it. Bisse sits in the bow polishing his knife, and the big woman keeps her eyes on you the whole time. You are not a prisoner. Not quite.\n\nThe ArmPilot crackles, and the Night Raven is back: “… and the rumours say the Knights of the White Cross have marched north from Copenhagen. They want the giant too.” Bisse spits in the water. “The knights,” he says. “We’ll deal with them.”",
+      ],
+      ekstra: [
+        "Sigrid steers with one hand and hums along with the radio. She knows all the words.",
+        "Sausage lies in the bottom of the boat with his head on your feet. He does not like water.",
+      ],
+      valg: ["Sail on towards Hals"],
+    },
+
+    121: {
+      billedtekst: "Hals and the Kattegat",
+      tekst:
+        "At dawn the boat slides out of the fjord at Hals, and then there is no more land. The Kattegat lies before you, grey and endless, with the sky hanging low over it. You have never seen so much water. You had not believed there was so much of anything.\n\n" +
+        "Out in the grey a ferry’s light is blinking. It is big and old and patched with tin, and it still sails. On its side you can just make out a name: Dronning Ingrid.\n\n" +
+        "Somewhere out there, on the other side, lies Zealand. And Kronborg.",
+      ekstra: [
+        "Behind you, far up the fjord, you see the smoke from the distillery. It rises straight up in the still air.",
+        "Bisse pats you on the shoulder. “This is where we cross. Grum’s waiting for good news.”",
+        "“How very lovely,” says Mr. Jespersen, raising his hat to the sea.",
+      ],
+      slutnavn: "Out of the Fjord",
+      fortsaet: "Continue to chapter 3: Across the Water",
+    },
+
+    122: {
+      tekst:
+        "You spit. It hits Grum right on the nose.\n\n" +
+        "The cabin goes completely silent. Then Grum slowly wipes his face and smiles. “Brave,” he says. “But not clever.”\n\n" +
+        "His people tie a chain of bottle caps around your ankles, thousands of them, and over the side you go. The last thing you see is the green light of the Limfjord closing over you.",
+      slutnavn: "The Bottom of the Caps",
+    },
+
+    123: {
+      tekst:
+        "Grum is big and strong, but he is used to people lying down when he comes. When you hit him the third time, he staggers back against the rail. The cap necklace flies off and scatters across the whole deck like ringing rain.\n\n" +
+        "“This isn’t over, shelter!” he roars. Then he jumps overboard. You see his shaved head vanish into the green water and come up again far out, heading for the other shore.\n\n" +
+        "His people look at you. Then they look at the caps on the deck. Then they start picking them up and running.",
+      valg: ["Take the seeds and go ashore"],
+    },
+
+    201: {
+      kapitel: "Chapter 3 · Across the Water",
+      tekst: "Chapter 3 has not been written yet. Come back soon!",
       slutnavn: "To Be Continued",
     },
   },
