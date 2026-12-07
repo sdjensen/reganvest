@@ -35,6 +35,7 @@ python lav_billeder.py workflow_api.json --only 4 --overwrite --seed 99
 - **Store Karl:** a towering grey-green skinned mutant giant, twice the height of a man, wearing a tattered white lab coat as a cape and broken spectacles on a string around his neck
 - **Jens Kvist, Natteravnen (Forbrændt):** an ancient completely bald man with no hair at all, parchment-like, scarred brown skin, wearing a knitted cardigan and huge headphones
 - **Hilde Brahe:** a tall woman of fifty with a long grey braid, in gleaming white steel power armour with a red cross on the chest and a long red cloak
+- **Holger Danske:** a huge ancient warrior twice the size of a man, a very old human man with a weathered face and pale blue eyes, an enormous long white beard, wearing rusted ancient chain mail, a great sword as long as a boat
 - **Gamle Gudrun (Forbrændt):** a very old completely bald woman with no hair at all, her scalp and face covered in brown, wrinkled, parchment-like scarred skin, wrapped in a patched blanket
 
 ---
@@ -225,4 +226,56 @@ Night on the green grass rampart of a star-shaped fortress by the sea, a dark so
 ### 36. `strandvejen.png` – afsnit 328
 ```
 An old coastal road running north along a bright blue sound on a clear day, lined with ruined white seaside villas with broken windows and overgrown gardens of wild roses and brambles. Far away to the north, on a low point of land by the water, rise the green copper spires and towers of a Renaissance castle on a low flat point of land, not an island. The far coast across the sound is low and flat, no mountains. a tall grown-up adult bunker dweller of about twenty-five, as tall as the other adults, in a blue jumpsuit with yellow stripes and a tall lanky grown-up man of twenty, a head taller than the bunker dweller, in a too-large suit of dented steel power armour with a white cross on a red field, walk together up the road, seen from behind. Both are grown-up adults; no children in the picture. Flat coast, no hills.
+```
+
+## Kapitel 5 – Kronborg
+
+### 37. `helsingoer.png` – afsnit 401
+```
+A small fishing settlement of tarred wooden huts on a flat beach by a calm grey-blue sound, boats pulled up on the sand, fishing nets drying on wooden racks and smoke rising from smokehouses. Across the water on a low flat point of land stands a Renaissance castle with green copper spires and grey walls, one window lit. Grown-up fishermen and fisherwomen in knitted sweaters work by the boats. a tall grown-up adult bunker dweller of about twenty-five in a blue jumpsuit with yellow stripes and a tall lanky grown-up man of twenty in a too-large suit of dented steel power armour with a white cross on a red field stand on the beach, seen from behind. Every person in the picture is a grown-up adult. Completely flat Danish coast, no mountains, no hills.
+```
+
+### 38. `kronborg.png` – afsnit 405
+```
+The gate of a grand Renaissance castle with green copper spires and grey stone walls, reached by a half-collapsed bridge over a moat of black water patched with planks. Four knights in huge, bulky steel power armour painted black, the crosses on their chests scraped off, guard the gate with their visors down. a tall grown-up adult bunker dweller of about twenty-five in a blue jumpsuit with yellow stripes stands on the bridge, seen from behind. Grey sky. Completely flat Danish coast, no mountains, no hills.
+```
+
+### 39. `kasematterne.png` – afsnit 409
+```
+Dark, damp arched stone tunnels deep under a castle, water dripping from cracked arched ceilings held up by old wooden beams. a tall grown-up adult bunker dweller of about twenty-five in a blue jumpsuit with yellow stripes walks forward, seen from behind, lighting the way with a small green glow from a chunky wrist computer on the left forearm. Far ahead in the darkness, a faint warm candle light.
+```
+
+### 40. `holger.png` – afsnit 411
+```
+A low arched stone cellar lit by many candles standing on the floor, seen from the viewpoint of a visitor standing before a massive stone table. At the table sits one single figure, the only person in the picture: a huge ancient warrior twice the size of a man, a very old human man with a weathered face and pale blue eyes, an enormous long white beard, wearing rusted ancient chain mail. His long white beard has grown down into the stone table, and the stone has grown up around it. A great sword lies across his knees. He has just opened his pale blue eyes and looks down at the viewer with confused wonder. Only one old warrior, no one else.
+```
+
+### 41. `hvem-staar-med-dig.png` – afsnit 415
+```
+A wide flat beach in front of a Renaissance castle with green copper spires. In the castle gate stands a huge ancient warrior twice the size of a man, a very old human man with a weathered face and pale blue eyes, an enormous long white beard, wearing rusted ancient chain mail, the point of his great sword planted in the sand, shading his eyes from the sun. On the left of the beach long rows of knights in huge white steel power armour with red crosses, led by a tall woman of fifty with a long grey braid and a red cloak on a horse. On the right a huge rusty tracked 1950s-style armoured truck with a loudspeaker on its roof and a painted cartoon mole in a yellow hard hat on its side, with guards in gas masks before it. Between them stands a tall grown-up adult bunker dweller of about twenty-five in a blue jumpsuit with yellow stripes, seen from behind, looking up at the old warrior. Every person in the picture is a grown-up adult. Completely flat Danish coast, no mountains, no hills.
+```
+
+### 42. `landet-gror.png` – afsnit 416
+```
+A hopeful early summer morning on a wide grey ash field in front of a Renaissance castle with green copper spires by a blue sound. Hundreds of grown-up people of every kind dig, sow and water the grey soil together: fishermen in sweaters, people in blue bunker jumpsuits with yellow stripes, scarred bald old people, knights who have taken off their helmets, and two huge grey-green giants carrying water. a huge ancient warrior twice the size of a man, a very old human man with a weathered face and pale blue eyes, an enormous long white beard, wearing rusted ancient chain mail sits on a stone without his sword, watching them with a smile. In the foreground, in close-up, a single small bright green sprout rises from the grey ash. Every person in the picture is a grown-up adult. Completely flat Danish coast, no mountains, no hills.
+```
+
+### 43. `ridderkongen.png` – afsnit 417
+```
+A great stone hall in a Renaissance castle, cold grey light through tall windows. On a throne sits a huge ancient warrior twice the size of a man, a very old human man with a weathered face and pale blue eyes, an enormous long white beard, wearing rusted ancient chain mail, holding a sword upright, with a gleaming white steel crown. Before him knights in huge white steel power armour with red crosses kneel in long silent rows. Among them kneels a knight in new white armour, seen from behind. Stern, cold and orderly.
+```
+
+### 44. `holgers-vrede.png` – afsnit 418
+```
+A huge round steel bunker door torn off its hinges lies in the snow of a dark forest of tall beech trees. In the opening of the concrete bunker entrance stands a huge ancient warrior twice the size of a man, a very old human man with a weathered face and pale blue eyes, an enormous long white beard, wearing rusted ancient chain mail, his back to the viewer, a dark and terrible silhouette against the cold light from inside. In the foreground the snow is trampled, and a crowd of grown-up wasteland people with torches stands silent among the trees. No bodies visible. Grim, dark winter evening.
+```
+
+### 45. `kongen-i-bunkeren.png` – afsnit 419
+```
+A gloomy concrete bunker hall with flickering fluorescent lights and a faded propaganda poster of a smiling cartoon mole with brown fur, a long pointed pink snout and a yellow hard hat, waving a shovel. A gaunt man of sixty with slicked-back silver hair and a thin moustache, in a dark blue suit with a red and white sash and a row of medals, wears a golden crown and raises his arms in triumph. Beside him kneels a huge ancient warrior twice the size of a man, a very old human man with a weathered face and pale blue eyes, an enormous long white beard, wearing rusted ancient chain mail, his head bowed, too big for the low room. Rows of grown-up people in blue jumpsuits with yellow stripes clap without smiling. Oppressive and sad.
+```
+
+### 46. `den-gamle-mand-sover.png` – afsnit 420
+```
+A low arched stone cellar lit by a few dying candles. A massive stone table cracked down the middle. Behind it sits a lone giant old man in rusted chain mail with an enormous white beard, asleep, chin on his chest, a great sword across his knees. He is the only figure in the whole picture. Quiet, dusty and melancholy.
 ```

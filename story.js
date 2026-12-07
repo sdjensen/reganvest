@@ -36,6 +36,10 @@ window.STORY = {
       titel: "Kapitel 4 · Sjælland", start: 301,
       udstyr: { inventar: ["ArmPilot 3000", "Hvælvingsdragt", "Rustent jagtgevær", "Krags forseglede brev", "Andelens kapselpung", "Færgebilletten"], guld: 12, loeft: { evne: 3, udholdenhed: 6, held: 1 }, minder: ["Du lovede Krag at bringe Holger hjem"] },
     },
+    {
+      titel: "Kapitel 5 · Kronborg", start: 401,
+      udstyr: { inventar: ["ArmPilot 3000", "Hvælvingsdragt", "Rustent jagtgevær", "Krags forseglede brev", "Andelens kapselpung", "Færgebilletten", "Radioens kaldesignal"], guld: 15, loeft: { evne: 3, udholdenhed: 8, held: 2 }, minder: ["Du lovede Krag at bringe Holger hjem", "Radioen står med dig"] },
+    },
   ],
 
   genstande: {
@@ -90,13 +94,22 @@ window.STORY = {
     { id: "ed", titel: "Under korset", tekst: "Aflagde ed til Ridderskabet.", afsnit: 322 },
     { id: "lyttede", titel: "Rigsforstanderens stemme", tekst: "Hørte Krag tale med Stormesteren.", afsnit: 324 },
     { id: "frej", titel: "Lærlingen", tekst: "Fik Frej med fra Kastellet.", nogenAfsnit: [322, 325, 326] },
+    { id: "oeresund", titel: "Fyrre både", tekst: "Fik Øresundsfolket til at stå med dig.", afsnit: 403 },
+    { id: "frafaldne", titel: "De sorte riddere", tekst: "Fik de frafaldne riddere til at stå med dig.", afsnit: 406 },
+    { id: "holger", titel: "Han er vågen", tekst: "Mødte Holger Danske i kasematterne under Kronborg.", afsnit: 411 },
+    { id: "kaldet", titel: "Kom nu, Danmark", tekst: "Kaldte på Natteravnen fra Kronborg.", afsnit: 414 },
+    { id: "gror", titel: "Landet gror", tekst: "Fik landet til at gro igen.", afsnit: 416 },
+    { id: "ridder", titel: "Ridderkongen", tekst: "Gjorde Holger til Ridderkonge.", afsnit: 417 },
+    { id: "vrede", titel: "Holgers vrede", tekst: "Fortalte Holger sandheden om Krag.", afsnit: 418 },
+    { id: "bunker", titel: "Kongen i bunkeren", tekst: "Holdt dit løfte til Krag.", afsnit: 419 },
+    { id: "sover", titel: "Den gamle mand sover igen", tekst: "Gik fra Holger og lod ham sove.", afsnit: 420 },
     { id: "boelgen", titel: "Den smukkeste bølge", tekst: "Gik ud på dækket i stormen.", afsnit: 225 },
   ],
 
   kort: {
     bredde: 800, hoejde: 700,
     steder: [
-      { id: "regan", navn: "Regan Vest", ikon: "🚪", x: 235, y: 300, afsnit: [1, 2, 3, 4, 5, 6] },
+      { id: "regan", navn: "Regan Vest", ikon: "🚪", x: 235, y: 300, afsnit: [1, 2, 3, 4, 5, 6, 418, 419] },
       { id: "rold", navn: "Rold Skov", ikon: "🍄", x: 160, y: 345, afsnit: [7, 8, 9, 12, 13, 20] },
       { id: "rebild", navn: "Rebild Bakker", ikon: "⭐", x: 110, y: 255, afsnit: [10, 14, 15, 16] },
       { id: "himmerland", navn: "Himmerland", ikon: "⛽", x: 300, y: 225, afsnit: [11, 17, 18, 21, 22, 19] },
@@ -112,6 +125,8 @@ window.STORY = {
       { id: "gladsaxe", navn: "Gladsaxe-masten", ikon: "📻", x: 640, y: 545, afsnit: [311, 314, 315, 316, 317, 318] },
       { id: "kastellet", navn: "Kastellet", ikon: "✠", x: 688, y: 598, afsnit: [319, 320, 321, 322, 323, 324, 325, 326, 327] },
       { id: "strandvejen", navn: "Strandvejen", ikon: "🌊", x: 700, y: 480, afsnit: [328] },
+      { id: "helsingoer", navn: "Helsingør", ikon: "🐟", x: 668, y: 440, afsnit: [401, 402, 403, 404, 420] },
+      { id: "kronborg", navn: "Kronborg", ikon: "🏰", x: 700, y: 418, afsnit: [405, 406, 407, 408, 409, 410, 411, 412, 413, 414, 415, 416, 417] },
     ],
     terraen: [
       { type: "hav", punkter: [[300, 0], [800, 0], [800, 700], [735, 700], [712, 600], [716, 470], [712, 420], [690, 405], [640, 418], [570, 432], [505, 420], [440, 380], [385, 300], [350, 215], [335, 165], [315, 110]] },
@@ -123,7 +138,7 @@ window.STORY = {
       { type: "aske", x: 670, y: 585, r: 45 },
       { type: "flod", punkter: [[592, 432], [584, 460], [578, 490], [584, 520]] },
     ],
-    veje: [["regan", "rold"], ["rold", "rebild"], ["rold", "himmerland"], ["rebild", "himmerland"], ["himmerland", "aalborg"], ["aalborg", "havnen"], ["havnen", "hals"], ["hals", "kattegat"], ["kattegat", "anholt"], ["anholt", "odde"], ["odde", "risoe"], ["risoe", "roskilde"], ["odde", "motorvejen"], ["motorvejen", "gladsaxe"], ["roskilde", "gladsaxe"], ["risoe", "gladsaxe"], ["gladsaxe", "kastellet"], ["kastellet", "strandvejen"]],
+    veje: [["regan", "rold"], ["rold", "rebild"], ["rold", "himmerland"], ["rebild", "himmerland"], ["himmerland", "aalborg"], ["aalborg", "havnen"], ["havnen", "hals"], ["hals", "kattegat"], ["kattegat", "anholt"], ["anholt", "odde"], ["odde", "risoe"], ["risoe", "roskilde"], ["odde", "motorvejen"], ["motorvejen", "gladsaxe"], ["roskilde", "gladsaxe"], ["risoe", "gladsaxe"], ["gladsaxe", "kastellet"], ["kastellet", "strandvejen"], ["strandvejen", "helsingoer"], ["helsingoer", "kronborg"]],
   },
 
   intro:
@@ -1528,14 +1543,300 @@ window.STORY = {
     },
 
     // ==========================================================
-    //  KAPITEL 5 · KRONBORG (skrives i næste opgave)
+    //  KAPITEL 5 · KRONBORG
     // ==========================================================
     401: {
       kapitel: "Kapitel 5 · Kronborg",
+      stemning: "vand",
+      billede: "assets/art/egne/helsingoer.jpg",
+      billedtekst: "Fiskerlejet ved Helsingør",
+      tekst:
+        "Helsingør er væk. Der, hvor byen lå, er der kun stenhobe og ukrudt. Men nede ved vandet ligger et fiskerleje af tjærede træskure og både, der er trukket op på stranden. Garn hænger til tørre på stativer, og røgen fra rygeovnene lugter af sild og tang.\n\n" +
+        "Og lige derude, på en lav odde ud i Øresund, ligger Kronborg. Grønne kobbertårne, høje grå mure og en voldgrav fuld af sort vand. Der er lys i et af vinduerne.\n\n" +
+        "Frej står ved din side og ser på slottet. »Han er derinde,« siger han. »I kælderen. Fiskerne bringer ham mad hver dag.« Bag jer, langt nede ad Strandvejen, glimter der stål i solen. Ridderne kommer.",
+      varianter: [
+        { husker: "Du aflagde ed til Ridderskabet", tekst: "Ridderne slår lejr på stranden syd for Helsingør, og stålrustningerne står i rækker som tavse kæmper. Fiskerne har trukket sig op mellem deres skure og ser på jer med tomme ansigter.\n\nOg lige derude, på en lav odde ud i Øresund, ligger Kronborg. Grønne kobbertårne, høje grå mure og en voldgrav fuld af sort vand. Der er lys i et af vinduerne.\n\nStormesteren kalder dig hen til sig. »Kæmpen kender ikke vores kors,« siger hun. »Men du er bare en borger i en blå dragt. Gå ind og hent ham ud til os. Frej går med dig.«" },
+      ],
+      effekter: { foelge: "Frej", husk: "Frej fulgte med" },
+      ekstra: [
+        { husker: "Pølse fulgte med", tekst: "Pølse er allerede løbet ned til rygeovnene. En gammel fisker giver ham et sildehoved, og han ser på hende, som om hun var den bedste ven, han nogensinde har haft." },
+        { husker: "Hr. Jespersen fulgte med", tekst: "»Kronborg,« siger Hr. Jespersen andægtigt. »Opført 1574 til 1585. Jeg har en brochure.« Han har ikke en brochure." },
+      ],
+      valg: [
+        { tekst: "Gå ned til fiskerne", til: 402 },
+        { tekst: "Gå direkte over mod Kronborg", til: 405 },
+      ],
+    },
+
+    402: {
+      stemning: "vand",
+      tekst:
+        "Fiskerne er ved at trække et stort garn ind, og du tager fat uden at spørge. Det er tungt af torsk og sild og tang. Da det endelig ligger på stranden, retter en ældre kvinde ryggen og ser på dig. Hun har gråt hår i en knude og hænder så store som skovle.\n\n" +
+        "»Agnete,« siger hun. »Vi bringer den gamle mand mad. Det har vi gjort, siden han vågnede. Han spiser som en hest og græder som et barn, og han spørger hver dag, hvem der er konge.« Hun ser ned ad stranden mod Strandvejen. »Og nu kommer de alle sammen for at tage ham. Ridderne. De Sorte Kapsler. Og nogen fra et hul i Jylland.«\n\n" +
+        "»Hvad vil du med ham?«",
+      ekstra: [
+        { husker: "Du aflagde ed til Ridderskabet", tekst: "Hun ser på dig. Hun ved godt, hvem du kom med." },
+      ],
+      valg: [
+        { tekst: "Bed fiskerne om at stå med dig, når det gælder", test: "karisma", til: 403, ellers: 404 },
+        { tekst: "Vis hende Færgebilletten: Dronning Ingrid kan sejle deres fisk til hele landet", kraever: "Færgebilletten", til: 403 },
+        { tekst: "Tak for hjælpen, og gå over mod Kronborg", til: 405 },
+      ],
+    },
+
+    403: {
+      stemning: "sejr",
+      tekst:
+        "Agnete ser længe på dig. Så rækker hun hånden frem, og du tager den. Den er hård som træ.\n\n" +
+        "»Vi har både,« siger hun. »Fyrre både og to hundrede hænder. Når du har brug for os, så tænder vi et bål på stranden, og så kommer vi.« Bag hende har de andre fiskere rejst sig. Ingen siger noget, men alle nikker.",
+      effekter: { husk: "Øresundsfolket står med dig" },
+      ekstra: [
+        { kraever: "Færgebilletten", tekst: "Hun drejer messingbrikken mellem fingrene. »Bisgaard,« siger hun. »Den gamle sørøver. Hvis han sejler for dig, så gør vi også.«" },
+      ],
+      valg: [
+        { tekst: "Gå over mod Kronborg", til: 405 },
+      ],
+    },
+
+    404: {
+      stemning: "vand",
+      tekst:
+        "Agnete ryster på hovedet. »Vi har hørt mange løfter,« siger hun. »Fra ridderne. Fra kapslerne. Fra radioen. Vi fisker. Det er det, vi kan.« Hun vender sig om og begynder at rense torsk. Samtalen er slut.",
+      valg: [
+        { tekst: "Gå over mod Kronborg", til: 405 },
+      ],
+    },
+
+    405: {
       stemning: "borg",
-      tekst: "Kapitel 5 er ikke skrevet endnu. Kom snart tilbage!",
+      billede: "assets/art/egne/kronborg.jpg",
+      billedtekst: "Kronborgs port",
+      tekst:
+        "Broen over voldgraven er halvt styrtet sammen, men der er lagt planker over hullet. Ved porten står fire riddere i rustninger, der er malet over med sort. Korset på brystet er skrabet af.\n\n" +
+        "»De frafaldne,« hvisker Frej. »Dem, der gik fra Stormesteren. Jeg kender dem.« Den forreste ridder løfter sin kæmpehandske. »Stå stille. Ingen går ind til ham uden vores ord.«",
+      ekstra: [
+        { husker: "Du aflagde ed til Ridderskabet", tekst: "Hans blik falder på korset på din skulder. Det er ikke venligt." },
+      ],
+      valg: [
+        { tekst: "Lad Frej tale med dem", husker: "Frej fulgte med", til: 406 },
+        { tekst: "Tal selv med dem", test: "karisma", til: 406, ellers: 407 },
+        { tekst: "Befal dem at åbne i Stormesterens navn", husker: "Du aflagde ed til Ridderskabet", til: 408 },
+      ],
+    },
+
+    406: {
+      stemning: "borg",
+      tekst:
+        "Frej træder frem og tager hjelmen af. »Sune,« siger han til den forreste. »Det er mig.« Ridderen ser længe på ham. Så tager han også sin hjelm af. Under den er der et gammelt, træt ansigt med et ar over næsen.\n\n" +
+        "»Lærlingen,« siger han. »Så du gik også.« Frej nikker mod dig. »Den her vil ikke eje ham. Den her vil bare spørge ham.«\n\n" +
+        "Sune ser på dig. Så slår han sin næve mod sit sorte bryst. »Så står vi med dig,« siger han. »Vi har tjent én herre for længe. Det må være en andens tur til at vælge.« De fire riddere træder til side.",
+      effekter: { husk: "De frafaldne riddere står med dig" },
+      valg: [
+        { tekst: "Gå ind i Kronborg", til: 409 },
+      ],
+    },
+
+    407: {
+      stemning: "fare",
+      tekst:
+        "»Nej,« siger ridderen bare. »Du er bunkerfolk. I er ligesom de andre.« Han træder frem, og rustningen hvæser.",
+      kamp: { navn: "Frafalden ridder", evne: 10, udholdenhed: 10 },
+      flygt: { tekst: "Spring i voldgraven og kravl ind gennem en skydeskår", til: 409 },
+      valg: [
+        { tekst: "Gå ind, mens de andre står og ser på", til: 409 },
+      ],
+    },
+
+    408: {
+      stemning: "borg",
+      tekst:
+        "»I Stormesterens navn,« siger du. »Åbn porten.«\n\n" +
+        "Den forreste ridder står stille længe. Så træder han til side og spytter på stenen foran dine fødder. »Gå bare ind,« siger han. »Hent ham ud til hende. Så kan du sove godt om natten.«\n\n" +
+        "Frej går forbi ham uden at se op.",
+      valg: [
+        { tekst: "Gå ind i Kronborg", til: 409 },
+      ],
+    },
+
+    409: {
+      stemning: "ruin",
+      billede: "assets/art/egne/kasematterne.jpg",
+      billedtekst: "Kasematterne under Kronborg",
+      tekst:
+        "Gården er fuld af nedfaldne sten, og i hjørnet står en trappe, der går ned i mørket. Kasematterne. Tunnelerne under slottet, hvor soldater og heste engang boede.\n\n" +
+        "Du tænder ArmPilotens lys og går ned. Luften er kold og våd, og vandet drypper fra loftet. Langt nede i mørket kan du høre noget trække vejret. Tungt og langsomt, som et stort dyr, der sover.\n\n" +
+        "Loftet over dig er revnet og bøjet. Nogle steder holder kun gamle træbjælker det oppe.",
+      valg: [
+        { tekst: "Gå forsigtigt videre under de revnede bjælker", test: "held", til: 411, ellers: 410 },
+      ],
+    },
+
+    410: {
+      stemning: "fare",
+      tekst:
+        "En bjælke giver sig med et brag, og halvdelen af loftet styrter ned bag dig. En sten rammer dig i skulderen og slår dig i gulvet. Da støvet har lagt sig, er vejen tilbage væk. Der er kun én vej nu: ned.",
+      effekter: { udholdenhed: -3 },
+      valg: [
+        { tekst: "Kravl videre mod lyden", til: 411 },
+      ],
+    },
+
+    411: {
+      stemning: "borg",
+      billede: "assets/art/egne/holger.jpg",
+      billedtekst: "Holger Danske",
+      tekst:
+        "Inderst i kasematterne, i en hvælving, hvor fiskernes lys står og brænder på gulvet, sidder han.\n\n" +
+        "Han er stor. Dobbelt så stor som et menneske, og gammel på en måde, du ikke vidste, at noget kunne være gammelt. Han bærer en ringbrynje, der er rust mere end jern, og over hans knæ ligger et sværd så langt som en båd. Hans hvide skæg er vokset ned i stenbordet foran ham, og stenen er vokset op om det.\n\n" +
+        "Han åbner øjnene. De er lyseblå som en vinterhimmel. »Er det krig?« spørger han. Stemmen er dyb og rusten, og den lyder, som om han ikke har brugt den i tusind år. »Fiskerne siger, det er år 2288. Det forstår jeg ikke.« Han ser på dig. »Hvem er konge nu?«",
+      ekstra: [
+        { husker: "Pølse fulgte med", tekst: "Pølse går hen til ham uden at tøve og lægger hovedet på hans enorme knæ. Holger ser ned på ham. Så lægger han langsomt en hånd stor som et skjold på hundens hoved." },
+        { husker: "Frej fulgte med", tekst: "Frej står bag dig med hjelmen i hænderne. Han ryster." },
+      ],
+      valg: [
+        { tekst: "Fortæl ham om landet, som det er", til: 413 },
+        { tekst: "Giv ham Krags forseglede brev", kraever: "Krags forseglede brev", til: 412 },
+      ],
+    },
+
+    412: {
+      stemning: "borg",
+      tekst:
+        "Holger bryder seglet med en negl så stor som en skal. Han læser langsomt, med læberne. Så ler han, en dyb latter, der får støvet til at falde fra loftet.\n\n" +
+        "»Han vil have, at jeg skal komme ned i hans hul,« siger han. »For at sove trygt. Under jorden. Så folket kan vide, at jeg er der.« Han krøller brevet sammen i sin næve. »Jeg har sovet under jorden i tusind år. Det var ikke trygt. Det var bare mørkt.«",
+      effekter: { tag: "Krags forseglede brev" },
+      valg: [
+        { tekst: "Fortæl ham om landet, som det er", til: 413 },
+      ],
+    },
+
+    413: {
+      stemning: "borg",
+      tekst:
+        "Så du fortæller. Om Den Lange Eftermiddag og asken. Om Regan Vest og de 212 under jorden. Om Ridderne, der hænger folk for et brød, og kæmperne i lænker. Om fiskerne, der bringer ham mad. Om alt det, du har set, siden døren gik op.\n\n" +
+        "Holger lytter uden at sige noget. Da du er færdig, sidder han længe stille. Så rejser han sig. Skægget river sig løs fra stenbordet med en lyd som et træ, der vælter, og bordet flækker i to.\n\n" +
+        "Udefra, højt over jer, lyder der horn. Mange horn. Og en motor, der brøler.",
+      ekstra: [
+        { husker: "Du ved, at luftrenseren dør", tekst: "Du har også fortalt ham om luftrenseren. Om Krag, der har vidst det i tyve år og ikke sagt noget. Holger sagde ikke noget til det. Men han strammede grebet om sværdet." },
+      ],
+      valg: [
+        { tekst: "Følg ham op i lyset", til: 415 },
+        { tekst: "Kald på Natteravnen med kaldesignalet først", kraever: "Radioens kaldesignal", til: 414 },
+      ],
+    },
+
+    414: {
+      stemning: "radio",
+      tekst:
+        "Du drejer ArmPilotens lille radio ind på Natteravnens kaldesignal og trykker på knappen. »Natteravn. Jeg er ved Kronborg. Han er vågen.«\n\n" +
+        "Der går et øjeblik. Så knitrer den gamle stemme i højttaleren. »Så er det nu, borger.« Og over hele landet, fra Gladsaxe-masten, går hans stemme ud: »Kan I høre mig, Danmark? Kom til Kronborg. Kom nu.«",
+      valg: [
+        { tekst: "Følg Holger op i lyset", til: 415 },
+      ],
+    },
+
+    415: {
+      stemning: "borg",
+      billede: "assets/art/egne/hvem-staar-med-dig.jpg",
+      billedtekst: "Hvem står med dig?",
+      tekst:
+        "Holger går ud gennem Kronborgs port, og solen rammer ham for første gang i tusind år. Han må dække øjnene med hånden.\n\n" +
+        "På stranden foran slottet står de. Til den ene side Stormesterens riddere i lange rækker, med de hvide kors på brystet og Hilde Brahe til hest foran dem. Til den anden side en stor, rusten Dybhvælv-vogn på larvefødder med Muldvarpen Mads malet på siden. Seks bunkervagter i gasmasker står foran den, og fra en højttaler på taget lyder en stemme, du kender bedre end din egen: »Deres Majestæt! Rigsforstander Valdemar Krag byder Dem velkommen hjem til Regan Vest!«\n\n" +
+        "Holger ser på ridderne. Han ser på vognen. Så vender han sig om og ser på dig.\n\n" +
+        "»Alle vil have mig,« siger han. »Men ingen af dem har spurgt, hvad landet vil.« Han sætter sværdets spids i sandet. »Du har gået hele vejen hertil. Så sig mig: hvem står med dig?«",
+      ekstra: [
+        { husker: "Rebildfolket står med dig", tekst: "Oppe ad Strandvejen kommer en vogn, og på den vajer et gammelt, falmet stjernebanner. Rebildfolket er kommet hele vejen fra Himmerland." },
+        { husker: "Andelen i Aalborg står med dig", tekst: "Bag dem kommer to vogne læsset med sække. Ulla Strand sidder på bukken med sin protokol under armen. »Frø,« råber hun. »Til deling!«" },
+        { husker: "Færgelauget står med dig", tekst: "Ude på Øresund fløjter et skib tre gange. Det er Dronning Ingrid, med drivhusene glitrende på dækket og Bisgaard ved rattet." },
+        { husker: "Radioen står med dig", tekst: "Fra alle veje kommer der folk. Forbrændte fra Gladsaxe. Bønder fra Fyn. Folk, du aldrig har mødt, som hørte Natteravnen kalde og gik hjemmefra." },
+        { husker: "Øresundsfolket står med dig", tekst: "På stranden tænder Agnete et bål, og ud fra alle skurene kommer fiskerne med årer og harpuner og stiller sig bag dig." },
+        { husker: "De frafaldne riddere står med dig", tekst: "Sune og de frafaldne riddere i de sorte rustninger træder ud af porten og stiller sig ved din side, med ryggen mod deres gamle brødre." },
+        { husker: "Risø-kæmperne kender dit navn", tekst: "Og bag dem alle, med jorden rystende under fødderne, kommer Store Karl med tyve kæmper. Han nikker til dig. Han har ikke glemt dit navn." },
+        { husker: "Du befriede Grums fanger", tekst: "Mellem fiskerne står den magre mand fra Grums lastrum. Han har en harpun i hånden og et smil på læben." },
+      ],
+      valg: [
+        { tekst: "»Hele landet står med mig.« Bed Holger lægge sværdet og lade folket komme", huskerMindst: { minder: ["Rebildfolket står med dig", "Andelen i Aalborg står med dig", "Færgelauget står med dig", "Radioen står med dig", "Øresundsfolket står med dig", "De frafaldne riddere står med dig"], antal: 3 }, til: 416 },
+        { tekst: "»Ridderne står med mig.« Knæl for Holger under korset", husker: "Du aflagde ed til Ridderskabet", til: 417 },
+        { tekst: "Fortæl Holger, at Krag lader sit folk kvæles for at blive ved magten", husker: "Du ved, at luftrenseren dør", til: 418 },
+        { tekst: "Hold dit løfte til Krag, og før Holger hjem til Regan Vest", til: 419 },
+        { tekst: "»Ingen.« Vend dig om og gå", til: 420 },
+      ],
+    },
+
+    416: {
+      stemning: "sejr",
+      billede: "assets/art/egne/landet-gror.jpg",
+      billedtekst: "Landet gror",
+      tekst:
+        "Holger ser ud over dem alle. Fiskerne og bønderne, de Forbrændte og kæmperne, færgefolket og de sorte riddere. Så løfter han sværdet med begge hænder, og alle holder vejret.\n\n" +
+        "Han lægger det i sandet.\n\n" +
+        "»Jeg har ingen trylleri,« siger han, og hans stemme bærer over hele stranden. »Jeg kan ikke få asken til at gro. Men det kan I. Jeg har aldrig været andet end en, I samlede jer om. Så saml jer.«\n\n" +
+        "Stormesterens riddere står stille længe. Så tager den første hjelmen af og går over til fiskerne. Så den næste. Til sidst sidder Hilde Brahe alene på sin hest. Hun vender den og rider sydpå uden at se sig tilbage.\n\n" +
+        "Højttaleren på Dybhvælv-vognen knitrer. Men det er ikke Krag. Det er Bodil. »Borgere af Regan Vest,« siger hun. »Det her er ingeniør Ravn. Vi har hørt det hele. Døren er åben. Kom op.«\n\n" +
+        "Den sommer kommer de op af jorden, alle 212, blinkende i solen. Andelens frø bliver sået i den grå jord i Himmerland og på Sjælland og ved stranden under Kronborg. Folk graver og vander og bander og graver igen.\n\n" +
+        "Og en morgen sidst i juni, i asken ved Kronborgs mur, står der en lille grøn spire.",
+      ekstra: [
+        { husker: "Frej fulgte med", tekst: "Frej har smidt sin rustning. Han har lært at pløje af en fisker fra Helsingør, og han er forfærdelig til det." },
+        { husker: "Pølse fulgte med", tekst: "Pølse graver hullerne. Han synes, det er det bedste spil nogensinde." },
+      ],
       slut: "sejr",
-      slutnavn: "Fortsættes",
+      slutnavn: "Landet gror",
+    },
+
+    417: {
+      stemning: "borg",
+      billede: "assets/art/egne/ridderkongen.jpg",
+      billedtekst: "Ridderkongen",
+      tekst:
+        "Du knæler i sandet foran Holger, og bag dig knæler Ridderne én efter én, til hele stranden er fuld af bøjede stålryge. Hilde Brahe stiger af sin hest og lægger sit sværd ved hans fødder.\n\n" +
+        "Holger ser længe ned på jer. Så tager han hendes sværd op. »Hvis I vil have en konge, så skal I få en,« siger han.\n\n" +
+        "Det bliver et Danmark med orden. Vejene bliver sikre, plyndrerne bliver hængt, og ingen stjæler et brød, for alle ved, hvad der sker. Ridderne rider til Regan Vest og åbner døren med kraner og skærebrændere, og bunkerens maskiner bliver læsset på vogne og kørt til Kastellet. Borgerne må gå op i lyset, hvis de bærer korset.\n\n" +
+        "Du får en hvid rustning og en hest. Frej får sin egen, men en morgen er hans seng tom, og ingen ser ham igen.\n\n" +
+        "Ridderkongen sidder på Kronborg og regerer med sværdet. Det gror ikke meget i hans land. Men der er stille.",
+      slut: "sejr",
+      slutnavn: "Ridderkongen",
+    },
+
+    418: {
+      stemning: "fare",
+      billede: "assets/art/egne/holgers-vrede.jpg",
+      billedtekst: "Holgers vrede",
+      tekst:
+        "Du fortæller det højt, så alle kan høre det. At luftrenseren i Regan Vest er ved at dø. At Krag har vidst det i tyve år. At han hellere vil have en konge i et hul, der får folk til at blive dernede, end sige sandheden og lade dem gå.\n\n" +
+        "Holger står helt stille. Så vender han sig mod Dybhvælv-vognen, og hans ansigt er ikke længere en gammel mands ansigt. Bunkervagterne kaster deres geværer og løber.\n\n" +
+        "Han går til Jylland. Det tager ham ni dage, og der er hundreder, der går med ham. Ved døren i Rold Skov stiller Krags sidste vagter sig op. De falder alle. Holger tager fat i den store ståldør med sine bare hænder og river den af hængslerne.\n\n" +
+        "Inde i bunkeren går han direkte til Rigsforstanderens kontor. Hvad der sker derinde, er der ingen, der taler om bagefter. Krag kommer aldrig ud.\n\n" +
+        "Men børnene kommer op først. Bodil fører dem op ad trappen, alle sammen, i sikkerhed og hånd i hånd, og de står og blinker under himlen for første gang i deres liv. Så kommer de voksne.\n\n" +
+        "Regan Vest er fri. Men der er blod på trappen, og om natten tænker du på vagterne ved døren. Nogle af dem gik i skole med dig.",
+      slut: "sejr",
+      slutnavn: "Holgers vrede",
+    },
+
+    419: {
+      stemning: "bunker",
+      billede: "assets/art/egne/kongen-i-bunkeren.jpg",
+      billedtekst: "Kongen i bunkeren",
+      tekst:
+        "»Jeg lovede Rigsforstanderen at bringe Dem hjem,« siger du.\n\n" +
+        "Holger ser længe på dig. Så nikker han langsomt, som om det var det, han havde ventet. »Et løfte er et løfte,« siger han, og han går med dig hen til vognen.\n\n" +
+        "Ridderne angriber, men vognen er hurtigere, end den ser ud. I kører hele natten og hele den næste dag, til I står foran den store dør i Rold Skov. Den går op med en hvæsen, og Krag står derinde i sit pæneste jakkesæt med alle sine medaljer.\n\n" +
+        "Han kroner sig selv samme aften, med Holger knælende ved siden af sig, og alle 212 borgere klapper. Bagefter går døren i igen.\n\n" +
+        "Du får dit gamle værelse tilbage og en medalje. Muldvarpen Mads smiler til dig fra plakaten hver morgen. Og om natten, når alle sover, kan du høre luftrenseren hoste nede i maskinrummet. Det lyder værre for hver uge.",
+      slut: "sejr",
+      slutnavn: "Kongen i bunkeren",
+    },
+
+    420: {
+      stemning: "vand",
+      billede: "assets/art/egne/den-gamle-mand-sover.jpg",
+      billedtekst: "Den gamle mand sover igen",
+      tekst:
+        "»Ingen,« siger du. Og så vender du dig om og går ned ad stranden.\n\n" +
+        "Bag dig står Holger længe og ser efter dig. Så går han tilbage gennem porten og ned i kasematterne. Han sætter sig ved sit flækkede bord, lægger sværdet over knæene og lukker øjnene.\n\n" +
+        "Da Ridderne og Krags vagter endelig slås om at komme ind, finder de ham sovende. De kan ikke vække ham. Ingen kan. De slås om ham alligevel, i mange år.\n\n" +
+        "Du går nordpå langs stranden, alene, med vinden i ryggen. Bag dig bliver Kronborgs tårne mindre og mindre, til de er væk.",
+      slut: "sejr",
+      slutnavn: "Den gamle mand sover igen",
     },
   },
 };

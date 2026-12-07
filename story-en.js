@@ -17,6 +17,7 @@ window.STORY_EN = {
     "Chapter 2 · Aalborg",
     "Chapter 3 · Across the Water",
     "Chapter 4 · Zealand",
+    "Chapter 5 · Kronborg",
   ],
 
   genstande: {
@@ -71,6 +72,15 @@ window.STORY_EN = {
     ed: { titel: "Beneath the Cross", tekst: "Swore the oath to the Order." },
     lyttede: { titel: "The Regent’s Voice", tekst: "Overheard Krag talking to the Grand Master." },
     frej: { titel: "The Apprentice", tekst: "Took Frej along from the Kastellet." },
+    oeresund: { titel: "Forty Boats", tekst: "Got the Øresund folk to stand with you." },
+    frafaldne: { titel: "The Black Knights", tekst: "Got the Fallen knights to stand with you." },
+    holger: { titel: "He Is Awake", tekst: "Met Holger the Dane in the casemates beneath Kronborg." },
+    kaldet: { titel: "Come Now, Denmark", tekst: "Called the Night Raven from Kronborg." },
+    gror: { titel: "The Land Grows", tekst: "Made the land grow again." },
+    ridder: { titel: "The Knight King", tekst: "Made Holger the Knight King." },
+    vrede: { titel: "Holger’s Wrath", tekst: "Told Holger the truth about Krag." },
+    bunker: { titel: "The King in the Bunker", tekst: "Kept your promise to Krag." },
+    sover: { titel: "The Old Man Sleeps Again", tekst: "Walked away from Holger and let him sleep." },
     boelgen: { titel: "The Most Beautiful Wave", tekst: "Went out on deck in the storm." },
   },
 
@@ -91,6 +101,8 @@ window.STORY_EN = {
     gladsaxe: "The Gladsaxe mast",
     kastellet: "The Kastellet",
     strandvejen: "The coast road",
+    helsingoer: "Helsingør",
+    kronborg: "Kronborg",
   },
 
   afsnit: {
@@ -1044,8 +1056,215 @@ window.STORY_EN = {
 
     401: {
       kapitel: "Chapter 5 · Kronborg",
-      tekst: "Chapter 5 has not been written yet. Come back soon!",
-      slutnavn: "To Be Continued",
+      billedtekst: "The fishing village at Helsingør",
+      tekst:
+        "Helsingør is gone. Where the town lay there are only heaps of stone and weeds. But down by the water lies a fishing village of tarred wooden huts and boats pulled up on the beach. Nets hang drying on racks, and the smoke from the smokehouses smells of herring and seaweed.\n\n" +
+        "And right out there, on a low point of land in the Øresund, lies Kronborg. Green copper towers, high grey walls and a moat full of black water. There is a light in one of the windows.\n\n" +
+        "Frej stands at your side, looking at the castle. “He’s in there,” he says. “In the cellar. The fishermen bring him food every day.” Behind you, far down the Strandvejen, steel glints in the sun. The Knights are coming.",
+      varianter: [
+        "The Knights make camp on the beach south of Helsingør, and the steel suits stand in rows like silent giants. The fishermen have withdrawn between their huts and watch you with empty faces.\n\nAnd right out there, on a low point of land in the Øresund, lies Kronborg. Green copper towers, high grey walls and a moat full of black water. There is a light in one of the windows.\n\nThe Grand Master calls you over. “The giant does not know our cross,” she says. “But you are just a citizen in a blue suit. Go in and bring him out to us. Frej will go with you.”",
+      ],
+      ekstra: [
+        "Sausage has already run down to the smokehouses. An old fisherwoman gives him a herring head, and he looks at her as if she were the best friend he has ever had.",
+        "“Kronborg,” says Mr. Jespersen reverently. “Built 1574 to 1585. I have a brochure.” He does not have a brochure.",
+      ],
+      valg: ["Go down to the fishermen", "Head straight over to Kronborg"],
+    },
+
+    402: {
+      tekst:
+        "The fishermen are hauling in a big net, and you take hold without asking. It is heavy with cod and herring and seaweed. When it finally lies on the beach, an older woman straightens her back and looks at you. She has grey hair in a knot and hands as big as shovels.\n\n" +
+        "“Agnete,” she says. “We bring the old man food. We have done since he woke. He eats like a horse and cries like a baby, and every day he asks who is king.” She looks down the beach towards the Strandvejen. “And now they’re all coming to take him. The Knights. The Black Caps. And someone from a hole in Jutland.”\n\n" +
+        "“What do you want with him?”",
+      ekstra: [
+        "She looks at you. She knows exactly who you came with.",
+      ],
+      valg: ["Ask the fishermen to stand with you when it counts", "Show her the ferry token: Dronning Ingrid can carry their fish to the whole country", "Thank her for the help and head over to Kronborg"],
+    },
+
+    403: {
+      tekst:
+        "Agnete looks at you for a long time. Then she holds out her hand, and you take it. It is hard as wood.\n\n" +
+        "“We have boats,” she says. “Forty boats and two hundred hands. When you need us, we’ll light a fire on the beach, and then we’ll come.” Behind her the other fishermen have stood up. Nobody says anything, but everyone nods.",
+      ekstra: [
+        "She turns the brass token between her fingers. “Bisgaard,” she says. “The old pirate. If he sails for you, so will we.”",
+      ],
+      valg: ["Head over to Kronborg"],
+    },
+
+    404: {
+      tekst:
+        "Agnete shakes her head. “We’ve heard a lot of promises,” she says. “From the Knights. From the Caps. From the radio. We fish. That’s what we can do.” She turns around and starts gutting cod. The conversation is over.",
+      valg: ["Head over to Kronborg"],
+    },
+
+    405: {
+      billedtekst: "The gate of Kronborg",
+      tekst:
+        "The bridge over the moat has half collapsed, but planks have been laid across the gap. At the gate stand four knights in armour that has been painted over in black. The cross on the chest has been scraped off.\n\n" +
+        "“The Fallen,” whispers Frej. “The ones who left the Grand Master. I know them.” The knight in front raises his huge gauntlet. “Stand still. No one goes in to him without our word.”",
+      ekstra: [
+        "His gaze falls on the cross on your shoulder. It is not friendly.",
+      ],
+      valg: ["Let Frej talk to them", "Talk to them yourself", "Order them to open in the Grand Master’s name"],
+    },
+
+    406: {
+      tekst:
+        "Frej steps forward and takes off his helmet. “Sune,” he says to the one in front. “It’s me.” The knight looks at him for a long time. Then he takes off his helmet too. Beneath it is an old, tired face with a scar across the nose.\n\n" +
+        "“The apprentice,” he says. “So you left too.” Frej nods at you. “This one doesn’t want to own him. This one just wants to ask him.”\n\n" +
+        "Sune looks at you. Then he strikes his fist against his black chest. “Then we stand with you,” he says. “We served one master for too long. It must be someone else’s turn to choose.” The four knights step aside.",
+      valg: ["Go into Kronborg"],
+    },
+
+    407: {
+      tekst:
+        "“No,” the knight says simply. “You’re bunker folk. You’re like the rest.” He steps forward, and the armour hisses.",
+      kamp: ["Fallen knight"],
+      flygt: "Jump into the moat and crawl in through an arrow slit",
+      valg: ["Go in while the others stand and watch"],
+    },
+
+    408: {
+      tekst:
+        "“In the Grand Master’s name,” you say. “Open the gate.”\n\n" +
+        "The knight in front stands still for a long time. Then he steps aside and spits on the stone at your feet. “Go on in,” he says. “Fetch him out to her. Then you can sleep well at night.”\n\n" +
+        "Frej walks past him without looking up.",
+      valg: ["Go into Kronborg"],
+    },
+
+    409: {
+      billedtekst: "The casemates beneath Kronborg",
+      tekst:
+        "The courtyard is full of fallen stones, and in the corner a stairway leads down into the dark. The casemates. The tunnels under the castle where soldiers and horses once lived.\n\n" +
+        "You switch on the ArmPilot’s light and go down. The air is cold and wet, and water drips from the ceiling. Far down in the dark you can hear something breathing. Heavy and slow, like a big animal asleep.\n\n" +
+        "The ceiling above you is cracked and bent. In places only old wooden beams hold it up.",
+      valg: ["Go carefully on beneath the cracked beams"],
+    },
+
+    410: {
+      tekst:
+        "A beam gives way with a crash, and half the ceiling comes down behind you. A stone hits you in the shoulder and knocks you to the floor. When the dust has settled, the way back is gone. There is only one way now: down.",
+      valg: ["Crawl on towards the sound"],
+    },
+
+    411: {
+      billedtekst: "Holger the Dane",
+      tekst:
+        "Deepest in the casemates, in a low stone chamber where the fishermen’s candles stand burning on the floor, he sits.\n\n" +
+        "He is big. Twice the size of a man, and old in a way you didn’t know anything could be old. He wears a mail shirt that is more rust than iron, and across his knees lies a sword as long as a boat. His white beard has grown down into the stone table in front of him, and the stone has grown up around it.\n\n" +
+        "He opens his eyes. They are pale blue like a winter sky. “Is it war?” he asks. His voice is deep and rusty, and it sounds as if he has not used it in a thousand years. “The fishermen say it is the year 2288. I do not understand that.” He looks at you. “Who is king now?”",
+      ekstra: [
+        "Sausage walks up to him without hesitating and lays his head on his enormous knee. Holger looks down at him. Then, slowly, he lays a hand as big as a shield on the dog’s head.",
+        "Frej stands behind you with his helmet in his hands. He is shaking.",
+      ],
+      valg: ["Tell him about the land as it is", "Give him Krag’s sealed letter"],
+    },
+
+    412: {
+      tekst:
+        "Holger breaks the seal with a fingernail as big as a shell. He reads slowly, moving his lips. Then he laughs, a deep laugh that makes the dust fall from the ceiling.\n\n" +
+        "“He wants me to come down into his hole,” he says. “To sleep safely. Under the ground. So the people can know that I am there.” He crumples the letter in his fist. “I have slept under the ground for a thousand years. It was not safe. It was only dark.”",
+      valg: ["Tell him about the land as it is"],
+    },
+
+    413: {
+      tekst:
+        "So you tell him. About the Long Afternoon and the ash. About Regan Vest and the 212 under the ground. About the Knights who hang people for a loaf of bread, and the giants in chains. About the fishermen who bring him food. About everything you have seen since the door opened.\n\n" +
+        "Holger listens without a word. When you have finished, he sits still for a long time. Then he stands. His beard tears loose from the stone table with a sound like a falling tree, and the table splits in two.\n\n" +
+        "From outside, high above you, horns sound. Many horns. And an engine, roaring.",
+      ekstra: [
+        "You told him about the air purifier too. About Krag, who has known for twenty years and said nothing. Holger said nothing to that. But he tightened his grip on the sword.",
+      ],
+      valg: ["Follow him up into the light", "Call the Night Raven with the call sign first"],
+    },
+
+    414: {
+      tekst:
+        "You tune the ArmPilot’s little radio to the Night Raven’s call sign and press the button. “Night Raven. I’m at Kronborg. He’s awake.”\n\n" +
+        "A moment passes. Then the old voice crackles in the speaker. “Then it’s now, citizen.” And across the whole country, from the Gladsaxe mast, his voice goes out: “Can you hear me, Denmark? Come to Kronborg. Come now.”",
+      valg: ["Follow Holger up into the light"],
+    },
+
+    415: {
+      billedtekst: "Who stands with you?",
+      tekst:
+        "Holger walks out through Kronborg’s gate, and the sun strikes him for the first time in a thousand years. He has to shade his eyes with his hand.\n\n" +
+        "On the beach before the castle they stand. On one side the Grand Master’s knights in long rows, white crosses on their chests and Hilde Brahe on horseback in front of them. On the other side a big, rusty Dybhvælv tracked vehicle with Mads the Mole painted on the side. Six bunker guards in gas masks stand before it, and from a loudspeaker on its roof comes a voice you know better than your own: “Your Majesty! Regent Valdemar Krag welcomes you home to Regan Vest!”\n\n" +
+        "Holger looks at the knights. He looks at the vehicle. Then he turns and looks at you.\n\n" +
+        "“Everyone wants me,” he says. “But none of them has asked what the land wants.” He sets the point of his sword in the sand. “You have walked all the way here. So tell me: who stands with you?”",
+      ekstra: [
+        "Up the Strandvejen comes a wagon, and on it flutters an old, faded star-spangled banner. The Rebild folk have come all the way from Himmerland.",
+        "Behind them come two wagons loaded with sacks. Ulla Strand sits on the driver’s box with her ledger under her arm. “Seed,” she shouts. “For sharing!”",
+        "Out on the Øresund a ship whistles three times. It is Dronning Ingrid, her greenhouses glittering on deck and Bisgaard at the wheel.",
+        "People are coming from every road. Burnt Ones from Gladsaxe. Farmers from Funen. People you have never met, who heard the Night Raven call and left home.",
+        "On the beach Agnete lights a fire, and out of every hut come the fishermen with oars and harpoons to stand behind you.",
+        "Sune and the Fallen in their black armour step out of the gate and take their place at your side, their backs to their old brothers.",
+        "And behind them all, the ground shaking under their feet, comes Big Karl with twenty giants. He nods to you. He has not forgotten your name.",
+        "Among the fishermen stands the thin man from Grum’s hold. He has a harpoon in his hand and a smile on his lips.",
+      ],
+      valg: ["“The whole land stands with me.” Ask Holger to lay down his sword and let the people come", "“The Knights stand with me.” Kneel before Holger beneath the cross", "Tell Holger that Krag lets his people suffocate to stay in power", "Keep your promise to Krag, and bring Holger home to Regan Vest", "“No one.” Turn and walk away"],
+    },
+
+    416: {
+      billedtekst: "The land grows",
+      tekst:
+        "Holger looks out over them all. The fishermen and the farmers, the Burnt Ones and the giants, the ferry folk and the black knights. Then he raises his sword in both hands, and everyone holds their breath.\n\n" +
+        "He lays it in the sand.\n\n" +
+        "“I have no sorcery,” he says, and his voice carries across the whole beach. “I cannot make the ash grow. But you can. I have never been anything but someone you gathered around. So gather.”\n\n" +
+        "The Grand Master’s knights stand still for a long time. Then the first one takes off his helmet and walks over to the fishermen. Then the next. In the end Hilde Brahe sits alone on her horse. She turns it and rides south without looking back.\n\n" +
+        "The loudspeaker on the Dybhvælv vehicle crackles. But it is not Krag. It is Bodil. “Citizens of Regan Vest,” she says. “This is Engineer Ravn. We heard all of it. The door is open. Come up.”\n\n" +
+        "That summer they come up out of the ground, all 212 of them, blinking in the sun. The Co-op’s seed is sown in the grey soil of Himmerland and Zealand and on the beach below Kronborg. People dig and water and curse and dig again.\n\n" +
+        "And one morning at the end of June, in the ash by Kronborg’s wall, there is a small green shoot.",
+      ekstra: [
+        "Frej has thrown off his armour. He has learned to plough from a fisherman from Helsingør, and he is terrible at it.",
+        "Sausage digs the holes. He thinks it is the best game ever.",
+      ],
+      slutnavn: "The Land Grows",
+    },
+
+    417: {
+      billedtekst: "The Knight King",
+      tekst:
+        "You kneel in the sand before Holger, and behind you the Knights kneel one by one, until the whole beach is full of bowed steel backs. Hilde Brahe dismounts and lays her sword at his feet.\n\n" +
+        "Holger looks down at you for a long time. Then he picks up her sword. “If you want a king, you shall have one,” he says.\n\n" +
+        "It becomes a Denmark of order. The roads become safe, the raiders are hanged, and no one steals a loaf of bread, because everyone knows what happens. The Knights ride to Regan Vest and open the door with cranes and cutting torches, and the bunker’s machines are loaded onto wagons and driven to the Kastellet. The citizens may go up into the light, if they wear the cross.\n\n" +
+        "You are given white armour and a horse. Frej gets his own, but one morning his bed is empty, and no one sees him again.\n\n" +
+        "The Knight King sits at Kronborg and rules with the sword. Not much grows in his land. But it is quiet.",
+      slutnavn: "The Knight King",
+    },
+
+    418: {
+      billedtekst: "Holger’s Wrath",
+      tekst:
+        "You say it out loud, so everyone can hear. That the air purifier in Regan Vest is dying. That Krag has known for twenty years. That he would rather have a king in a hole to keep people down there than tell the truth and let them go.\n\n" +
+        "Holger stands quite still. Then he turns towards the Dybhvælv vehicle, and his face is no longer an old man’s face. The bunker guards throw down their rifles and run.\n\n" +
+        "He walks to Jutland. It takes him nine days, and hundreds walk with him. At the door in Rold Forest Krag’s last guards line up. They all fall. Holger takes hold of the great steel door with his bare hands and tears it off its hinges.\n\n" +
+        "Inside the bunker he goes straight to the Regent’s office. What happens in there, nobody talks about afterwards. Krag never comes out.\n\n" +
+        "But the children come up first. Bodil leads them up the stairs, all of them, safe and hand in hand, and they stand blinking under the sky for the first time in their lives. Then the grown-ups come.\n\n" +
+        "Regan Vest is free. But there is blood on the stairs, and at night you think of the guards at the door. Some of them went to school with you.",
+      slutnavn: "Holger’s Wrath",
+    },
+
+    419: {
+      billedtekst: "The King in the Bunker",
+      tekst:
+        "“I promised the Regent to bring you home,” you say.\n\n" +
+        "Holger looks at you for a long time. Then he nods slowly, as if this were what he had expected. “A promise is a promise,” he says, and he walks with you to the vehicle.\n\n" +
+        "The Knights attack, but the vehicle is faster than it looks. You drive all night and all the next day, until you stand before the great door in Rold Forest. It opens with a hiss, and Krag stands inside in his finest suit with all his medals.\n\n" +
+        "He crowns himself that same evening, with Holger kneeling beside him, and all 212 citizens applaud. Afterwards the door closes again.\n\n" +
+        "You get your old room back, and a medal. Mads the Mole smiles at you from the poster every morning. And at night, when everyone is asleep, you can hear the air purifier coughing down in the engine room. It sounds worse every week.",
+      slutnavn: "The King in the Bunker",
+    },
+
+    420: {
+      billedtekst: "The old man sleeps again",
+      tekst:
+        "“No one,” you say. And then you turn and walk away down the beach.\n\n" +
+        "Behind you Holger stands looking after you for a long time. Then he goes back through the gate and down into the casemates. He sits down at his split table, lays the sword across his knees and closes his eyes.\n\n" +
+        "When the Knights and Krag’s guards finally fight their way in, they find him asleep. They cannot wake him. No one can. They fight over him anyway, for many years.\n\n" +
+        "You walk north along the beach, alone, with the wind at your back. Behind you Kronborg’s towers grow smaller and smaller, until they are gone.",
+      slutnavn: "The Old Man Sleeps Again",
     },
   },
 };

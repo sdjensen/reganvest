@@ -8,6 +8,7 @@ Et tosproget (dansk/engelsk) eventyr fra ødemarken, hvor DU bestemmer. En hylle
 | 2 · Aalborg / Aalborg | 101–123 |
 | 3 · Over vandet / Across the Water | 201–225 |
 | 4 · Sjælland / Zealand | 301–328 |
+| 5 · Kronborg / Kronborg | 401–420 |
 
 Man kan også starte direkte i et senere kapitel fra forsiden. Fremdrift, opdagelser, sprog og lyd gemmes i browserens localStorage.
 

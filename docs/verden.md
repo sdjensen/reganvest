@@ -36,6 +36,8 @@ Billedlinjen bruges ordret i `BILLED-PROMPTS.md` hver gang.
 | **Ulla Strand** | leder af Andelen i Aalborg | 2 | *a stout woman of sixty in a canvas apron with many pockets, reading glasses on a chain, a ledger under her arm* |
 | **Færgemand Ole Bisgaard** | skipper på færgen *Dronning Ingrid* | 3 | *a white-bearded old skipper in a navy peacoat and peaked cap, with a pipe* |
 | **Store Karl** | høvding for Risø-kæmperne, en stor muteret mand. Klog og bitter | 4 | *a towering grey-green skinned mutant giant, twice the height of a man, wearing a tattered lab coat as a cape* |
+| **Agnete** | leder af fiskerne ved Helsingør (Øresundsfolket) | 5 | *an older woman with grey hair in a knot and hands as big as shovels, in a knitted sweater* |
+| **Sune** | leder af de frafaldne riddere ved Kronborgs port. Kender Frej | 5 | *an old tired knight with a scar across the nose, in steel power armour painted black with the cross scraped off* |
 | **Holger Danske** | sagnhelten. Hans skæg er vokset fast i stenbordet. Han vågner, men forstår intet | 5 | *a giant old warrior with an enormous white beard grown into a stone table, wearing rusted ancient chain mail, a great sword across his knees* |
 
 ## Grupper
