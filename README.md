@@ -4,7 +4,7 @@ Et tosproget (dansk/engelsk) eventyr fra ødemarken, hvor DU bestemmer. En hylle
 
 | Kapitel | Afsnit |
 |---|---|
-| 1 · Døren under Rold Skov / The Door Beneath Rold Forest | 1– |
+| 1 · Døren under Rold Skov / The Door Beneath Rold Forest | 1–22 |
 
 Man kan også starte direkte i et senere kapitel fra forsiden. Fremdrift, opdagelser, sprog og lyd gemmes i browserens localStorage.
 
