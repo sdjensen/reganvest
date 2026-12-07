@@ -90,6 +90,44 @@ for (const [sti, hvor] of billeder) {
   if (!existsSync(join(ROD, sti))) (STRENG ? fejl : advarsler).push(`${hvor}: billedfilen ${sti} findes ikke endnu`);
 }
 
+// 6. Kapsler: et valg med kraeverGuld skal kunne betales ad mindst én vej.
+//    Højeste antal kapsler, man kan have i hvert afsnit (effekter.guld
+//    lægges til, når man går ind i afsnittet), fra starten og fra hvert kapitel.
+const LOFT = 999;
+const flest = new Map();
+const koe = [];
+const ind = (id, guld) => {
+  const g = Math.min(LOFT, guld + ((S.afsnit[id] || {}).effekter?.guld || 0));
+  if (!(flest.get(String(id)) >= g)) { flest.set(String(id), g); koe.push(String(id)); }
+};
+ind(S.start, S.startGuld || 0);
+for (const k of S.kapitler || []) if (k.udstyr) ind(k.start, k.udstyr.guld || 0);
+while (koe.length) {
+  const id = koe.shift();
+  const a = S.afsnit[id] || {};
+  const g = flest.get(id);
+  const maal = [...(a.valg || []).flatMap((v) => [v.til, v.ellers]), a.flygt?.til, a.fortsaet?.til].filter((x) => x != null);
+  for (const m of maal) ind(m, g);
+}
+for (const [id, a] of afsnit) {
+  for (const v of a.valg || []) {
+    if (v.kraeverGuld && (flest.get(id) ?? -1) < v.kraeverGuld) {
+      fejl.push(`Afsnit ${id}: valget "${v.tekst}" kræver ${v.kraeverGuld} kapsler, men man har højst ${flest.get(id) ?? 0} her`);
+    }
+  }
+}
+
+// 7. Et minde, som afsnittet selv giver, kan ikke bruges som betingelse i
+//    samme afsnit: effekterne sker først, så teksten vises altid.
+for (const [id, a] of afsnit) {
+  const egne = [].concat(a.effekter?.husk || []);
+  for (const x of [...(a.ekstra || []), ...(a.varianter || [])]) {
+    for (const m of [].concat(x.husker || [])) {
+      if (egne.includes(m)) fejl.push(`Afsnit ${id}: ekstra/variant husker "${m}", som afsnittet selv giver, så den vises altid`);
+    }
+  }
+}
+
 // 5. Børneregelen
 const BOERN = /\b(barn|børn|baby|babyer|pige|dreng|unge)\w*/i;
 const tekstAf = (a) => [a.tekst, ...(a.ekstra || []).map((x) => x.tekst), ...(a.varianter || []).map((v) => v.tekst)].join(" ");

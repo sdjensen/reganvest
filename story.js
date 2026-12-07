@@ -527,13 +527,13 @@ window.STORY = {
       tekst:
         "Havnen er en skov af rustne kraner og sunkne skibe. Fjordvandet lyser svagt grønt mellem pælene. Midt i det hele ligger Kaptajn Grums skib: en gammel bilfærge med kanoner af kloakrør og et kæmpe, sort kapselmærke malet på skorstenen.\n\n" +
         "Ved en lille, flad båd, der hedder Ålekvabben, sidder en kvinde og renser fisk. Hun har barberet hoved, fiskekroge tatoveret på armene og en harpun ved siden af sig. »Sigrid Mudderfod,« siger hun uden at se op. »Og nej, jeg sejler ikke for Grum.«\n\n" +
-        "Da du fortæller, at du skal mod øst, nikker hun mod færgen. »Grum har taget min motordel. Alle både, der vil ud af fjorden, skal betale ham. Men jeg kender hvert hul i hans skib.« Hun smiler skævt. »Vil du ind og stjæle, så går jeg med. Vil du bare sejle, koster det ti kapsler.«",
+        "Da du fortæller, at du skal mod øst, nikker hun mod færgen. »Grum har taget min motordel. Alle både, der vil ud af fjorden, skal betale ham. Men jeg kender hvert hul i hans skib.« Hun smiler skævt. »Vil du ind og stjæle, så går jeg med. Vil du bare sejle, koster det tre kapsler. Mere har du jo nok ikke.«",
       ekstra: [
         { husker: "Hr. Jespersen fulgte med", tekst: "Sigrid ser på Hr. Jespersen. »Kan den der svømme?« »Desværre nej, frue,« siger Jespersen. »Men jeg synker meget værdigt.«" },
       ],
       valg: [
         { tekst: "Stjæl fra Grum sammen med Sigrid", til: 108 },
-        { tekst: "Betal hende ti kapsler for at sejle dig til Hals", kraeverGuld: 10, til: 114 },
+        { tekst: "Betal hende tre kapsler for at sejle dig til Hals", kraeverGuld: 3, til: 114 },
         { tekst: "Gå op på færgen og tal med Grum selv", til: 109 },
       ],
     },
@@ -662,7 +662,7 @@ window.STORY = {
       tekst:
         "Sigrid tæller kapslerne to gange og stikker dem i lommen. »Så sejler vi. Grums vagter sover om natten. Mest.«\n\n" +
         "Ålekvabben glider ud fra kajen i mørket. Bag jer ligger Aalborg med sine bål og sin larm. Du nåede aldrig til Andelen, og Grums skib ligger stadig fuldt af det, han har stjålet.",
-      effekter: { guld: -10 },
+      effekter: { guld: -3 },
       valg: [
         { tekst: "Sejl ud ad Limfjorden", til: 120 },
       ],
@@ -1328,7 +1328,7 @@ window.STORY = {
         "Han drejer på en knap. »Og for en uge siden kaldte han på Ridderne. Han lovede dem bunkerens gamle reaktor, hvis de fanger Holger og sender ham nordpå.«",
       effekter: { husk: "Du ved, at luftrenseren dør" },
       ekstra: [
-        { husker: "Du ved, at luftrenseren dør", tekst: "Du vidste det allerede fra Bodil. Men det er noget andet at høre det fra en fremmed, der har vidst det i tyve år." },
+        { kraever: "Bodils værktøjstaske", tekst: "Du vidste det allerede fra Bodil. Men det er noget andet at høre det fra en fremmed, der har vidst det i tyve år." },
       ],
       valg: [
         { tekst: "Tal i radioen til hele landet", til: 317 },

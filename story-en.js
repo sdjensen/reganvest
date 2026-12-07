@@ -357,11 +357,11 @@ window.STORY_EN = {
       tekst:
         "The harbour is a forest of rusty cranes and sunken ships. The fjord water glows faintly green between the piles. In the middle of it all lies Captain Grum’s ship: an old car ferry with cannons made from sewer pipes and a giant black bottle cap painted on the funnel.\n\n" +
         "By a small flat boat called the Eelpout sits a woman gutting fish. She has a shaved head, fishhooks tattooed on her arms and a harpoon beside her. “Sigrid Mudfoot,” she says without looking up. “And no, I don’t sail for Grum.”\n\n" +
-        "When you tell her you are heading east, she nods towards the ferry. “Grum took a part of my engine. Every boat that wants out of the fjord has to pay him. But I know every hole in his ship.” She smiles crookedly. “If you want to go in and steal, I’ll come. If you just want a ride, that’s ten caps.”",
+        "When you tell her you are heading east, she nods towards the ferry. “Grum took a part of my engine. Every boat that wants out of the fjord has to pay him. But I know every hole in his ship.” She smiles crookedly. “If you want to go in and steal, I’ll come. If you just want a ride, that’s three caps. I doubt you’ve got more.”",
       ekstra: [
         "Sigrid looks at Mr. Jespersen. “Can that thing swim?” “I’m afraid not, madam,” says Jespersen. “But I sink with great dignity.”",
       ],
-      valg: ["Steal from Grum together with Sigrid", "Pay her ten caps to sail you to Hals", "Go aboard the ferry and talk to Grum yourself"],
+      valg: ["Steal from Grum together with Sigrid", "Pay her three caps to sail you to Hals", "Go aboard the ferry and talk to Grum yourself"],
     },
 
     105: {
