@@ -41,7 +41,7 @@ except ImportError:
 # Tilføjes til hver prompt. Kun stil og teknik – intet indhold (ingen himmel, vand, lys),
 # så det ikke blander sig med det, scenen selv beskriver.
 STYLE_EXTRA = (
-    " A single continuous hand-painted 1950s retro-futuristic illustration in gouache and oil on board, "
+    " A single continuous hand-painted 1950s retro-futuristic illustration in gouache and oil on board, painterly and stylized, not photorealistic, "
     "visible brush strokes, muted dusty palette of faded advertising colors with rust browns and sickly green accents, "
     "chrome and enamel highlights, dramatic cinematic composition. Wide 16:9 format, one unbroken image."
 )

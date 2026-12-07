@@ -23,7 +23,7 @@ Billedlinjen bruges ordret i `BILLED-PROMPTS.md` hver gang.
 
 | Navn | Rolle | Kapitel | Billedlinje |
 |---|---|---|---|
-| **Du** | født i Regan Vest, ca. 20 år | alle | *a young bunker dweller seen from behind or at a distance, in a blue jumpsuit with yellow stripes and a large number 13 on the back, a chunky green-screened wrist computer on the left forearm* |
+| **Du** | født i Regan Vest, ca. 20 år | alle | *a young bunker dweller in their twenties seen from behind or at a distance, in a blue jumpsuit with yellow stripes and a large number 13 on the back, a chunky green-screened wrist computer on the left forearm* |
 | **Rigsforstander Valdemar Krag** | bunkerens leder i tredje generation. Tror, han regerer Danmark. Venlig, kold, bange | 1, 5 | *a gaunt man of sixty with slicked-back silver hair and a thin moustache, wearing a dark blue suit with a sash in red and white and a row of medals* |
 | **Ingeniør Bodil Ravn** | passer bunkerens maskiner. Din mentor. Ved, at luftrenseren dør | 1 | *a sturdy woman of fifty with short grey hair under a welder's cap, oil-stained blue jumpsuit, round spectacles* |
 | **Pølse** (følgesvend) | stor, plettet ødemarkshund med ét øre. Finder dig i Rold Skov | 1– | *a big scruffy spotted wasteland dog with only one ear and a rope collar* |
